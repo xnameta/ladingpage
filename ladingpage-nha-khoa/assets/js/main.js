@@ -1,0 +1,329 @@
+/**
+ * Nha Khoa Nụ Cười — Landing Page (Vanilla JavaScript)
+ * Frontend Demo only: no backend, no data is sent or stored.
+ */
+(function () {
+  "use strict";
+
+  var DEMO_MESSAGES = {
+    privacy: {
+      title: "Chính sách bảo mật (Demo)",
+      body: "Trang Chính sách bảo mật là nội dung minh họa trong bản Frontend Demo. Không có dữ liệu cá nhân nào được thu thập hoặc lưu trữ."
+    },
+    terms: {
+      title: "Điều khoản dịch vụ (Demo)",
+      body: "Trang Điều khoản dịch vụ là nội dung minh họa trong bản Frontend Demo của Nha Khoa Nụ Cười."
+    }
+  };
+
+  function initHeaderAndBackToTop() {
+    var header = document.getElementById("site-header");
+    var backToTop = document.getElementById("back-to-top");
+    function onScroll() {
+      var y = window.scrollY || window.pageYOffset;
+      if (header) header.classList.toggle("scrolled", y > 24);
+      if (backToTop) backToTop.classList.toggle("visible", y > 420);
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+    if (backToTop) {
+      backToTop.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
+  }
+
+  function initMobileMenu() {
+    var hamburger = document.getElementById("hamburger-btn");
+    var nav = document.getElementById("main-nav");
+    if (!hamburger || !nav) return;
+    function closeMenu() {
+      hamburger.classList.remove("is-open");
+      nav.classList.remove("is-open");
+      hamburger.setAttribute("aria-expanded", "false");
+    }
+    hamburger.addEventListener("click", function () {
+      var isOpen = nav.classList.toggle("is-open");
+      hamburger.classList.toggle("is-open", isOpen);
+      hamburger.setAttribute("aria-expanded", String(isOpen));
+    });
+    nav.querySelectorAll("a, button").forEach(function (el) {
+      el.addEventListener("click", closeMenu);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("is-open")) closeMenu();
+    });
+  }
+
+  function scrollToEl(target) {
+    var header = document.getElementById("site-header");
+    var offset = header ? header.offsetHeight : 76;
+    var top = target.getBoundingClientRect().top + window.scrollY - offset + 2;
+    window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+  }
+
+  function initSmoothScrolling() {
+    var navLinks = document.querySelectorAll(".nav-link");
+    document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+      // Pricing/service shortcuts have their own handlers.
+      if (anchor.hasAttribute("data-explore-service") || anchor.hasAttribute("data-service-name")) return;
+      anchor.addEventListener("click", function (e) {
+        var targetId = anchor.getAttribute("href");
+        if (!targetId || targetId === "#") return;
+        var target = document.querySelector(targetId);
+        if (!target) return;
+        e.preventDefault();
+        scrollToEl(target);
+        if (anchor.classList.contains("nav-link")) {
+          navLinks.forEach(function (l) { l.classList.remove("active"); });
+          anchor.classList.add("active");
+        }
+      });
+    });
+  }
+
+  function initDemoModal() {
+    var modal = document.getElementById("demo-modal");
+    var modalTitle = document.getElementById("modal-title");
+    var modalBody = document.getElementById("modal-body");
+    var closeBtn = document.getElementById("modal-close-btn");
+    var confirmBtn = document.getElementById("modal-confirm-btn");
+    if (!modal || !modalTitle || !modalBody) return function () {};
+    function openModal(title, body) {
+      modalTitle.textContent = title;
+      modalBody.textContent = body;
+      modal.classList.remove("hidden");
+      modal.classList.add("is-open");
+      document.body.style.overflow = "hidden";
+      if (confirmBtn) confirmBtn.focus();
+    }
+    function closeModal() {
+      modal.classList.add("hidden");
+      modal.classList.remove("is-open");
+      document.body.style.overflow = "";
+    }
+    document.querySelectorAll("[data-demo-action]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var msg = DEMO_MESSAGES[btn.getAttribute("data-demo-action")] || {
+          title: "Thông báo Demo",
+          body: "Tính năng này chỉ mô phỏng trên giao diện Frontend Demo."
+        };
+        openModal(msg.title, msg.body);
+      });
+    });
+    if (closeBtn) closeBtn.addEventListener("click", closeModal);
+    if (confirmBtn) confirmBtn.addEventListener("click", closeModal);
+    modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !modal.classList.contains("hidden")) closeModal();
+    });
+    return openModal;
+  }
+
+  function initPricingFilterAndSearch(openModal) {
+    var tabs = document.querySelectorAll(".filter-tab");
+    var searchInput = document.getElementById("service-search");
+    var items = document.querySelectorAll(".pricing-item");
+    var emptyState = document.getElementById("pricing-empty");
+    var activeCategory = "all";
+    function applyFilter() {
+      var query = searchInput ? searchInput.value.trim().toLowerCase() : "";
+      var visibleCount = 0;
+      items.forEach(function (item) {
+        var category = item.getAttribute("data-platform") || "";
+        var searchText = (item.getAttribute("data-search") || "") + " " + item.textContent.toLowerCase();
+        var show = (activeCategory === "all" || category === activeCategory) && (!query || searchText.indexOf(query) !== -1);
+        item.classList.toggle("hidden", !show);
+        if (show) visibleCount += 1;
+      });
+      if (emptyState) emptyState.classList.toggle("hidden", visibleCount > 0);
+    }
+    tabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        activeCategory = tab.getAttribute("data-filter") || "all";
+        tabs.forEach(function (t) {
+          var isActive = t === tab;
+          t.classList.toggle("active", isActive);
+          t.setAttribute("aria-selected", String(isActive));
+        });
+        applyFilter();
+      });
+    });
+    if (searchInput) searchInput.addEventListener("input", applyFilter);
+
+    document.querySelectorAll("[data-explore-service]").forEach(function (btn) {
+      btn.addEventListener("click", function (e) {
+        e.preventDefault();
+        var category = btn.getAttribute("data-explore-service");
+        var matchingTab = Array.prototype.find.call(tabs, function (t) {
+          return t.getAttribute("data-filter") === category;
+        });
+        if (matchingTab) matchingTab.click();
+        var pricingSection = document.getElementById("pricing");
+        if (pricingSection) scrollToEl(pricingSection);
+      });
+    });
+
+    document.querySelectorAll("[data-service-name]").forEach(function (btn) {
+      btn.addEventListener("click", function (e) {
+        e.preventDefault();
+        var name = btn.getAttribute("data-service-name");
+        var price = btn.getAttribute("data-service-price");
+        var select = document.getElementById("booking-service");
+        if (select) {
+          var matched = false;
+          Array.prototype.forEach.call(select.options, function (opt) {
+            if (opt.value === name || opt.text === name) { select.value = opt.value; matched = true; }
+          });
+          if (!matched) {
+            var opt = document.createElement("option");
+            opt.text = name; opt.value = name; opt.selected = true;
+            select.appendChild(opt);
+          }
+        }
+        var bookingSection = document.getElementById("booking");
+        if (bookingSection) scrollToEl(bookingSection);
+        if (typeof openModal === "function") {
+          openModal(name, "Mức giá tham khảo: " + price + ". Dịch vụ đã được chọn sẵn trong phiếu đặt lịch bên dưới — bạn chỉ cần điền họ tên và số điện thoại. Đây là bản Frontend Demo nên lịch hẹn chưa được gửi đi thật.");
+        }
+      });
+    });
+  }
+
+  function initBookingForm(openModal) {
+    var form = document.getElementById("booking-form");
+    var errorBox = document.getElementById("booking-error");
+    if (!form) return;
+    var dateInput = document.getElementById("booking-date");
+    if (dateInput) {
+      var today = new Date();
+      var yyyy = today.getFullYear();
+      var mm = String(today.getMonth() + 1).padStart(2, "0");
+      var dd = String(today.getDate()).padStart(2, "0");
+      dateInput.min = yyyy + "-" + mm + "-" + dd;
+    }
+    function showError(msg) {
+      if (!errorBox) return;
+      errorBox.textContent = msg;
+      errorBox.classList.remove("hidden");
+    }
+    function clearError() {
+      if (!errorBox) return;
+      errorBox.textContent = "";
+      errorBox.classList.add("hidden");
+    }
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      clearError();
+      var name = document.getElementById("booking-name").value.trim();
+      var phone = document.getElementById("booking-phone").value.trim();
+      var service = document.getElementById("booking-service").value;
+      var date = dateInput ? dateInput.value : "";
+      var time = document.getElementById("booking-time").value;
+      if (!name) { showError("Vui lòng nhập họ tên của bạn."); document.getElementById("booking-name").focus(); return; }
+      if (!phone || phone.replace(/[\s.]/g, "").length < 9) { showError("Vui lòng nhập số điện thoại hợp lệ (tối thiểu 9 số) để nhân viên liên hệ xác nhận."); document.getElementById("booking-phone").focus(); return; }
+      if (!service) { showError("Vui lòng chọn một dịch vụ."); document.getElementById("booking-service").focus(); return; }
+      var when = "chưa chọn ngày cụ thể";
+      if (date) {
+        var parts = date.split("-");
+        when = parts[2] + "/" + parts[1] + "/" + parts[0];
+        if (time) when += " · " + time;
+      } else if (time) {
+        when = "khung giờ " + time;
+      }
+      if (typeof openModal === "function") {
+        openModal(
+          "Đặt lịch thành công (Demo)",
+          "Cảm ơn " + name + "! Yêu cầu đặt lịch \"" + service + "\" (" + when + ") đã được ghi nhận trong bản Demo. Trong bản thật, nhân viên Nha Khoa Nụ Cười sẽ gọi lại số " + phone + " trong 15 phút để xác nhận. Không có dữ liệu nào được gửi đi hay lưu trữ."
+        );
+      }
+      form.reset();
+    });
+  }
+
+  function initFaqAccordion() {
+    var items = document.querySelectorAll(".faq-item");
+    items.forEach(function (item) {
+      var btn = item.querySelector(".faq-question");
+      var answer = item.querySelector(".faq-answer");
+      if (!btn || !answer) return;
+      btn.addEventListener("click", function () {
+        var willOpen = !item.classList.contains("is-open");
+        items.forEach(function (other) {
+          if (other !== item) {
+            other.classList.remove("is-open");
+            var ob = other.querySelector(".faq-question");
+            var oa = other.querySelector(".faq-answer");
+            if (ob) ob.setAttribute("aria-expanded", "false");
+            if (oa) oa.classList.add("hidden");
+          }
+        });
+        item.classList.toggle("is-open", willOpen);
+        btn.setAttribute("aria-expanded", String(willOpen));
+        answer.classList.toggle("hidden", !willOpen);
+      });
+    });
+  }
+
+  function initScrollRevealAndCounters() {
+    var prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var reveals = document.querySelectorAll(".reveal");
+    var counters = document.querySelectorAll("[data-counter]");
+    if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+      reveals.forEach(function (el) { el.classList.add("is-visible"); });
+      counters.forEach(function (el) { el.textContent = el.textContent; });
+      return;
+    }
+    var revealObserver = new IntersectionObserver(function (entries, observer) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { entry.target.classList.add("is-visible"); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(function (el) { revealObserver.observe(el); });
+
+    function animateCounter(el) {
+      var target = parseInt(el.getAttribute("data-counter"), 10);
+      var decimals = parseInt(el.getAttribute("data-decimal") || "0", 10);
+      var suffix = el.getAttribute("data-suffix") || "";
+      if (isNaN(target)) return;
+      var duration = 1100;
+      var startTime = performance.now();
+      function fmt(v) {
+        if (decimals > 0) return (v / Math.pow(10, decimals)).toFixed(decimals).replace(".", ",") + suffix;
+        return v.toLocaleString("vi-VN") + suffix;
+      }
+      function update(now) {
+        var progress = Math.min((now - startTime) / duration, 1);
+        var eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = fmt(Math.round(target * eased));
+        if (progress < 1) requestAnimationFrame(update);
+      }
+      requestAnimationFrame(update);
+    }
+    var statsSection = document.getElementById("statistics");
+    if (statsSection && counters.length > 0) {
+      var animated = false;
+      var statsObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting && !animated) {
+            animated = true;
+            counters.forEach(animateCounter);
+            statsObserver.disconnect();
+          }
+        });
+      }, { threshold: 0.25 });
+      statsObserver.observe(statsSection);
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    initHeaderAndBackToTop();
+    initMobileMenu();
+    initSmoothScrolling();
+    var openModal = initDemoModal();
+    initPricingFilterAndSearch(openModal);
+    initBookingForm(openModal);
+    initFaqAccordion();
+    initScrollRevealAndCounters();
+  });
+})();
