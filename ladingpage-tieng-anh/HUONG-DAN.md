@@ -54,6 +54,7 @@ Lưu ý: ảnh nên có tỉ lệ ngang (khóa học ~1200×750, hero ~1600×106
 
 - **Tên trung tâm, hotline, địa chỉ:** tìm và thay trực tiếp trong `index.html` (xuất hiện ở header, hero, form đăng ký và footer — nhớ đổi cả 2 cơ sở và số `0399xxxxxx`).
 - Số điện thoại trong mẫu đang để dạng che `0399xxxxxx` — thay bằng số thật của bạn trước khi dùng.
+- **Che thông tin liên hệ trong bản demo:** địa chỉ chỉ hiện 2–3 từ đầu (số nhà + tên đường) rồi thêm `xxxxxx` (ví dụ `88 Trần Thái Tông xxxxxx`), email chỉ hiện 2–3 ký tự đầu trước @ rồi thêm `@xxxxxx` (ví dụ `hel@xxxxxx`), điện thoại để dạng `0399xxxxxx` — che cả chữ hiển thị lẫn `href="tel:..."` / `href="mailto:..."`. Khi dùng thật, thay toàn bộ các chỗ che này bằng thông tin thật của bạn (địa chỉ xuất hiện ở mục đăng ký học thử và footer, email ở footer).
 - **Khóa học:** mỗi thẻ khóa học nằm trong mục `id="courses"` — sửa tên, mô tả, số buổi, giá trong thẻ `<article class="service-card">`.
 - **Học phí:** mỗi dòng trong mục `id="pricing"` — sửa tên khóa và số tiền trong `<span class="price-amount">`. Nhớ sửa cả `data-search` (từ khóa tìm kiếm, không dấu) nếu đổi tên khóa.
 - **Số liệu:** mục `id="statistics"` — sửa cả số trong `data-counter` (số thuần, ví dụ `8000`) và chữ hiển thị ban đầu (`8.000+`).
