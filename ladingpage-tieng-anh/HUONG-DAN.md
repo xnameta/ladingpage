@@ -52,7 +52,8 @@ Lưu ý: ảnh nên có tỉ lệ ngang (khóa học ~1200×750, hero ~1600×106
 
 ## Đổi chữ, số liệu, giá — sửa `index.html`
 
-- **Tên trung tâm, hotline, địa chỉ:** tìm và thay trực tiếp trong `index.html` (xuất hiện ở header, hero, form đăng ký và footer — nhớ đổi cả 2 cơ sở và số `024 7300 8899`).
+- **Tên trung tâm, hotline, địa chỉ:** tìm và thay trực tiếp trong `index.html` (xuất hiện ở header, hero, form đăng ký và footer — nhớ đổi cả 2 cơ sở và số `0399xxxxxx`).
+- Số điện thoại trong mẫu đang để dạng che `0399xxxxxx` — thay bằng số thật của bạn trước khi dùng.
 - **Khóa học:** mỗi thẻ khóa học nằm trong mục `id="courses"` — sửa tên, mô tả, số buổi, giá trong thẻ `<article class="service-card">`.
 - **Học phí:** mỗi dòng trong mục `id="pricing"` — sửa tên khóa và số tiền trong `<span class="price-amount">`. Nhớ sửa cả `data-search` (từ khóa tìm kiếm, không dấu) nếu đổi tên khóa.
 - **Số liệu:** mục `id="statistics"` — sửa cả số trong `data-counter` (số thuần, ví dụ `8000`) và chữ hiển thị ban đầu (`8.000+`).

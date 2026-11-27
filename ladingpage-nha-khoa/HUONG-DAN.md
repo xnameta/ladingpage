@@ -20,7 +20,8 @@ Mẫu landing page tĩnh cho phòng khám nha khoa (chỉ HTML + CSS + JS thuầ
 
 ## Đổi chữ / nội dung
 
-Mở file `index.html` bằng trình soạn thảo (Notepad, VS Code...), tìm đoạn chữ cần đổi và sửa trực tiếp: tên phòng khám, địa chỉ, số điện thoại `0909 123 456`, giá trong bảng giá, câu hỏi FAQ... Lưu file rồi tải lại trang.
+Mở file `index.html` bằng trình soạn thảo (Notepad, VS Code...), tìm đoạn chữ cần đổi và sửa trực tiếp: tên phòng khám, địa chỉ, số điện thoại `0399xxxxxx`, giá trong bảng giá, câu hỏi FAQ... Lưu file rồi tải lại trang.
+- Số điện thoại trong mẫu đang để dạng che `0399xxxxxx` — thay bằng số thật của bạn trước khi dùng.
 
 Lưu ý: số điện thoại xuất hiện ở nhiều chỗ (header, form đặt lịch, footer) — nhớ đổi hết. Giá trong bảng giá và trong thẻ dịch vụ là 2 chỗ riêng, đổi cả 2 cho khớp nhau.
 

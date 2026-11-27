@@ -174,7 +174,7 @@
     btn.addEventListener('click', function () {
       openModal(
         'Đăng ký tư vấn miễn phí',
-        'Đây là bản demo: form tư vấn chưa kết nối backend. Vui lòng điền form ở mục Liên hệ hoặc gọi hotline 0909 123 456 để được hỗ trợ thật.'
+        'Đây là bản demo: form tư vấn chưa kết nối backend. Vui lòng điền form ở mục Liên hệ hoặc gọi hotline 0399xxxxxx để được hỗ trợ thật.'
       );
     });
   });
@@ -184,7 +184,7 @@
       var price = btn.getAttribute('data-listing-price') || '';
       openModal(
         name,
-        'Giá tham khảo: ' + price + '. Đây là bản demo — để xem nhà thực tế và nhận bảng giá chi tiết, vui lòng gọi hotline 0909 123 456 hoặc gửi form tư vấn.'
+        'Giá tham khảo: ' + price + '. Đây là bản demo — để xem nhà thực tế và nhận bảng giá chi tiết, vui lòng gọi hotline 0399xxxxxx hoặc gửi form tư vấn.'
       );
     });
   });

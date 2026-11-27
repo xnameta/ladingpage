@@ -32,7 +32,8 @@ Lưu ý:
 
 Mở `index.html` bằng trình soạn thảo văn bản (Notepad, VS Code...) và sửa trực tiếp:
 
-- Tên spa, số điện thoại, địa chỉ: tìm `Sen Spa`, `0909 123 456`, `128 Nguyễn Huệ`.
+- Tên spa, số điện thoại, địa chỉ: tìm `Sen Spa`, `0399xxxxxx`, `128 Nguyễn Huệ`.
+- Số điện thoại trong mẫu đang để dạng che `0399xxxxxx` — thay bằng số thật của bạn trước khi dùng.
 - Tên dịch vụ, giá tiền: tìm trong phần `Dịch vụ` và `Bảng giá`.
 - Câu hỏi thường gặp: tìm trong phần `FAQ`.
 - **Lưu ý:** giá trong mẫu chỉ là giá minh họa cho bản demo.

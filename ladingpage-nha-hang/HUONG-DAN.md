@@ -44,8 +44,10 @@ Nguồn ảnh hiện tại (Unsplash, miễn phí dùng cho mục đích thươn
 ## Đổi chữ / giá / thông tin liên hệ
 
 Mở `index.html` bằng trình soạn thảo, tìm và sửa trực tiếp:
-tên nhà hàng, địa chỉ, số điện thoại `0909 123 456`, tên món, giá tiền,
+tên nhà hàng, địa chỉ, số điện thoại `0399xxxxxx`, tên món, giá tiền,
 câu hỏi FAQ. Lưu file rồi tải lại trình duyệt là thấy ngay.
+
+- Số điện thoại trong mẫu đang để dạng che `0399xxxxxx` — thay bằng số thật của bạn trước khi dùng.
 
 ## Đổi màu
 

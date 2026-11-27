@@ -20,7 +20,8 @@ Mở file `index.html` bằng trình duyệt là xem được ngay.
 ## 2. Đổi chữ, giá, số điện thoại
 
 - Mở file `index.html` bằng trình soạn thảo văn bản (Notepad, VS Code...), tìm đúng dòng chữ cần đổi và sửa trực tiếp rồi lưu lại.
-- Số hotline `0909 123 456`, email `lienhe@anculand.vn`, địa chỉ `123 Nguyễn Văn Linh, Quận 7, TP.HCM` xuất hiện ở header, mục liên hệ và footer — nhớ đổi đủ các chỗ (dùng tìm-kiếm-thay-thế toàn file).
+- Số hotline `0399xxxxxx`, email `lienhe@anculand.vn`, địa chỉ `123 Nguyễn Văn Linh, Quận 7, TP.HCM` xuất hiện ở header, mục liên hệ và footer — nhớ đổi đủ các chỗ (dùng tìm-kiếm-thay-thế toàn file).
+- Số điện thoại trong mẫu đang để dạng che `0399xxxxxx` — thay bằng số thật của bạn trước khi dùng.
 - Giá bất động sản: sửa trong từng thẻ `.listing-card` (cả chữ giá hiển thị và thuộc tính `data-listing-price` của nút "Xem chi tiết").
 - Số liệu thống kê (2.500+, 98%, 350+, 8 năm): sửa thuộc tính `data-counter` và `data-suffix` trong mục `#thong-ke`.
 

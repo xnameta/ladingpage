@@ -38,9 +38,10 @@ không khoảng trắng.
 
 Mở `index.html` bằng trình soạn thảo văn bản và sửa trực tiếp:
 
-- Tên thương hiệu, hotline, địa chỉ: tìm `PowerFit Gym`, `0904 555 888`,
+- Tên thương hiệu, hotline, địa chỉ: tìm `PowerFit Gym`, `0399xxxxxx`,
   `88 Trần Duy Hưng` (xuất hiện ở header, hero, form đăng ký và footer —
   nhớ đổi hết các chỗ).
+- Số điện thoại trong mẫu đang để dạng che `0399xxxxxx` — thay bằng số thật của bạn trước khi dùng.
 - Tiêu đề từng mục: tìm theo chữ trong trang (ví dụ `TẬP LUYỆN ĐA DẠNG...`).
 - Giá gói tập: sửa trong mục Bảng giá (`#pricing`), mỗi gói là một khối
   `<article class="pricing-item">`.
