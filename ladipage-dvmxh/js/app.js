@@ -279,6 +279,7 @@ let heroChartInstance = null;
 function initGrowthChart() {
     const ctx = document.getElementById('heroGrowthChart');
     if (!ctx) return;
+    if (typeof Chart === 'undefined') return; // Chart.js CDN chưa tải được: bỏ qua biểu đồ, giữ nguyên các tính năng khác
     const chartData = {
         '7d': {
             labels: ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'],
@@ -702,6 +703,34 @@ document.addEventListener('DOMContentLoaded', () => {
     if (btnTerms) btnTerms.addEventListener('click', () => openPolicyModal('terms'));
     if (btnRefund) btnRefund.addEventListener('click', () => openPolicyModal('refund'));
     if (btnApi) btnApi.addEventListener('click', () => openPolicyModal('api'));
+    // Link Điều khoản / Chính sách trong form đăng ký: mở modal chính sách thay vì nhảy tới bảng giá
+    const btnAuthTerms = document.getElementById('btn-auth-terms');
+    const btnAuthPrivacy = document.getElementById('btn-auth-privacy');
+    if (btnAuthTerms) btnAuthTerms.addEventListener('click', () => {
+        closeAuthModal();
+        openPolicyModal('terms');
+    });
+    if (btnAuthPrivacy) btnAuthPrivacy.addEventListener('click', () => {
+        closeAuthModal();
+        openPolicyModal('privacy');
+    });
+    // Icon mạng xã hội chưa có link thật: hiện toast hướng dẫn thay link
+    document.querySelectorAll('.btn-social-placeholder').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const name = btn.getAttribute('data-social') || 'mạng xã hội';
+            showToast(`Đây là mẫu demo — thay link ${name} của bạn tại đây!`, 'info');
+        });
+    });
+    // Link dịch vụ ở footer: cuộn tới mục dịch vụ và lọc đúng nền tảng
+    document.querySelectorAll('.footer-service-link').forEach(link => {
+        link.addEventListener('click', () => {
+            const cat = link.getAttribute('data-cat') || 'all';
+            const section = document.getElementById('services');
+            if (section) section.scrollIntoView({ behavior: 'smooth' });
+            const tab = document.querySelector(`.service-tab-btn[data-cat="${cat}"]`);
+            if (tab) tab.click();
+        });
+    });
     if (btnFaqSupport) btnFaqSupport.addEventListener('click', () => {
         window.open('https://t.me/sub24h_cskh', '_blank');
     });
