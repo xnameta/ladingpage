@@ -20,8 +20,8 @@ Mở file `index.html` bằng trình duyệt là xem được ngay.
 ## 2. Đổi chữ, giá, số điện thoại
 
 - Mở file `index.html` bằng trình soạn thảo văn bản (Notepad, VS Code...), tìm đúng dòng chữ cần đổi và sửa trực tiếp rồi lưu lại.
-- Số hotline `0399xxxxxx`, email `lienhe@anculand.vn`, địa chỉ `123 Nguyễn Văn Linh, Quận 7, TP.HCM` xuất hiện ở header, mục liên hệ và footer — nhớ đổi đủ các chỗ (dùng tìm-kiếm-thay-thế toàn file).
-- Số điện thoại trong mẫu đang để dạng che `0399xxxxxx` — thay bằng số thật của bạn trước khi dùng.
+- Số hotline `0399xxxxxx`, email `lie@xxxxxx`, địa chỉ `123 Nguyễn Văn Linh xxxxxx` xuất hiện ở header, mục liên hệ và footer — nhớ đổi đủ các chỗ (dùng tìm-kiếm-thay-thế toàn file).
+- **Che thông tin liên hệ trong mẫu demo:** địa chỉ chỉ giữ 2–3 từ đầu rồi thêm `xxxxxx` (ví dụ `123 Nguyễn Văn Linh, Quận 7, TP.HCM` → `123 Nguyễn Văn Linh xxxxxx`); email chỉ giữ 2–3 ký tự đầu trước `@` rồi `@xxxxxx` (ví dụ `lienhe@anculand.vn` → `lie@xxxxxx`); điện thoại để dạng `0399xxxxxx`. Thay bằng thông tin thật của bạn trước khi dùng.
 - Giá bất động sản: sửa trong từng thẻ `.listing-card` (cả chữ giá hiển thị và thuộc tính `data-listing-price` của nút "Xem chi tiết").
 - Số liệu thống kê (2.500+, 98%, 350+, 8 năm): sửa thuộc tính `data-counter` và `data-suffix` trong mục `#thong-ke`.
 
@@ -39,7 +39,9 @@ Mở file `index.html` bằng trình duyệt là xem được ngay.
 
 - Form "Nhận Tư Vấn Miễn Phí" hiện chỉ là **bản demo**: gửi hợp lệ sẽ hiện thông báo cảm ơn, **không gửi đi thật**.
 - Muốn nhận form thật thì nối form tới dịch vụ nhận form (ví dụ Formspree, Google Forms) hoặc backend riêng.
-- Các nút "Tư vấn miễn phí" và "Xem chi tiết" mở hộp thoại demo — sửa nội dung hộp thoại trong file `assets/js/main.js` (hàm `openModal`).
+- Các nút "Tư vấn miễn phí" điền sẵn form "Nhận Tư Vấn Miễn Phí" (ghi chú đã điền sẵn) rồi cuộn tới form; nút "Xem chi tiết" mở hộp thoại chi tiết tin đăng đó kèm nút "Đăng ký tư vấn tin này" (bấm sẽ điền sẵn form với đúng tin đăng); nút "Tìm hiểu thêm" ở thẻ dịch vụ mở hộp thoại chi tiết dịch vụ kèm nút đăng ký tư vấn. Nội dung hộp thoại sửa trong file `assets/js/main.js` (hàm `openModal`, `prefillConsultForm`).
+- Link "Chính sách bảo mật" / "Điều khoản dịch vụ" ở cuối trang mở hộp thoại với nội dung demo ngắn — thay bằng nội dung thật trong `assets/js/main.js` (biến `policyTexts`).
+- Icon mạng xã hội (Facebook, TikTok, YouTube) ở footer chưa gắn link thật — bấm sẽ mở hộp thoại nhắc thay link; để gắn link thật, thay nút đó bằng thẻ `<a href="https://...">` trong `index.html`.
 
 ## 5. Nguồn ảnh
 

@@ -139,15 +139,27 @@
     });
   });
 
-  // ---------- 7. Modal demo ----------
+  // ---------- 7. Modal demo (có thêm nút hành động phụ, ví dụ "Đăng ký tư vấn") ----------
   var modal = $('#demo-modal');
   var modalTitle = $('#modal-title');
   var modalBody = $('#modal-body');
+  var modalActionBtn = $('#modal-action-btn');
+  var modalActionHandler = null;
 
-  function openModal(title, body) {
+  function openModal(title, body, action) {
     if (!modal) return;
     if (modalTitle) modalTitle.textContent = title;
     if (modalBody) modalBody.textContent = body;
+    if (modalActionBtn) {
+      if (action && action.label) {
+        modalActionBtn.textContent = action.label;
+        modalActionBtn.hidden = false;
+        modalActionHandler = action.onClick || null;
+      } else {
+        modalActionBtn.hidden = true;
+        modalActionHandler = null;
+      }
+    }
     modal.hidden = false;
     document.body.style.overflow = 'hidden';
   }
@@ -160,6 +172,13 @@
   var modalConfirm = $('#modal-confirm-btn');
   if (modalClose) modalClose.addEventListener('click', closeModal);
   if (modalConfirm) modalConfirm.addEventListener('click', closeModal);
+  if (modalActionBtn) {
+    modalActionBtn.addEventListener('click', function () {
+      var handler = modalActionHandler;
+      closeModal();
+      if (handler) handler();
+    });
+  }
   if (modal) {
     modal.addEventListener('click', function (e) {
       if (e.target === modal) closeModal();
@@ -169,29 +188,99 @@
     });
   }
 
-  // Nút "Tư vấn miễn phí" / "Xem chi tiết" mở modal demo
+  // ---------- 7b. Điền sẵn form tư vấn rồi cuộn tới form (pattern dùng chung) ----------
+  var form = $('#consult-form');
+  var formSuccess = $('#form-success');
+  function prefillConsultForm(need, note) {
+    var needSelect = $('#need');
+    var noteField = $('#note');
+    if (need && needSelect) {
+      var ok = $$('option', needSelect).some(function (o) { return o.value === need; });
+      if (ok) needSelect.value = need;
+    }
+    if (note && noteField) noteField.value = note;
+    var contact = $('#lien-he');
+    if (contact) contact.scrollIntoView({ behavior: 'smooth' });
+    var nameField = $('#fullname');
+    if (nameField) setTimeout(function () { nameField.focus({ preventScroll: true }); }, 600);
+  }
+
+  // Nút "Tư vấn miễn phí" / "Gặp chuyên viên tư vấn" / "Nhận tư vấn ngay"
+  // -> điền sẵn form tư vấn rồi cuộn tới form
   $$('[data-demo-action="consult"]').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      openModal(
-        'Đăng ký tư vấn miễn phí',
-        'Đây là bản demo: form tư vấn chưa kết nối backend. Vui lòng điền form ở mục Liên hệ hoặc gọi hotline 0399xxxxxx để được hỗ trợ thật.'
-      );
+      prefillConsultForm('', 'Tôi muốn được tư vấn miễn phí về bất động sản.');
     });
   });
+
+  // Nút "Xem chi tiết" ở thẻ tin đăng -> modal chi tiết tin đó + nút đăng ký tư vấn tin đó
   $$('[data-listing-name]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var name = btn.getAttribute('data-listing-name') || '';
       var price = btn.getAttribute('data-listing-price') || '';
+      var card = btn.closest('.listing-card');
+      var type = card ? card.getAttribute('data-type') : '';
+      var needMap = { 'can-ho': 'mua-can-ho', 'nha-pho': 'mua-nha-pho', 'dat-nen': 'mua-dat-nen', 'cho-thue': 'thue-nha' };
+      var specsEl = card ? $('.listing-specs', card) : null;
+      var locEl = card ? $('.listing-location', card) : null;
+      var specs = specsEl ? specsEl.textContent : '';
+      var loc = locEl ? locEl.textContent : '';
       openModal(
         name,
-        'Giá tham khảo: ' + price + '. Đây là bản demo — để xem nhà thực tế và nhận bảng giá chi tiết, vui lòng gọi hotline 0399xxxxxx hoặc gửi form tư vấn.'
+        'Giá tham khảo: ' + price + '. ' + loc + ' — ' + specs + '. Đây là bản demo — để xem nhà thực tế và nhận bảng giá chi tiết, bấm "Đăng ký tư vấn tin này" hoặc gọi hotline 0399xxxxxx.',
+        {
+          label: 'Đăng ký tư vấn tin này',
+          onClick: function () {
+            prefillConsultForm(needMap[type] || '', 'Tôi quan tâm tới tin đăng: ' + name + ' — giá ' + price + '. Xin gửi thêm thông tin và lịch xem nhà.');
+          }
+        }
+      );
+    });
+  });
+
+  // Nút "Tìm hiểu thêm" ở thẻ dịch vụ -> modal chi tiết dịch vụ + đăng ký tư vấn
+  $$('[data-service-name]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var name = btn.getAttribute('data-service-name') || '';
+      var desc = btn.getAttribute('data-service-desc') || '';
+      var need = btn.getAttribute('data-service-need') || '';
+      openModal(
+        name,
+        desc + ' Để lại thông tin, chuyên viên An Cư Land sẽ gọi lại trong 30 phút (giờ hành chính).',
+        {
+          label: 'Đăng ký tư vấn',
+          onClick: function () {
+            prefillConsultForm(need, 'Tôi muốn được tư vấn về dịch vụ: ' + name + '.');
+          }
+        }
+      );
+    });
+  });
+
+  // Link footer "Chính sách bảo mật" / "Điều khoản dịch vụ" -> modal nội dung demo ngắn
+  var policyTexts = {
+    privacy: ['Chính sách bảo mật (bản demo)', 'Bản demo: An Cư Land cam kết bảo mật tuyệt đối thông tin cá nhân của khách hàng, chỉ dùng để tư vấn và không chia sẻ cho bên thứ ba. Thay đoạn này bằng chính sách bảo mật thật của bạn trước khi dùng.'],
+    terms: ['Điều khoản dịch vụ (bản demo)', 'Bản demo: Giá và thông tin bất động sản trên trang chỉ mang tính tham khảo và có thể thay đổi theo thị trường. Giao dịch chỉ hoàn tất khi hai bên ký hợp đồng tại phòng công chứng. Thay đoạn này bằng điều khoản thật của bạn trước khi dùng.']
+  };
+  $$('[data-policy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var t = policyTexts[btn.getAttribute('data-policy')];
+      if (t) openModal(t[0], t[1]);
+    });
+  });
+
+  // Icon mạng xã hội chưa có link thật -> modal hướng dẫn thay link
+  $$('[data-social]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var name = btn.getAttribute('data-social') || 'mạng xã hội';
+      openModal(
+        'Thay link ' + name + ' của bạn tại đây',
+        'Trang ' + name + ' của An Cư Land chưa được gắn link thật. Mở file index.html, tìm nút mạng xã hội trong footer và thay bằng địa chỉ trang ' + name + ' thật của bạn.'
       );
     });
   });
 
   // ---------- 8. Form tư vấn (demo, không gửi thật) ----------
-  var form = $('#consult-form');
-  var formSuccess = $('#form-success');
   if (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();

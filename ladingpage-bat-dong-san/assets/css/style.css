@@ -1195,3 +1195,68 @@ img {
     grid-template-columns: 1fr;
   }
 }
+
+/* Thuộc tính hidden phải thắng display:inline-flex của .btn */
+#modal-action-btn[hidden] {
+  display: none;
+}
+
+/* Nút "Tìm hiểu thêm" ở thẻ dịch vụ giờ là <button> nhưng giữ y hệt kiểu link */
+button.btn-link {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Icon mạng xã hội ở footer (chưa có link thật -> bấm mở modal hướng dẫn thay link) */
+.social-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.social-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--mau-trang);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.social-btn:hover {
+  background: var(--mau-phu);
+  border-color: var(--mau-phu);
+}
+
+.social-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+/* Link Chính sách / Điều khoản ở footer-bottom */
+.footer-policy {
+  margin-top: 8px;
+}
+
+.footer-policy-link {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.footer-policy-link:hover {
+  color: var(--mau-trang);
+}
