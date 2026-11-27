@@ -249,7 +249,7 @@
         </div>
 
         <div class="projects-grid" id="projects-grid">
-          <article class="project-card glass-card reveal" data-status="building">
+          <article class="project-card glass-card reveal" data-status="building" data-project="sub24h">
             <div class="project-card__media">
               <img src="assets/images/project-streams.jpg" alt="Minh họa nền tảng SUB24H" loading="lazy" />
               <span class="status-pill status-pill--building">Đang xây dựng</span>
@@ -265,10 +265,11 @@
                 <li>Python</li>
                 <li>Automation</li>
               </ul>
+              <button type="button" class="project-card__cta" data-project="sub24h">Xem chi tiết <span aria-hidden="true">&rarr;</span></button>
             </div>
           </article>
 
-          <article class="project-card glass-card reveal" data-status="exploring">
+          <article class="project-card glass-card reveal" data-status="exploring" data-project="liscam">
             <div class="project-card__media">
               <img src="assets/images/project-prism.jpg" alt="Minh họa nền tảng LISCam" loading="lazy" />
               <span class="status-pill status-pill--exploring">Đang khám phá</span>
@@ -283,10 +284,11 @@
                 <li>JavaScript</li>
                 <li>Backend API</li>
               </ul>
+              <button type="button" class="project-card__cta" data-project="liscam">Xem chi tiết <span aria-hidden="true">&rarr;</span></button>
             </div>
           </article>
 
-          <article class="project-card glass-card reveal" data-status="building">
+          <article class="project-card glass-card reveal" data-status="building" data-project="truyenaudio">
             <div class="project-card__media">
               <img src="assets/images/project-audio.jpg" alt="Minh họa nền tảng TruyenAudio" loading="lazy" />
               <span class="status-pill status-pill--building">Đang xây dựng</span>
@@ -301,10 +303,11 @@
                 <li>Audio Streaming</li>
                 <li>Python</li>
               </ul>
+              <button type="button" class="project-card__cta" data-project="truyenaudio">Xem chi tiết <span aria-hidden="true">&rarr;</span></button>
             </div>
           </article>
 
-          <article class="project-card glass-card reveal" data-status="exploring">
+          <article class="project-card glass-card reveal" data-status="exploring" data-project="ai-video-studio">
             <div class="project-card__media">
               <img src="assets/images/project-prism.jpg" alt="Minh họa AI Video Studio" loading="lazy" />
               <span class="status-pill status-pill--exploring">Đang khám phá</span>
@@ -319,10 +322,11 @@
                 <li>Video Gen</li>
                 <li>Creative Tech</li>
               </ul>
+              <button type="button" class="project-card__cta" data-project="ai-video-studio">Xem chi tiết <span aria-hidden="true">&rarr;</span></button>
             </div>
           </article>
 
-          <article class="project-card glass-card reveal" data-status="concept">
+          <article class="project-card glass-card reveal" data-status="concept" data-project="ai-automation">
             <div class="project-card__media">
               <img src="assets/images/project-streams.jpg" alt="Minh họa AI Automation" loading="lazy" />
               <span class="status-pill status-pill--concept">Ý tưởng</span>
@@ -338,6 +342,7 @@
                 <li>AI Agents</li>
                 <li>Linux</li>
               </ul>
+              <button type="button" class="project-card__cta" data-project="ai-automation">Xem chi tiết <span aria-hidden="true">&rarr;</span></button>
             </div>
           </article>
         </div>
@@ -516,6 +521,25 @@
       <path d="M12 19V5M5 12l7-7 7 7" stroke-linecap="round" stroke-linejoin="round" />
     </svg>
   </button>
+
+
+  <!-- Project detail modal (mở khi bấm vào thẻ dự án) -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" hidden>
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__panel glass-card" role="document">
+      <button type="button" class="modal__close" data-modal-close aria-label="Đóng cửa sổ chi tiết">&times;</button>
+      <span class="modal__status" id="project-modal-status"></span>
+      <h3 class="modal__title" id="project-modal-title"></h3>
+      <p class="modal__desc" id="project-modal-desc"></p>
+      <ul class="tech-tags modal__tags" id="project-modal-tags" aria-label="Công nghệ liên quan"></ul>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="project-modal-visit">Xem dự án</button>
+        <button type="button" class="btn btn--ghost" data-modal-close>Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="assets/js/main.js"></script>
 </body>

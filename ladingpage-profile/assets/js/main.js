@@ -181,4 +181,135 @@
       });
     }
   }
+  // 6. Project Detail Modal + Toast
+  // Thẻ dự án chưa có URL thật nên bấm vào mở modal chi tiết;
+  // nút "Xem dự án" trong modal hiện toast hướng dẫn thay link.
+  const PROJECT_DETAILS = {
+    sub24h: {
+      title: "SUB24H",
+      status: "Đang xây dựng",
+      statusClass: "",
+      desc: "Nền tảng dịch vụ tiếp thị mạng xã hội, tập trung vào giao diện trực quan và tự động hóa quy trình xử lý. Demo hiện tại gồm trang dịch vụ, bảng giá và quy trình đặt hàng tự động.",
+      tags: ["Web", "PHP", "Python", "Automation"]
+    },
+    liscam: {
+      title: "LISCam",
+      status: "Đang khám phá",
+      statusClass: "modal__status--exploring",
+      desc: "Nền tảng mạng xã hội thử nghiệm hướng tới trải nghiệm kết nối và chia sẻ nội dung số hiện đại. Đang nghiên cứu luồng đăng bài, tương tác và cá nhân hóa bảng tin.",
+      tags: ["Web", "JavaScript", "Backend API"]
+    },
+    truyenaudio: {
+      title: "TruyenAudio",
+      status: "Đang xây dựng",
+      statusClass: "",
+      desc: "Nền tảng nghe truyện audio trực tuyến với trải nghiệm phát mượt mà và tổ chức nội dung tối giản. Đang hoàn thiện trình phát, danh mục truyện và chế độ nghe liên tục.",
+      tags: ["Web", "Audio Streaming", "Python"]
+    },
+    "ai-video-studio": {
+      title: "AI Video Studio",
+      status: "Đang khám phá",
+      statusClass: "modal__status--exploring",
+      desc: "Không gian thử nghiệm tạo video điện ảnh bằng AI, nghiên cứu kịch bản đa góc quay và xử lý hình ảnh. Đang thử nghiệm các mô hình tạo video và quy trình dựng tự động.",
+      tags: ["AI APIs", "Video Gen", "Creative Tech"]
+    },
+    "ai-automation": {
+      title: "AI Automation",
+      status: "Ý tưởng",
+      statusClass: "modal__status--concept",
+      desc: "Hệ thống tự động hóa và quy trình hỗ trợ lập trình viên, kết nối AI Agent với các tác vụ kỹ thuật hằng ngày. Ý tưởng đang được phác thảo: tự động triển khai, giám sát và báo cáo.",
+      tags: ["Python", "Codex", "AI Agents", "Linux"]
+    }
+  };
+
+  const projectModal = document.getElementById("project-modal");
+  const toast = document.getElementById("toast");
+  let toastTimer = null;
+  let lastFocusedElement = null;
+
+  function showToast(message) {
+    if (!toast) return;
+    toast.textContent = message;
+    toast.hidden = false;
+    requestAnimationFrame(function () {
+      toast.classList.add("is-visible");
+    });
+    if (toastTimer) window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () {
+      toast.classList.remove("is-visible");
+      window.setTimeout(function () {
+        toast.hidden = true;
+      }, 350);
+    }, 3500);
+  }
+
+  function openProjectModal(slug) {
+    const detail = PROJECT_DETAILS[slug];
+    if (!detail || !projectModal) return;
+
+    const statusEl = document.getElementById("project-modal-status");
+    const titleEl = document.getElementById("project-modal-title");
+    const descEl = document.getElementById("project-modal-desc");
+    const tagsEl = document.getElementById("project-modal-tags");
+
+    if (statusEl) {
+      statusEl.textContent = detail.status;
+      statusEl.className = "modal__status" + (detail.statusClass ? " " + detail.statusClass : "");
+    }
+    if (titleEl) titleEl.textContent = detail.title;
+    if (descEl) descEl.textContent = detail.desc;
+    if (tagsEl) {
+      tagsEl.innerHTML = "";
+      detail.tags.forEach(function (tag) {
+        const li = document.createElement("li");
+        li.textContent = tag;
+        tagsEl.appendChild(li);
+      });
+    }
+
+    lastFocusedElement = document.activeElement;
+    projectModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    const closeBtn = projectModal.querySelector(".modal__close");
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeProjectModal() {
+    if (!projectModal || projectModal.hidden) return;
+    projectModal.hidden = true;
+    document.body.style.overflow = "";
+    if (lastFocusedElement && lastFocusedElement.focus) {
+      lastFocusedElement.focus();
+    }
+  }
+
+  if (projectModal) {
+    projectCards.forEach(function (card) {
+      card.addEventListener("click", function () {
+        openProjectModal(card.getAttribute("data-project"));
+      });
+      card.setAttribute("tabindex", "0");
+      card.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          openProjectModal(card.getAttribute("data-project"));
+        }
+      });
+    });
+
+    projectModal.querySelectorAll("[data-modal-close]").forEach(function (el) {
+      el.addEventListener("click", closeProjectModal);
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") closeProjectModal();
+    });
+
+    const visitBtn = document.getElementById("project-modal-visit");
+    if (visitBtn) {
+      visitBtn.addEventListener("click", function () {
+        showToast("Thay link dự án của bạn tại đây");
+      });
+    }
+  }
 })();
