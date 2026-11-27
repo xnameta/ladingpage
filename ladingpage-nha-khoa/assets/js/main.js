@@ -65,8 +65,8 @@
   function initSmoothScrolling() {
     var navLinks = document.querySelectorAll(".nav-link");
     document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
-      // Pricing/service shortcuts have their own handlers.
-      if (anchor.hasAttribute("data-explore-service") || anchor.hasAttribute("data-service-name")) return;
+      // Service/pricing shortcuts have their own handlers.
+      if (anchor.hasAttribute("data-service-name")) return;
       anchor.addEventListener("click", function (e) {
         var targetId = anchor.getAttribute("href");
         if (!targetId || targetId === "#") return;
@@ -150,19 +150,6 @@
       });
     });
     if (searchInput) searchInput.addEventListener("input", applyFilter);
-
-    document.querySelectorAll("[data-explore-service]").forEach(function (btn) {
-      btn.addEventListener("click", function (e) {
-        e.preventDefault();
-        var category = btn.getAttribute("data-explore-service");
-        var matchingTab = Array.prototype.find.call(tabs, function (t) {
-          return t.getAttribute("data-filter") === category;
-        });
-        if (matchingTab) matchingTab.click();
-        var pricingSection = document.getElementById("pricing");
-        if (pricingSection) scrollToEl(pricingSection);
-      });
-    });
 
     document.querySelectorAll("[data-service-name]").forEach(function (btn) {
       btn.addEventListener("click", function (e) {

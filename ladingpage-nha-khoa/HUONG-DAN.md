@@ -22,6 +22,7 @@ Mẫu landing page tĩnh cho phòng khám nha khoa (chỉ HTML + CSS + JS thuầ
 
 Mở file `index.html` bằng trình soạn thảo (Notepad, VS Code...), tìm đoạn chữ cần đổi và sửa trực tiếp: tên phòng khám, địa chỉ, số điện thoại `0399xxxxxx`, giá trong bảng giá, câu hỏi FAQ... Lưu file rồi tải lại trang.
 - Số điện thoại trong mẫu đang để dạng che `0399xxxxxx` — thay bằng số thật của bạn trước khi dùng.
+- **Che thông tin liên hệ (mẫu demo):** địa chỉ chỉ giữ 2–3 từ đầu, phần còn lại thay bằng `xxxxxx` (vd `256 Lê Lợi xxxxxx`); email giữ 2–3 ký tự đầu trước `@`, phần còn lại thay bằng `xxxxxx` (vd `hel@xxxxxx`, kể cả trong link `mailto:`); số điện thoại để dạng `0399xxxxxx`. Khi dùng thật, thay cả 3 bằng thông tin thật của phòng khám ở mọi chỗ xuất hiện (header, mục liên hệ, footer, form đặt lịch).
 
 Lưu ý: số điện thoại xuất hiện ở nhiều chỗ (header, form đặt lịch, footer) — nhớ đổi hết. Giá trong bảng giá và trong thẻ dịch vụ là 2 chỗ riêng, đổi cả 2 cho khớp nhau.
 
