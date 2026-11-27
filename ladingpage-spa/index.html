@@ -43,6 +43,7 @@
           <li><a href="#hero" class="nav-link active">Trang chủ</a></li>
           <li><a href="#services" class="nav-link">Dịch vụ</a></li>
           <li><a href="#features" class="nav-link">Vì sao chọn</a></li>
+          <li><a href="#gallery" class="nav-link">Không gian</a></li>
           <li><a href="#pricing" class="nav-link">Bảng giá</a></li>
           <li><a href="#booking" class="nav-link">Đặt lịch</a></li>
           <li><a href="#faq" class="nav-link">FAQ</a></li>
@@ -112,20 +113,8 @@
 
         <div class="hero-visual reveal">
           <div class="hero-card">
-            <div class="hero-card-art" aria-hidden="true">
-              <svg class="hero-lotus" viewBox="0 0 200 200" fill="none" aria-hidden="true">
-                <circle cx="100" cy="100" r="96" fill="rgba(255,255,255,0.35)"/>
-                <circle cx="100" cy="100" r="78" fill="rgba(255,255,255,0.45)"/>
-                <path d="M100 42c11 16 17 30 17 44a17 17 0 01-34 0c0-14 6-28 17-44z" fill="#2F5D50"/>
-                <path d="M58 66c17 3 31 12 39 28-17 2-32-5-40-16-2.5-4-2-8 1-12z" fill="#4A7A68"/>
-                <path d="M142 66c-17 3-31 12-39 28 17 2 32-5 40-16 2.5-4 2-8-1-12z" fill="#4A7A68"/>
-                <path d="M46 108c15 0 30 4 39 14-12 11-28 12-37 5-6-4.5-6-13-2-19z" fill="#C08A5E"/>
-                <path d="M154 108c-15 0-30 4-39 14 12 11 28 12 37 5 6-4.5 6-13 2-19z" fill="#C08A5E"/>
-                <path d="M72 138c9-4.5 18.5-6 28-6s19 1.5 28 6c-9 4.5-18.5 6-28 6s-19-1.5-28-6z" fill="#B76E79"/>
-              </svg>
-              <span class="hero-petal hero-petal-1" aria-hidden="true"></span>
-              <span class="hero-petal hero-petal-2" aria-hidden="true"></span>
-              <span class="hero-petal hero-petal-3" aria-hidden="true"></span>
+            <div class="hero-card-art">
+              <img src="assets/images/hero.jpg" alt="Massage thư giãn với tinh dầu tại Sen Spa" class="hero-photo" loading="eager">
             </div>
             <div class="hero-card-body">
               <div class="hero-card-row">
@@ -157,9 +146,10 @@
 
         <div class="services-grid">
           <article class="service-card reveal">
-            <div class="service-icon-wrap" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="9" r="6" stroke="currentColor" stroke-width="1.7"/><path d="M12 3v1.5M6.5 5.5L7.6 7M17.5 5.5L16.4 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M5 21c1.5-2.5 4-4 7-4s5.5 1.5 7 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <div class="service-photo">
+              <img src="assets/images/dich-vu-1.jpg" alt="Chăm sóc da mặt với mặt nạ thiên nhiên tại Sen Spa" loading="lazy">
             </div>
+            <div class="service-body">
             <span class="service-tag">Bán chạy</span>
             <h3 class="service-name">Chăm sóc da mặt</h3>
             <p class="service-desc">Làm sạch sâu, cấp ẩm và phục hồi làn da với mặt nạ thiên nhiên. Soi da và tư vấn liệu trình miễn phí trước khi làm.</p>
@@ -167,24 +157,28 @@
               <span class="service-price">Từ 349.000đ</span>
               <button type="button" class="btn-link" data-explore-service="Chăm sóc da">Xem giá <span aria-hidden="true">→</span></button>
             </div>
+            </div>
           </article>
 
           <article class="service-card reveal">
-            <div class="service-icon-wrap" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.3-9.5-9C.8 8.4 2.5 5 5.8 5c2 0 3.4 1.1 4.2 2.4h4c.8-1.3 2.2-2.4 4.2-2.4 3.3 0 5 3.4 3.3 7-2.5 4.7-9.5 9-9.5 9z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 7.4V12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <div class="service-photo">
+              <img src="assets/images/dich-vu-2.jpg" alt="Massage đá nóng thư giãn tại Sen Spa" loading="lazy">
             </div>
+            <div class="service-body">
             <h3 class="service-name">Massage thư giãn</h3>
             <p class="service-desc">Massage body toàn thân, massage đá nóng và bấm huyệt vai gáy giúp giải tỏa căng thẳng sau ngày dài làm việc.</p>
             <div class="service-foot">
               <span class="service-price">Từ 399.000đ</span>
               <button type="button" class="btn-link" data-explore-service="Massage">Xem giá <span aria-hidden="true">→</span></button>
             </div>
+            </div>
           </article>
 
           <article class="service-card reveal">
-            <div class="service-icon-wrap" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3c-4 4-6 7-6 10.5a6 6 0 0012 0C18 10 16 7 12 3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.5 13.5a2.5 2.5 0 002.5 2.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <div class="service-photo">
+              <img src="assets/images/dich-vu-3.jpg" alt="Không gian gội đầu dưỡng sinh tại Sen Spa" loading="lazy">
             </div>
+            <div class="service-body">
             <span class="service-tag tag-rose">Được yêu thích</span>
             <h3 class="service-name">Gội đầu dưỡng sinh</h3>
             <p class="service-desc">Gội đầu thảo dược kết hợp massage đầu, cổ, vai gáy. Giúp ngủ ngon, giảm đau đầu và nuôi dưỡng da đầu khỏe mạnh.</p>
@@ -192,41 +186,48 @@
               <span class="service-price">Từ 199.000đ</span>
               <button type="button" class="btn-link" data-explore-service="Gội đầu">Xem giá <span aria-hidden="true">→</span></button>
             </div>
+            </div>
           </article>
 
           <article class="service-card reveal">
-            <div class="service-icon-wrap" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5l1.8 4.6 4.9.4-3.7 3.2 1.1 4.8L12 12.9 7.9 15.5 9 10.7 5.3 7.5l4.9-.4L12 2.5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M5 19.5h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <div class="service-photo">
+              <img src="assets/images/dich-vu-4.jpg" alt="Khăn ấm, tinh dầu và nến thơm chuẩn bị cho liệu trình spa" loading="lazy">
             </div>
+            <div class="service-body">
             <h3 class="service-name">Triệt lông công nghệ mới</h3>
             <p class="service-desc">Triệt lông bằng ánh sáng IPL thế hệ mới, nhẹ nhàng, không đau rát, phù hợp cả vùng da nhạy cảm. Bảo hành hiệu quả.</p>
             <div class="service-foot">
               <span class="service-price">Từ 149.000đ</span>
               <button type="button" class="btn-link" data-explore-service="Triệt lông">Xem giá <span aria-hidden="true">→</span></button>
             </div>
+            </div>
           </article>
 
           <article class="service-card reveal">
-            <div class="service-icon-wrap" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M12 2.5v1.5M12 20v1.5M2.5 12H4M20 12h1.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <div class="service-photo">
+              <img src="assets/images/dich-vu-5.jpg" alt="Sản phẩm dưỡng thể chăm sóc da tại Sen Spa" loading="lazy">
             </div>
+            <div class="service-body">
             <h3 class="service-name">Dưỡng thể &amp; tắm trắng</h3>
             <p class="service-desc">Tẩy tế bào chết toàn thân, ủ dưỡng trắng bằng sữa non và thảo dược, cho làn da đều màu, mịn màng và sáng khỏe.</p>
             <div class="service-foot">
               <span class="service-price">Từ 899.000đ</span>
               <button type="button" class="btn-link" data-explore-service="Dưỡng thể">Xem giá <span aria-hidden="true">→</span></button>
             </div>
+            </div>
           </article>
 
           <article class="service-card reveal">
-            <div class="service-icon-wrap" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M7 3.5h10v4.5a5 5 0 01-10 0V3.5z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 12.5V20M12 12.5V21M15 12.5V20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <div class="service-photo">
+              <img src="assets/images/dich-vu-6.jpg" alt="Chăm sóc móng với sơn gel bền màu" loading="lazy">
             </div>
+            <div class="service-body">
             <h3 class="service-name">Chăm sóc móng</h3>
             <p class="service-desc">Cắt da, dưỡng móng, sơn gel bền màu với bảng màu đa dạng. Dụng cụ tiệt trùng riêng cho từng khách, an toàn tuyệt đối.</p>
             <div class="service-foot">
               <span class="service-price">Từ 249.000đ</span>
               <button type="button" class="btn-link" data-explore-service="Chăm sóc móng">Xem giá <span aria-hidden="true">→</span></button>
+            </div>
             </div>
           </article>
         </div>
@@ -290,6 +291,33 @@
             <h3 class="feature-title">Ưu đãi thành viên thân thiết</h3>
             <p class="feature-desc">Tích điểm mỗi lần sử dụng dịch vụ, đổi quà và nhận ưu đãi sinh nhật. Khách lần đầu giảm ngay 20%.</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SECTION 4B: GALLERY - KHONG GIAN SPA -->
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">KHÔNG GIAN SEN SPA</span>
+          <h2 class="section-title">THƯ GIÃN TRONG TỪNG KHOẢNH KHẮC</h2>
+          <p class="section-subtitle">Một góc nhỏ không gian và liệu trình tại Sen Spa — yên tĩnh, ấm áp và thơm mùi thảo dược.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal">
+            <img src="assets/images/khong-gian-1.jpg" alt="Massage đá nóng tại Sen Spa" loading="lazy">
+            <figcaption>Massage đá nóng</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="assets/images/khong-gian-2.jpg" alt="Massage lưng thư giãn tại Sen Spa" loading="lazy">
+            <figcaption>Massage lưng thư giãn</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="assets/images/khong-gian-3.jpg" alt="Tinh dầu thiên nhiên dùng trong liệu trình tại Sen Spa" loading="lazy">
+            <figcaption>Tinh dầu thiên nhiên</figcaption>
+          </figure>
         </div>
       </div>
     </section>

@@ -4,10 +4,12 @@
    ========================================================================== */
 
 :root {
+  /* Màu nền & chữ — đổi mã màu ở đây là đổi toàn trang */
   --bg-primary: #FBF7F1;
   --bg-secondary: #FFFFFF;
   --bg-soft: #F3EDE3;
   --bg-elevated: rgba(255, 255, 255, 0.85);
+  /* Màu chủ đạo (xanh lá sen) và màu nhấn (nâu đồng, hồng sen) */
   --color-primary: #2F5D50;
   --color-primary-hover: #3A7263;
   --color-secondary: #C08A5E;
@@ -524,57 +526,15 @@ ul {
 .hero-card-art {
   position: relative;
   height: 300px;
-  background: linear-gradient(135deg, #DCE8DD 0%, #F3EDE3 45%, #F5DCD8 100%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
   overflow: hidden;
 }
 
-.hero-lotus {
-  width: 220px;
-  height: 220px;
-  position: relative;
-  z-index: 1;
-  animation: floaty 5s ease-in-out infinite;
-}
-
-@keyframes floaty {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
-}
-
-.hero-petal {
-  position: absolute;
-  border-radius: 50% 50% 50% 0;
-  opacity: 0.55;
-}
-
-.hero-petal-1 {
-  width: 44px;
-  height: 44px;
-  background: #B76E79;
-  top: 36px;
-  left: 48px;
-  transform: rotate(-30deg);
-}
-
-.hero-petal-2 {
-  width: 30px;
-  height: 30px;
-  background: #C08A5E;
-  bottom: 44px;
-  right: 56px;
-  transform: rotate(120deg);
-}
-
-.hero-petal-3 {
-  width: 22px;
-  height: 22px;
-  background: #4A7A68;
-  top: 52px;
-  right: 64px;
-  transform: rotate(60deg);
+/* Ảnh hero — đổi file assets/images/hero.jpg là đổi ảnh này */
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
 .hero-card-body {
@@ -667,10 +627,35 @@ ul {
   background: var(--bg-secondary);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
-  padding: 28px 26px;
+  padding: 0;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   transition: transform var(--transition-smooth), border-color var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+/* Ảnh đầu thẻ dịch vụ — đổi file assets/images/dich-vu-N.jpg là đổi ảnh */
+.service-photo {
+  overflow: hidden;
+}
+
+.service-photo img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  object-position: center;
+  transition: transform var(--transition-smooth);
+}
+
+.service-card:hover .service-photo img {
+  transform: scale(1.05);
+}
+
+.service-body {
+  padding: 24px 26px 28px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
 
 .service-card:hover {
@@ -679,38 +664,22 @@ ul {
   box-shadow: var(--shadow-card);
 }
 
-.service-icon-wrap {
-  width: 52px;
-  height: 52px;
-  border-radius: 14px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(135deg, rgba(47, 93, 80, 0.14), rgba(192, 138, 94, 0.14));
-  border: 1px solid rgba(47, 93, 80, 0.25);
-  color: var(--color-primary);
-  margin-bottom: 20px;
-}
-
-.service-icon-wrap svg {
-  width: 26px;
-  height: 26px;
-}
-
 .service-tag {
   position: absolute;
-  top: 20px;
-  right: 20px;
+  top: 16px;
+  right: 16px;
+  z-index: 2;
   font-size: 0.7rem;
   font-weight: 700;
   padding: 4px 10px;
   border-radius: var(--radius-pill);
-  background: rgba(47, 93, 80, 0.12);
+  background: rgba(255, 255, 255, 0.92);
   color: var(--color-primary);
+  box-shadow: 0 4px 12px rgba(43, 43, 38, 0.18);
 }
 
 .service-tag.tag-rose {
-  background: rgba(183, 110, 121, 0.14);
+  background: rgba(255, 255, 255, 0.92);
   color: var(--color-accent);
 }
 
@@ -809,6 +778,48 @@ ul {
 .feature-desc {
   font-size: 0.92rem;
   color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   SECTION 4B: GALLERY - KHONG GIAN SPA
+   ========================================================================== */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.gallery-item {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: transform var(--transition-smooth), border-color var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.gallery-item:hover {
+  transform: translateY(-4px);
+  border-color: rgba(47, 93, 80, 0.45);
+  box-shadow: var(--shadow-card);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  object-position: center;
+  transition: transform var(--transition-smooth);
+}
+
+.gallery-item:hover img {
+  transform: scale(1.04);
+}
+
+.gallery-item figcaption {
+  padding: 14px 18px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-align: center;
 }
 
 /* ==========================================================================
@@ -1649,6 +1660,14 @@ ul {
     padding: 72px 0;
   }
 
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-item img {
+    height: 220px;
+  }
+
   .steps-grid {
     grid-template-columns: 1fr;
   }
@@ -1687,6 +1706,14 @@ ul {
 @media (max-width: 520px) {
   .container {
     padding: 0 18px;
+  }
+
+  .hero-card-art {
+    height: 220px;
+  }
+
+  .service-photo img {
+    height: 170px;
   }
 
   .services-grid,
