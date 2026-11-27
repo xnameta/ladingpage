@@ -153,7 +153,7 @@
               <h3>🎉 Đặt tiệc / Sự kiện</h3>
               <p>Sinh nhật, liên hoan, tất niên, cưới hỏi — phòng riêng 10–100 khách, set menu theo ngân sách.</p>
               <span class="service-price">Liên hệ báo giá</span>
-              <a href="#booking" class="service-link">Đặt tiệc →</a>
+              <a href="#booking" class="service-link" data-prefill="Đặt tiệc / sự kiện (10–100 khách, set menu theo ngân sách)">Đặt tiệc →</a>
             </div>
           </article>
         </div>
@@ -229,18 +229,18 @@
         <p class="menu-empty" id="menu-empty" hidden>Không tìm thấy món nào phù hợp. Thử từ khóa khác nhé!</p>
         <div class="menu-table-wrap reveal">
           <table class="menu-table">
-            <thead><tr><th>Món ăn</th><th>Mô tả</th><th>Nhóm</th><th>Giá</th></tr></thead>
+            <thead><tr><th>Món ăn</th><th>Mô tả</th><th>Nhóm</th><th>Giá</th><th><span class="sr-only">Đặt món</span></th></tr></thead>
             <tbody>
-              <tr data-category="khai-vi"><td><strong>Gỏi cuốn tôm thịt</strong></td><td>Tôm tươi, thịt luộc, rau thơm, chấm mắm nêm</td><td>Khai vị</td><td class="price">45.000đ</td></tr>
-              <tr data-category="khai-vi"><td><strong>Chả giò Hương Việt</strong></td><td>Giòn rụm, nhân tôm thịt nấm mèo (4 cuốn)</td><td>Khai vị</td><td class="price">59.000đ</td></tr>
-              <tr data-category="mon-chinh"><td><strong>Cơm niêu cá kho tộ</strong></td><td>Cơm niêu cháy giòn, cá basa kho tộ đậm đà</td><td>Món chính</td><td class="price">89.000đ</td></tr>
-              <tr data-category="mon-chinh"><td><strong>Gà nướng lá chanh</strong></td><td>Gà ta nướng than hoa, lá chanh thơm nồng</td><td>Món chính</td><td class="price">149.000đ</td></tr>
-              <tr data-category="mon-chinh"><td><strong>Sườn xào chua ngọt</strong></td><td>Sườn non rim chua ngọt, ớt chuông, hành tây</td><td>Món chính</td><td class="price">129.000đ</td></tr>
-              <tr data-category="lau"><td><strong>Lẩu cá kèo lá giang</strong></td><td>Cá kèo tươi, lá giang chua thanh (2–3 người)</td><td>Lẩu</td><td class="price">249.000đ</td></tr>
-              <tr data-category="lau"><td><strong>Lẩu thái chua cay</strong></td><td>Tôm, mực, nấm, nước lẩu thái đậm vị (3–4 người)</td><td>Lẩu</td><td class="price">299.000đ</td></tr>
-              <tr data-category="nuong"><td><strong>Sườn nướng mật ong</strong></td><td>Sườn non nướng than hoa, sốt mật ong</td><td>Đồ nướng</td><td class="price">169.000đ</td></tr>
-              <tr data-category="nuong"><td><strong>Tôm nướng muối ớt</strong></td><td>Tôm sú nướng muối ớt, chấm muối tiêu chanh</td><td>Đồ nướng</td><td class="price">189.000đ</td></tr>
-              <tr data-category="trang-mieng"><td><strong>Chè ba màu</strong></td><td>Đậu xanh, đậu đỏ, sương sáo, nước cốt dừa</td><td>Tráng miệng</td><td class="price">25.000đ</td></tr>
+              <tr data-category="khai-vi"><td><strong>Gỏi cuốn tôm thịt</strong></td><td>Tôm tươi, thịt luộc, rau thơm, chấm mắm nêm</td><td>Khai vị</td><td class="price">45.000đ</td><td><button type="button" class="btn-order" data-dish="Gỏi cuốn tôm thịt" data-price="45.000đ">Đặt món</button></td></tr>
+              <tr data-category="khai-vi"><td><strong>Chả giò Hương Việt</strong></td><td>Giòn rụm, nhân tôm thịt nấm mèo (4 cuốn)</td><td>Khai vị</td><td class="price">59.000đ</td><td><button type="button" class="btn-order" data-dish="Chả giò Hương Việt" data-price="59.000đ">Đặt món</button></td></tr>
+              <tr data-category="mon-chinh"><td><strong>Cơm niêu cá kho tộ</strong></td><td>Cơm niêu cháy giòn, cá basa kho tộ đậm đà</td><td>Món chính</td><td class="price">89.000đ</td><td><button type="button" class="btn-order" data-dish="Cơm niêu cá kho tộ" data-price="89.000đ">Đặt món</button></td></tr>
+              <tr data-category="mon-chinh"><td><strong>Gà nướng lá chanh</strong></td><td>Gà ta nướng than hoa, lá chanh thơm nồng</td><td>Món chính</td><td class="price">149.000đ</td><td><button type="button" class="btn-order" data-dish="Gà nướng lá chanh" data-price="149.000đ">Đặt món</button></td></tr>
+              <tr data-category="mon-chinh"><td><strong>Sườn xào chua ngọt</strong></td><td>Sườn non rim chua ngọt, ớt chuông, hành tây</td><td>Món chính</td><td class="price">129.000đ</td><td><button type="button" class="btn-order" data-dish="Sườn xào chua ngọt" data-price="129.000đ">Đặt món</button></td></tr>
+              <tr data-category="lau"><td><strong>Lẩu cá kèo lá giang</strong></td><td>Cá kèo tươi, lá giang chua thanh (2–3 người)</td><td>Lẩu</td><td class="price">249.000đ</td><td><button type="button" class="btn-order" data-dish="Lẩu cá kèo lá giang" data-price="249.000đ">Đặt món</button></td></tr>
+              <tr data-category="lau"><td><strong>Lẩu thái chua cay</strong></td><td>Tôm, mực, nấm, nước lẩu thái đậm vị (3–4 người)</td><td>Lẩu</td><td class="price">299.000đ</td><td><button type="button" class="btn-order" data-dish="Lẩu thái chua cay" data-price="299.000đ">Đặt món</button></td></tr>
+              <tr data-category="nuong"><td><strong>Sườn nướng mật ong</strong></td><td>Sườn non nướng than hoa, sốt mật ong</td><td>Đồ nướng</td><td class="price">169.000đ</td><td><button type="button" class="btn-order" data-dish="Sườn nướng mật ong" data-price="169.000đ">Đặt món</button></td></tr>
+              <tr data-category="nuong"><td><strong>Tôm nướng muối ớt</strong></td><td>Tôm sú nướng muối ớt, chấm muối tiêu chanh</td><td>Đồ nướng</td><td class="price">189.000đ</td><td><button type="button" class="btn-order" data-dish="Tôm nướng muối ớt" data-price="189.000đ">Đặt món</button></td></tr>
+              <tr data-category="trang-mieng"><td><strong>Chè ba màu</strong></td><td>Đậu xanh, đậu đỏ, sương sáo, nước cốt dừa</td><td>Tráng miệng</td><td class="price">25.000đ</td><td><button type="button" class="btn-order" data-dish="Chè ba màu" data-price="25.000đ">Đặt món</button></td></tr>
             </tbody>
           </table>
         </div>
@@ -272,7 +272,7 @@
           <h2 class="section-title">Giữ chỗ ngay hôm nay</h2>
           <p class="section-desc">Điền thông tin bên cạnh — chúng tôi sẽ gọi điện xác nhận trong 15 phút (giờ mở cửa 10:00 – 22:00).</p>
           <ul class="booking-info">
-            <li>📍 123 Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP.HCM</li>
+            <li>📍 123 Nguyễn Huệ xxxxxx</li>
             <li>📞 Hotline: <a href="tel:0399xxxxxx">0399xxxxxx</a></li>
             <li>🕙 Mở cửa: 10:00 – 22:00 (cả tuần)</li>
             <li>💳 Thanh toán: tiền mặt, chuyển khoản, thẻ</li>
@@ -381,9 +381,9 @@
       <div class="footer-col">
         <h3>Liên hệ</h3>
         <ul>
-          <li>📍 123 Nguyễn Huệ, Q.1, TP.HCM</li>
+          <li>📍 123 Nguyễn Huệ xxxxxx</li>
           <li>📞 <a href="tel:0399xxxxxx">0399xxxxxx</a></li>
-          <li>✉️ <a href="mailto:lienhe@huongviet.vn">lienhe@huongviet.vn</a></li>
+          <li>✉️ <a href="mailto:lie@xxxxxx">lie@xxxxxx</a></li>
           <li>🕙 10:00 – 22:00 (cả tuần)</li>
         </ul>
       </div>

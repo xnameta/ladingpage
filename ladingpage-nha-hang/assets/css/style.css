@@ -180,6 +180,10 @@ ul { list-style: none; }
 .menu-table tbody tr:last-child td { border-bottom: none; }
 .menu-table tbody tr:hover { background: #FFFBF5; }
 .menu-table .price { font-weight: 700; color: var(--mau-chinh); white-space: nowrap; }
+.btn-order { background: var(--mau-chinh); color: #fff; border: none; border-radius: 8px; padding: 8px 14px; font-family: var(--font-chu); font-size: 14px; font-weight: 600; white-space: nowrap; cursor: pointer; transition: background .2s; }
+.btn-order:hover { background: var(--mau-chinh-dam); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+#bk-note.prefilled { outline: 2px solid var(--mau-phu); border-color: var(--mau-phu); }
 .pricing-note { text-align: center; margin-top: 22px; color: var(--mau-chu-mo); font-size: 15px; }
 
 /* ---------- Gallery ---------- */

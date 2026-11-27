@@ -49,6 +49,22 @@ câu hỏi FAQ. Lưu file rồi tải lại trình duyệt là thấy ngay.
 
 - Số điện thoại trong mẫu đang để dạng che `0399xxxxxx` — thay bằng số thật của bạn trước khi dùng.
 
+## Che thông tin liên hệ (mẫu demo)
+
+Thông tin liên hệ trong mẫu đang được **che một phần** để không lộ thông tin
+thật khi chia sẻ mẫu công khai — trước khi dùng thật, hãy thay bằng thông tin
+thật của bạn theo đúng cách che dưới đây:
+
+- **Địa chỉ:** giữ 2–3 từ đầu, phần còn lại thay bằng `xxxxxx`.
+  Ví dụ: `123 Nguyễn Huệ, Q.1, TP.HCM` → `123 Nguyễn Huệ xxxxxx`.
+  (Áp dụng ở mục liên hệ trong form đặt bàn và ở footer.)
+- **Email:** giữ 2–3 ký tự đầu trước `@`, phần còn lại thay bằng `xxxxxx`.
+  Ví dụ: `lienhe@huongviet.vn` → `lie@xxxxxx` (cả chữ hiển thị lẫn `href="mailto:..."`).
+- **Điện thoại:** che thành `0399xxxxxx` ở mọi nơi (chữ hiển thị và `href="tel:..."`).
+
+Khi thay bằng thông tin thật, nhớ sửa **cả hai chỗ** ở mỗi mục: chữ hiển thị
+và đường link `tel:` / `mailto:` tương ứng.
+
 ## Đổi màu
 
 Mở `assets/css/style.css`, sửa các biến ở đầu file trong `:root`:

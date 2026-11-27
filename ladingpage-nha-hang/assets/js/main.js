@@ -216,6 +216,36 @@
     });
   }
 
+  // Nút "Đặt món" ở bảng giá + link "Đặt tiệc": điền sẵn ghi chú vào form
+  // đặt bàn rồi cuộn tới form, để người dùng thấy ngay món đã chọn.
+  function prefillBookingNote(text) {
+    var note = document.getElementById("bk-note");
+    var form = document.getElementById("booking-form");
+    if (!note || !form) return;
+    var cur = note.value.trim();
+    note.value = cur && cur.indexOf(text) === -1 ? cur + "; " + text : text;
+    note.classList.add("prefilled");
+    setTimeout(function () { note.classList.remove("prefilled"); }, 3000);
+    form.scrollIntoView({ behavior: "smooth", block: "center" });
+    setTimeout(function () { note.focus({ preventScroll: true }); }, 600);
+  }
+
+  function initDishOrder() {
+    document.querySelectorAll(".btn-order").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var dish = btn.getAttribute("data-dish") || "";
+        var price = btn.getAttribute("data-price") || "";
+        prefillBookingNote("Đặt trước món: " + dish + (price ? " (" + price + ")" : ""));
+      });
+    });
+    // Link "Đặt tiệc →" ở thẻ dịch vụ cũng điền sẵn ghi chú
+    document.querySelectorAll("[data-prefill]").forEach(function (el) {
+      el.addEventListener("click", function () {
+        prefillBookingNote(el.getAttribute("data-prefill"));
+      });
+    });
+  }
+
   function initModal() {
     var overlay = document.getElementById("modal-overlay");
     var title = document.getElementById("modal-title");
@@ -246,6 +276,7 @@
     initCounters();
     initFaq();
     initMenuFilter();
+    initDishOrder();
     initBookingForm();
     initModal();
   });
