@@ -1832,6 +1832,7 @@ ul {
   background: rgba(255, 90, 31, 0.12); border: 1px solid rgba(255, 90, 31, 0.35);
   color: var(--color-primary-hover);
 }
+.trainer-cta { margin-top: 16px; width: 100%; }
 
 /* Ô nhập form trên nền tối */
 .booking-form input, .booking-form select, .booking-form textarea {

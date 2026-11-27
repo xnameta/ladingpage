@@ -39,7 +39,7 @@ không khoảng trắng.
 Mở `index.html` bằng trình soạn thảo văn bản và sửa trực tiếp:
 
 - Tên thương hiệu, hotline, địa chỉ: tìm `PowerFit Gym`, `0399xxxxxx`,
-  `88 Trần Duy Hưng` (xuất hiện ở header, hero, form đăng ký và footer —
+  `88 Trần Duy xxxxxx` (xuất hiện ở header, hero, form đăng ký và footer —
   nhớ đổi hết các chỗ).
 - Số điện thoại trong mẫu đang để dạng che `0399xxxxxx` — thay bằng số thật của bạn trước khi dùng.
 - Tiêu đề từng mục: tìm theo chữ trong trang (ví dụ `TẬP LUYỆN ĐA DẠNG...`).
@@ -93,6 +93,7 @@ không cần ghi nguồn, nhưng giữ lại bảng này để tiện thay ảnh
 
 ## Lưu ý
 
+- Thông tin liên hệ trong mẫu đang được CHE để tránh lộ dữ liệu thật: địa chỉ chỉ giữ 2–3 từ đầu rồi thêm `x` (ví dụ: `88 Trần Duy xxxxxx`), email chỉ giữ 2–3 ký tự đầu trước `@` rồi thêm `x` (ví dụ: `hel@xxxxxx`, cả phần hiển thị lẫn `href="mailto:..."`), số điện thoại để dạng `0399xxxxxx` (cả chữ hiển thị lẫn `href="tel:..."`). Trước khi dùng thật, thay tất cả các chuỗi đã che trong `index.html` bằng thông tin thật của bạn — nhớ đổi cả `href` lẫn chữ hiển thị.
 - Đây là bản Frontend Demo: form đăng ký và các nút "Chính sách / Điều khoản"
   chỉ hiển thị thông báo demo, chưa kết nối backend hay lưu dữ liệu thật.
 - Giá gói tập hiển thị trên trang chỉ mang tính minh họa.

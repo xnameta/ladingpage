@@ -248,6 +248,51 @@
     });
   }
 
+  // Trainer cards: "Đăng ký tập thử với HLV này" -> prefill the booking
+  // form (goal + note with the trainer's name) + scroll there + confirm modal.
+  function initTrainerButtons(openModal) {
+    document.querySelectorAll("[data-trainer-name]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var name = btn.getAttribute("data-trainer-name");
+        var service = btn.getAttribute("data-trainer-service");
+        var select = document.getElementById("booking-service");
+        if (select && service) {
+          var matched = false;
+          Array.prototype.forEach.call(select.options, function (opt) {
+            if (opt.text === service) {
+              select.value = opt.value || opt.text;
+              matched = true;
+            }
+          });
+          if (!matched) {
+            var opt = document.createElement("option");
+            opt.text = service;
+            opt.value = service;
+            opt.selected = true;
+            select.appendChild(opt);
+          }
+        }
+        var note = document.getElementById("booking-note");
+        if (note) {
+          note.value = "Muốn tập cùng HLV " + name + ".";
+        }
+        var bookingSection = document.getElementById("dang-ky");
+        var header = document.getElementById("site-header");
+        if (bookingSection) {
+          var offset = header ? header.offsetHeight : 76;
+          var top = bookingSection.getBoundingClientRect().top + window.scrollY - offset + 2;
+          window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+        }
+        if (typeof openModal === "function") {
+          openModal(
+            "Đăng ký tập thử với " + name,
+            "Mục tiêu \"" + service + "\" đã được chọn sẵn và tên HLV đã ghi vào phần ghi chú trong phiếu đăng ký bên dưới — bạn chỉ cần điền họ tên và số điện thoại. Đây là bản Frontend Demo nên lịch hẹn chưa được gửi đi thật."
+          );
+        }
+      });
+    });
+  }
+
   function initBookingForm(openModal) {
     var form = document.getElementById("booking-form");
     var errorBox = document.getElementById("booking-error");
@@ -428,6 +473,7 @@
     initSmoothScrolling();
     var openModal = initDemoModal();
     initPricingFilterAndSearch(openModal);
+    initTrainerButtons(openModal);
     initBookingForm(openModal);
     initFaqAccordion();
     initScrollRevealAndCounters();
