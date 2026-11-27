@@ -8,12 +8,20 @@
   var DEMO_MESSAGES = {
     privacy: {
       title: "Chính sách bảo mật (Demo)",
-      body: "Trang Chính sách bảo mật là nội dung minh họa trong bản Frontend Demo. Không có dữ liệu cá nhân nào được thu thập hoặc lưu trữ."
+      body: "Trang Chính sách bảo mật là nội dung minh họa trong bản Frontend Demo. Sen Spa cam kết không thu thập, lưu trữ hay chia sẻ thông tin cá nhân của khách hàng khi chưa có sự đồng ý. Mọi thông tin bạn nhập trong phiếu đặt lịch chỉ hiển thị trên trình duyệt của bạn và không được gửi đi đâu."
     },
     terms: {
       title: "Điều khoản dịch vụ (Demo)",
-      body: "Trang Điều khoản dịch vụ là nội dung minh họa trong bản Frontend Demo của Sen Spa."
+      body: "Trang Điều khoản dịch vụ là nội dung minh họa trong bản Frontend Demo của Sen Spa. Khách hàng vui lòng đặt lịch trước 2–3 tiếng; hủy hoặc đổi lịch miễn phí trước giờ hẹn 2 tiếng. Giá hiển thị trên trang chỉ mang tính chất minh họa, giá chính thức được báo trước khi thực hiện dịch vụ."
     }
+  };
+
+  // Nhóm dịch vụ trên thẻ (data-explore-service) chưa có tab lọc riêng thì
+  // thuộc nhóm "Làm đẹp" trên bảng giá (Triệt lông, Dưỡng thể, Chăm sóc móng).
+  var EXPLORE_CATEGORY_FALLBACK = {
+    "Triệt lông": "Làm đẹp",
+    "Dưỡng thể": "Làm đẹp",
+    "Chăm sóc móng": "Làm đẹp"
   };
 
   function initHeaderAndBackToTop() {
@@ -199,8 +207,9 @@
     document.querySelectorAll("[data-explore-service]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         var category = btn.getAttribute("data-explore-service");
+        var filterValue = EXPLORE_CATEGORY_FALLBACK[category] || category;
         var matchingTab = Array.prototype.find.call(tabs, function (t) {
-          return t.getAttribute("data-filter") === category;
+          return t.getAttribute("data-filter") === filterValue;
         });
         if (matchingTab) {
           matchingTab.click();
