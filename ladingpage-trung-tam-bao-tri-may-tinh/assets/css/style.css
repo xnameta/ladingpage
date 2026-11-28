@@ -1,0 +1,1919 @@
+/* ==========================================================================
+   Sen Spa — Spa & Làm Đẹp Landing Page Stylesheet
+   Pure CSS, no framework. Structure mirrors ladingpage-dvmxhv1.
+   ========================================================================== */
+
+:root {
+  /* Màu nền & chữ — đổi mã màu ở đây là đổi toàn trang */
+  --bg-primary: #FBF7F1;
+  --bg-secondary: #FFFFFF;
+  --bg-soft: #F3EDE3;
+  --bg-elevated: rgba(255, 255, 255, 0.85);
+  /* Màu chủ đạo (xanh lá sen) và màu nhấn (nâu đồng, hồng sen) */
+  --color-primary: #2F5D50;
+  --color-primary-hover: #3A7263;
+  --color-secondary: #C08A5E;
+  --color-accent: #B76E79;
+  --color-sage: #4A7A68;
+  --text-primary: #2B2B26;
+  --text-secondary: #6E6A5E;
+  --border-subtle: rgba(43, 43, 38, 0.12);
+  --border-strong: rgba(43, 43, 38, 0.24);
+  --shadow-card: 0 18px 42px -18px rgba(47, 93, 80, 0.25);
+  --shadow-glow: 0 20px 60px -15px rgba(47, 93, 80, 0.35);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 9999px;
+  --header-height: 76px;
+  --container-max: 1220px;
+  --transition-fast: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-smooth: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+ul {
+  list-style: none;
+}
+
+[hidden],
+.hidden {
+  display: none !important;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  background: var(--color-primary);
+  color: #FFFFFF;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  z-index: 2000;
+  transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 96px 0;
+  position: relative;
+}
+
+.section-alt {
+  background: linear-gradient(180deg, rgba(243, 237, 227, 0.9) 0%, rgba(251, 247, 241, 0) 100%);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* Typography & Section Headers */
+.section-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 56px;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--color-primary);
+  background: rgba(47, 93, 80, 0.08);
+  border: 1px solid rgba(47, 93, 80, 0.25);
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 16px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', 'Be Vietnam Pro', serif;
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin-bottom: 16px;
+}
+
+.section-subtitle {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #2F5D50 0%, #C08A5E 55%, #B76E79 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
+  transition: transform var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+  white-space: nowrap;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-lg {
+  padding: 14px 26px;
+  font-size: 1rem;
+  border-radius: 12px;
+}
+
+.btn-sm {
+  padding: 9px 16px;
+  font-size: 0.875rem;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-sage) 100%);
+  color: #FFFFFF;
+  box-shadow: 0 10px 24px -10px rgba(47, 93, 80, 0.7);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--color-primary-hover) 0%, #55876F 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px -10px rgba(47, 93, 80, 0.85);
+}
+
+.btn-outline {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+}
+
+.btn-outline:hover {
+  border-color: var(--color-primary);
+  background: rgba(47, 93, 80, 0.08);
+  transform: translateY(-2px);
+}
+
+.btn-ghost {
+  color: var(--text-secondary);
+  padding: 10px 14px;
+}
+
+.btn-ghost:hover {
+  color: var(--text-primary);
+  background: rgba(43, 43, 38, 0.06);
+}
+
+.btn-icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* ==========================================================================
+   SECTION 1: HEADER
+   ========================================================================== */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--header-height);
+  z-index: 1000;
+  background: rgba(251, 247, 241, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid transparent;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.site-header.scrolled {
+  background: rgba(251, 247, 241, 0.95);
+  border-bottom-color: var(--border-subtle);
+  box-shadow: 0 10px 30px -15px rgba(47, 93, 80, 0.3);
+}
+
+.header-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #2F5D50, #4A7A68);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px -6px rgba(47, 93, 80, 0.6);
+}
+
+.brand-mark svg {
+  width: 30px;
+  height: 30px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-name {
+  font-family: 'Playfair Display', 'Be Vietnam Pro', serif;
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  color: var(--color-primary);
+}
+
+.brand-tagline {
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-link {
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--color-primary);
+  background: rgba(47, 93, 80, 0.08);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.header-hotline {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--color-primary);
+}
+
+.header-hotline svg {
+  width: 17px;
+  height: 17px;
+}
+
+.nav-mobile-actions {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.hamburger-line {
+  width: 20px;
+  height: 2px;
+  background: var(--text-primary);
+  border-radius: 2px;
+  transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+
+.hamburger.is-open .hamburger-line:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.hamburger.is-open .hamburger-line:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.is-open .hamburger-line:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ==========================================================================
+   SECTION 2: HERO BANNER
+   ========================================================================== */
+.hero {
+  padding-top: calc(var(--header-height) + 64px);
+  padding-bottom: 84px;
+  overflow: hidden;
+}
+
+.hero-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(110px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-glow-left {
+  width: 460px;
+  height: 460px;
+  background: rgba(74, 122, 104, 0.22);
+  top: -80px;
+  left: -120px;
+}
+
+.hero-glow-right {
+  width: 420px;
+  height: 420px;
+  background: rgba(192, 138, 94, 0.2);
+  bottom: -60px;
+  right: -100px;
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.05fr 1.15fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.section-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--color-primary);
+  background: rgba(47, 93, 80, 0.1);
+  border: 1px solid rgba(47, 93, 80, 0.3);
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 22px;
+}
+
+.badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-secondary);
+  box-shadow: 0 0 10px var(--color-secondary);
+}
+
+.hero-title {
+  font-family: 'Playfair Display', 'Be Vietnam Pro', serif;
+  font-size: clamp(2rem, 3.8vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin-bottom: 20px;
+}
+
+.hero-desc {
+  font-size: 1.08rem;
+  color: var(--text-secondary);
+  max-width: 560px;
+  margin-bottom: 30px;
+}
+
+.hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 36px;
+}
+
+.hero-trust-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.hero-trust-stars {
+  color: #D9A441;
+  letter-spacing: 2px;
+  font-size: 1rem;
+}
+
+.hero-trust-text {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.hero-trust-text strong {
+  color: var(--text-primary);
+}
+
+.hero-trust-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.trust-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.hero-card {
+  border-radius: var(--radius-lg);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-glow);
+  overflow: hidden;
+}
+
+.hero-card-art {
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+}
+
+/* Ảnh hero — đổi file assets/images/hero.jpg là đổi ảnh này */
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-card-body {
+  padding: 22px 24px 24px;
+}
+
+.hero-card-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.hero-card-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.hero-card-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  background: rgba(47, 93, 80, 0.1);
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.hero-card-service {
+  font-family: 'Playfair Display', 'Be Vietnam Pro', serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.hero-card-time {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+}
+
+.hero-card-price {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.hero-card-old {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  text-decoration: line-through;
+}
+
+.hero-card-new {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.hero-card-note {
+  font-size: 0.8rem;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.visual-caption {
+  margin-top: 12px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+/* ==========================================================================
+   SECTION 3: SERVICES
+   ========================================================================== */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  position: relative;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-smooth), border-color var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+/* Ảnh đầu thẻ dịch vụ — đổi file assets/images/dich-vu-N.jpg là đổi ảnh */
+.service-photo {
+  overflow: hidden;
+}
+
+.service-photo img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  object-position: center;
+  transition: transform var(--transition-smooth);
+}
+
+.service-card:hover .service-photo img {
+  transform: scale(1.05);
+}
+
+.service-body {
+  padding: 24px 26px 28px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(47, 93, 80, 0.45);
+  box-shadow: var(--shadow-card);
+}
+
+.service-tag {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 2;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--color-primary);
+  box-shadow: 0 4px 12px rgba(43, 43, 38, 0.18);
+}
+
+.service-tag.tag-rose {
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--color-accent);
+}
+
+.service-name {
+  font-family: 'Playfair Display', 'Be Vietnam Pro', serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.service-desc {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.service-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.service-price {
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.btn-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-secondary);
+  align-self: flex-start;
+  padding: 4px 0;
+  transition: gap var(--transition-fast), color var(--transition-fast);
+}
+
+.btn-link:hover {
+  color: var(--color-primary);
+  gap: 10px;
+}
+
+/* ==========================================================================
+   SECTION 4: FEATURES
+   ========================================================================== */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.feature-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  transition: transform var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(192, 138, 94, 0.5);
+}
+
+.feature-icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(47, 93, 80, 0.16), rgba(192, 138, 94, 0.14));
+  border: 1px solid rgba(47, 93, 80, 0.25);
+  color: var(--color-primary);
+  margin-bottom: 20px;
+}
+
+.feature-icon-wrap svg {
+  width: 24px;
+  height: 24px;
+}
+
+.feature-title {
+  font-family: 'Playfair Display', 'Be Vietnam Pro', serif;
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.feature-desc {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   SECTION 4B: GALLERY - KHONG GIAN SPA
+   ========================================================================== */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.gallery-item {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: transform var(--transition-smooth), border-color var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.gallery-item:hover {
+  transform: translateY(-4px);
+  border-color: rgba(47, 93, 80, 0.45);
+  box-shadow: var(--shadow-card);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  object-position: center;
+  transition: transform var(--transition-smooth);
+}
+
+.gallery-item:hover img {
+  transform: scale(1.04);
+}
+
+.gallery-item figcaption {
+  padding: 14px 18px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+/* ==========================================================================
+   SECTION 5: HOW IT WORKS
+   ========================================================================== */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  position: relative;
+}
+
+.step-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 32px 28px;
+  position: relative;
+  transition: border-color var(--transition-smooth), transform var(--transition-smooth);
+}
+
+.step-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(192, 138, 94, 0.5);
+}
+
+.step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  color: #FFFFFF;
+  font-family: 'Playfair Display', 'Be Vietnam Pro', serif;
+  font-weight: 800;
+  font-size: 1.05rem;
+  margin-bottom: 20px;
+}
+
+.step-title {
+  font-family: 'Playfair Display', 'Be Vietnam Pro', serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.step-desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   SECTION 6: STATISTICS
+   ========================================================================== */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  background: linear-gradient(135deg, rgba(47, 93, 80, 0.12), rgba(255, 255, 255, 0.9), rgba(192, 138, 94, 0.12));
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 40px 28px;
+  text-align: center;
+}
+
+.stat-box {
+  padding: 8px 12px;
+}
+
+.stat-value {
+  font-family: 'Playfair Display', 'Be Vietnam Pro', serif;
+  font-size: clamp(2rem, 3.6vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #2F5D50 30%, #C08A5E 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 6px;
+}
+
+.stat-label {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.stats-note {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   SECTION 7: PRICING
+   ========================================================================== */
+.demo-price-note {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 0.84rem;
+  color: var(--color-primary);
+  font-weight: 500;
+}
+
+.pricing-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-tab {
+  padding: 9px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.filter-tab:hover {
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+}
+
+.filter-tab.active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #FFFFFF;
+}
+
+.search-box {
+  position: relative;
+  min-width: 280px;
+  flex: 1;
+  max-width: 360px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: var(--text-secondary);
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 11px 14px 11px 42px;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  transition: border-color var(--transition-fast);
+}
+
+.search-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.pricing-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pricing-item {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.pricing-item:hover {
+  border-color: rgba(47, 93, 80, 0.45);
+  transform: translateY(-2px);
+}
+
+.pricing-item-main {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.pricing-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.badge-platform {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  background: rgba(47, 93, 80, 0.12);
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+}
+
+.badge-demo-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--color-secondary);
+  background: rgba(192, 138, 94, 0.14);
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+}
+
+.pricing-name {
+  font-size: 1.02rem;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.pricing-meta {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.pricing-item-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+.pricing-price {
+  text-align: right;
+}
+
+.price-amount {
+  font-family: 'Playfair Display', 'Be Vietnam Pro', serif;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.price-unit {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.pricing-empty {
+  text-align: center;
+  padding: 36px 20px;
+  background: var(--bg-secondary);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   SECTION 8: BOOKING
+   ========================================================================== */
+.booking-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.booking-info .section-title {
+  text-align: left;
+}
+
+.booking-info .section-subtitle {
+  margin-bottom: 28px;
+}
+
+.booking-contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.booking-contacts li {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.booking-contact-icon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: rgba(47, 93, 80, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+}
+
+.booking-contacts strong {
+  display: block;
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+
+.booking-contacts span,
+.booking-contacts a {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.booking-contacts a:hover {
+  color: var(--color-primary);
+}
+
+.booking-note {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  background: rgba(192, 138, 94, 0.1);
+  border: 1px solid rgba(192, 138, 94, 0.3);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+}
+
+.booking-form {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 32px 30px;
+  box-shadow: var(--shadow-card);
+}
+
+.booking-form-title {
+  font-family: 'Playfair Display', 'Be Vietnam Pro', serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-field {
+  margin-bottom: 16px;
+}
+
+.form-field label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.required {
+  color: var(--color-accent);
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 11px 14px;
+  font-size: 0.94rem;
+  color: var(--text-primary);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  appearance: none;
+}
+
+.form-field select {
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none'%3e%3cpath d='M5 7.5l5 5 5-5' stroke='%236E6A5E' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 18px 18px;
+  padding-right: 40px;
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 84px;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(47, 93, 80, 0.15);
+}
+
+.form-error {
+  color: #B42318;
+  background: rgba(180, 35, 24, 0.08);
+  border: 1px solid rgba(180, 35, 24, 0.3);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+.form-demo-note {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   SECTION 9: FAQ
+   ========================================================================== */
+.faq-container {
+  max-width: 840px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.faq-item {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color var(--transition-fast);
+}
+
+.faq-item.is-open {
+  border-color: rgba(47, 93, 80, 0.5);
+}
+
+.faq-question {
+  width: 100%;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.faq-icon {
+  font-size: 1.35rem;
+  line-height: 1;
+  color: var(--color-secondary);
+  transition: transform var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.faq-item.is-open .faq-icon {
+  transform: rotate(45deg);
+  color: var(--color-primary);
+}
+
+.faq-answer {
+  padding: 0 24px 20px;
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+}
+
+/* ==========================================================================
+   SECTION 10: CTA
+   ========================================================================== */
+.cta-box {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 64px 32px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(47, 93, 80, 0.92), rgba(47, 93, 80, 0.98), rgba(192, 138, 94, 0.85));
+  color: #FFFFFF;
+  box-shadow: var(--shadow-glow);
+}
+
+.cta-title {
+  font-family: 'Playfair Display', 'Be Vietnam Pro', serif;
+  font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.cta-desc {
+  max-width: 600px;
+  margin: 0 auto 28px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1.02rem;
+}
+
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.cta-box .btn-outline {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.5);
+  color: #FFFFFF;
+}
+
+.cta-box .btn-outline:hover {
+  background: rgba(255, 255, 255, 0.22);
+  border-color: #FFFFFF;
+}
+
+.cta-box .btn-primary {
+  background: #FFFFFF;
+  color: var(--color-primary);
+  box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.4);
+}
+
+.cta-box .btn-primary:hover {
+  background: #F3EDE3;
+}
+
+/* ==========================================================================
+   SECTION 11: FOOTER
+   ========================================================================== */
+.site-footer {
+  border-top: 1px solid var(--border-subtle);
+  background: #F3EDE3;
+  padding: 64px 0 32px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 36px;
+  margin-bottom: 44px;
+}
+
+.footer-about {
+  margin-top: 16px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  max-width: 340px;
+}
+
+.footer-heading {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links li {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.footer-links a,
+.footer-link-btn {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  text-align: left;
+  transition: color var(--transition-fast);
+}
+
+.footer-links a:hover,
+.footer-link-btn:hover {
+  color: var(--color-primary);
+}
+
+.footer-bottom {
+  padding-top: 24px;
+  border-top: 1px solid var(--border-subtle);
+  text-align: center;
+}
+
+.copyright {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   BACK TO TOP & DEMO MODAL
+   ========================================================================== */
+.back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: var(--color-primary);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 24px -8px rgba(47, 93, 80, 0.8);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: opacity var(--transition-fast), visibility var(--transition-fast), transform var(--transition-fast);
+  z-index: 900;
+}
+
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top svg {
+  width: 20px;
+  height: 20px;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(43, 43, 38, 0.55);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1500;
+}
+
+.modal-card {
+  width: 100%;
+  max-width: 460px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  position: relative;
+  box-shadow: 0 24px 60px rgba(43, 43, 38, 0.35);
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  font-size: 1.4rem;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-close:hover {
+  background: rgba(43, 43, 38, 0.08);
+  color: var(--text-primary);
+}
+
+.modal-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-primary);
+  background: rgba(47, 93, 80, 0.1);
+  border: 1px solid rgba(47, 93, 80, 0.3);
+  padding: 5px 10px;
+  border-radius: 6px;
+  margin-bottom: 14px;
+}
+
+.modal-title {
+  font-family: 'Playfair Display', 'Be Vietnam Pro', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.modal-body {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (1200px, 1024px, 860px, 768px, 520px)
+   ========================================================================== */
+@media (max-width: 1200px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-desc {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-ctas,
+  .hero-trust-pills {
+    justify-content: center;
+  }
+
+  .hero-trust-item {
+    justify-content: center;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .booking-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 860px) {
+  .header-actions {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .main-nav {
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    background: rgba(251, 247, 241, 0.98);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 20px 24px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    transform: translateY(-120%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform var(--transition-smooth), opacity var(--transition-smooth);
+  }
+
+  .main-nav.is-open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 12px 14px;
+    font-size: 1rem;
+  }
+
+  .nav-mobile-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border-subtle);
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 72px 0;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-item img {
+    height: 220px;
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 28px 18px;
+  }
+
+  .pricing-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pricing-item-right {
+    width: 100%;
+    justify-content: space-between;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .pricing-price {
+    text-align: left;
+  }
+
+  .search-box {
+    max-width: 100%;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  .hero-card-art {
+    height: 220px;
+  }
+
+  .service-photo img {
+    height: 170px;
+  }
+
+  .services-grid,
+  .features-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-ctas {
+    flex-direction: column;
+  }
+
+  .hero-ctas .btn,
+  .cta-actions .btn {
+    width: 100%;
+  }
+
+  .cta-box {
+    padding: 44px 20px;
+  }
+
+  .faq-question {
+    padding: 16px 18px;
+    font-size: 0.96rem;
+  }
+
+  .faq-answer {
+    padding: 0 18px 16px;
+  }
+
+  .booking-form {
+    padding: 24px 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* === Ghi de theo mau Bảo Trì Máy Tính — doi mau o :root la doi toan trang === */
+:root {
+  --bg-primary: #F4F5F6;
+  --bg-secondary: #FFFFFF;
+  --bg-soft: #E8EAEC;
+  --color-primary: #2B2F33;
+  --color-primary-hover: #3D434A;
+  --color-secondary: #F97316;
+  --color-accent: #16A34A;
+  --color-sage: #F97316;
+  --text-primary: #1F2326;
+  --text-secondary: #5B636B;
+  --font-head: 'Roboto Condensed', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+}
+body { font-family: var(--font-body); }
+h1, h2, h3, .hero-title, .section-title, .brand-name, .cta-title, .pricing-name, .service-name { font-family: var(--font-head); }
+.nav-link-btn { color: inherit; font: inherit; padding: 0; }
+.nav-link-btn:hover { color: var(--color-primary); }
+
+/* --- Hero toan man hinh (AI / Game / Homestay / Resort) --- */
+.hero-full { position: relative; min-height: 92vh; display: flex; align-items: center; justify-content: center; overflow: hidden; color: #fff; text-align: center; padding: 120px 0 90px; }
+.hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+.hero-full::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,5,15,0.55) 0%, rgba(5,5,15,0.35) 45%, rgba(5,5,15,0.75) 100%); z-index: 1; }
+.hero-full-inner { position: relative; z-index: 2; max-width: 880px; margin: 0 auto; padding: 0 24px; }
+.hero-full .hero-title { color: #fff; }
+.hero-full .hero-desc { color: rgba(255,255,255,0.88); max-width: 640px; margin-left: auto; margin-right: auto; }
+.hero-full .hero-ctas, .hero-full .hero-trust-pills { justify-content: center; }
+.hero-full .hero-trust-text { color: rgba(255,255,255,0.9); }
+.hero-full .section-badge { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.25); }
+.hero-full .btn-outline { border-color: rgba(255,255,255,0.6); color: #fff; }
+.hero-video .hero-bg { animation: kenburns 22s ease-in-out infinite alternate; }
+@keyframes kenburns { from { transform: scale(1); } to { transform: scale(1.12); } }
+.hero-parallax .hero-bg { transform: scale(1.06); }
+.hero-luxury .hero-title { letter-spacing: 0.05em; font-weight: 600; }
+.hero-luxury .section-badge { letter-spacing: 0.22em; }
+
+/* --- Hero gradient (Startup) & pastel (Cloud) --- */
+.hero-gradient { background: linear-gradient(135deg, #7C3AED 0%, #EC4899 55%, #3B82F6 100%); color: #fff; }
+.hero-gradient .hero-title, .hero-gradient .hero-desc { color: #fff; }
+.hero-gradient .hero-trust-text { color: rgba(255,255,255,0.92); }
+.hero-gradient .section-badge { background: rgba(255,255,255,0.14); color: #fff; border: 1px solid rgba(255,255,255,0.3); }
+.hero-gradient .btn-outline { border-color: rgba(255,255,255,0.65); color: #fff; }
+.hero-gradient .hero-card { background: #fff; }
+.hero-pastel { background: linear-gradient(180deg, #E4F2FB 0%, #F4F9FD 60%, var(--bg-primary) 100%); }
+.hero-pastel::before, .hero-pastel::after { content: ""; position: absolute; border-radius: 50%; background: rgba(255,255,255,0.75); filter: blur(2px); }
+.hero-pastel::before { width: 220px; height: 70px; top: 12%; right: 6%; }
+.hero-pastel::after { width: 160px; height: 52px; bottom: 10%; left: 4%; }
+
+/* --- Hero slider (TMDT) & bieu do (SEO) --- */
+.hero-slider { position: relative; aspect-ratio: 4 / 3; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-card); margin-bottom: 20px; }
+.hero-slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.8s ease; }
+.hero-slide.active { opacity: 1; }
+.hero-slider-dots { position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); display: flex; gap: 8px; z-index: 2; }
+.hero-slider-dots .dot { width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,0.55); }
+.hero-slider-dots .dot.active { background: #fff; }
+.hero-chart-card { background: var(--bg-secondary); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 20px; box-shadow: var(--shadow-card); margin-bottom: 20px; color: var(--text-primary); }
+.hero-chart-title { font-weight: 600; margin-bottom: 8px; }
+.hero-chart { width: 100%; height: auto; }
+.hero-chart-note { font-size: 0.9rem; color: var(--text-secondary); margin-top: 6px; }
+
+/* --- Form trong hero (Phan mem) --- */
+.hero-form-wrap .booking-form { background: var(--bg-secondary); border-radius: var(--radius-lg); box-shadow: var(--shadow-glow); padding: 28px; }
+.hero-form-wrap .booking-form-title { margin-bottom: 16px; }
+
+/* --- Gioi thieu & gallery 4 cot --- */
+.about-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: center; }
+.about-photo img { width: 100%; border-radius: var(--radius-lg); box-shadow: var(--shadow-card); aspect-ratio: 4 / 3; object-fit: cover; }
+.about-bullets { margin: 18px 0 24px; display: grid; gap: 10px; }
+.about-bullets li { padding-left: 28px; position: relative; }
+.about-bullets li::before { content: "✓"; position: absolute; left: 0; color: var(--color-secondary); font-weight: 700; }
+.gallery-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.gallery-item img { cursor: zoom-in; aspect-ratio: 4 / 3; object-fit: cover; width: 100%; border-radius: var(--radius-md); }
+.gallery-item figcaption { margin-top: 8px; font-size: 0.92rem; color: var(--text-secondary); }
+
+/* --- Cac kieu form --- */
+.form-floating .booking-form { margin-top: -72px; position: relative; z-index: 3; box-shadow: 0 30px 70px -18px rgba(0,0,0,0.45); border: 1px solid var(--border-strong); }
+.booking-form-inline { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+.booking-form-inline .booking-form-title, .booking-form-inline .form-error, .booking-form-inline .form-demo-note { flex-basis: 100%; }
+.booking-form-inline .form-row { display: contents; }
+.booking-form-inline .form-field { flex: 1 1 170px; }
+.booking-form-inline .btn-full { flex: 0 0 auto; width: auto !important; padding-left: 28px; padding-right: 28px; }
+.form-dark { background: #1F2326; color: #F2F3F4; }
+.form-dark .section-title, .form-dark .section-eyebrow { color: #fff; }
+.form-dark .section-subtitle, .form-dark .booking-note { color: rgba(255,255,255,0.75); }
+.form-dark .booking-form { background: #2B2F33; border: 1px solid rgba(255,255,255,0.25); color: #fff; }
+.form-dark .booking-form label { color: #E8EAEC; }
+.form-dark .booking-form input, .form-dark .booking-form select, .form-dark .booking-form textarea { background: #1F2326; color: #fff; border-color: rgba(255,255,255,0.3); }
+.form-dark .booking-contacts strong { color: #fff; }
+.form-dark .booking-contacts span, .form-dark .booking-contacts a { color: rgba(255,255,255,0.8); }
+.form-luxury .booking-form { border-left: 2px solid #C9A227; padding-left: 34px; border-radius: 0 var(--radius-lg) var(--radius-lg) 0; }
+.multistep-progress { height: 8px; background: var(--bg-soft); border-radius: 999px; overflow: hidden; margin-bottom: 10px; }
+.multistep-fill { height: 100%; width: 33%; background: var(--color-primary); border-radius: 999px; transition: width 0.35s ease; }
+.multistep-status { font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 14px; }
+.form-step { display: none; }
+.form-step.active { display: block; }
+.step-label { font-weight: 600; margin-bottom: 14px; }
+.chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 1px solid var(--border-strong); border-radius: 999px; padding: 8px 14px; font-size: 0.92rem; background: var(--bg-secondary); transition: all 0.2s ease; }
+.chip:hover { border-color: var(--color-primary); }
+.chip.active { background: var(--color-primary); color: #fff; border-color: var(--color-primary); }
+.chip-select-wrap { display: none; }
+.booking-grid-timeline { grid-template-columns: 1fr 1.2fr 0.85fr; }
+.booking-timeline { background: var(--bg-secondary); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 24px; box-shadow: var(--shadow-card); }
+.booking-timeline-title { font-size: 1rem; letter-spacing: 0.06em; margin-bottom: 18px; }
+.timeline-list { display: grid; gap: 16px; }
+.timeline-list li { display: flex; gap: 12px; align-items: flex-start; }
+.timeline-dot { flex: 0 0 30px; width: 30px; height: 30px; border-radius: 50%; background: var(--color-primary); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.9rem; }
+.timeline-list strong { display: block; }
+.timeline-list span span { color: var(--text-secondary); font-size: 0.9rem; }
+
+/* --- Modal dat phong, toast, lightbox, social --- */
+.modal-card-wide { max-width: 640px; max-height: 88vh; overflow-y: auto; }
+.modal-card-wide .booking-form { box-shadow: none; border: none; padding: 0; margin-top: 12px; }
+.toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%) translateY(20px); background: #222; color: #fff; padding: 12px 20px; border-radius: 999px; font-size: 0.95rem; z-index: 3000; opacity: 0; pointer-events: none; transition: all 0.3s ease; max-width: 90vw; text-align: center; box-shadow: 0 12px 32px rgba(0,0,0,0.3); }
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+.lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.88); z-index: 2500; display: flex; align-items: center; justify-content: center; padding: 24px; }
+.lightbox[hidden] { display: none; }
+.lightbox img { max-width: 92vw; max-height: 86vh; border-radius: 12px; }
+.lightbox-close { position: absolute; top: 18px; right: 22px; color: #fff; font-size: 2rem; line-height: 1; }
+.footer-social { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+.social-btn { border: 1px solid var(--border-strong); border-radius: 999px; padding: 7px 14px; font-size: 0.9rem; }
+.social-btn:hover { border-color: var(--color-primary); color: var(--color-primary); }
+
+/* --- Chu de toi (AI / Game Studio) --- */
+.theme-dark .site-header { background: rgba(14,14,24,0.94); }
+.theme-dark .site-header.scrolled { background: rgba(14,14,24,0.97); }
+.theme-dark .service-card, .theme-dark .feature-card, .theme-dark .pricing-item, .theme-dark .faq-item,
+.theme-dark .step-card, .theme-dark .booking-form, .theme-dark .modal-card, .theme-dark .hero-card,
+.theme-dark .hero-chart-card, .theme-dark .booking-timeline, .theme-dark .about-photo img { background: var(--bg-secondary); border-color: rgba(255,255,255,0.09); }
+.theme-dark .section-alt { background: linear-gradient(180deg, rgba(255,255,255,0.04) 0%, rgba(255,255,255,0) 100%); border-top-color: rgba(255,255,255,0.07); }
+.theme-dark input, .theme-dark select, .theme-dark textarea { background: #0B0B12; color: #F1F1F6; border-color: rgba(255,255,255,0.16); }
+.theme-dark .site-footer { background: #07070D; }
+.theme-dark .btn-outline { border-color: rgba(255,255,255,0.35); color: #F1F1F6; }
+.theme-dark .filter-tab { color: var(--text-secondary); border-color: rgba(255,255,255,0.16); }
+.theme-dark .filter-tab.active { background: var(--color-primary); color: #fff; border-color: var(--color-primary); }
+.theme-dark .faq-answer { color: var(--text-secondary); }
+.theme-dark .chip { background: var(--bg-secondary); color: var(--text-primary); }
+.theme-dark .statistics { background: rgba(255,255,255,0.03); }
+
+@media (max-width: 1000px) {
+  .gallery-grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .about-grid, .booking-grid-timeline { grid-template-columns: 1fr; }
+  .form-luxury .booking-form { border-left: none; padding-left: 0; }
+}
+@media (max-width: 560px) {
+  .gallery-grid-4 { grid-template-columns: 1fr; }
+  .hero-full { min-height: 78vh; }
+}
