@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Siêu Thị Mini An Bình — Mua Sắm Nhanh, Giá Tốt Mỗi Ngày</title>
+  <meta name="description" content="Siêu Thị Mini An Bình — thực phẩm tươi mỗi sáng, hàng tiêu dùng giá tốt, giao nhanh trong 60 phút. Đặt giao hàng ngay hôm nay.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Siêu Thị Mini An Bình — Siêu Thị Mini">
+  <meta property="og:description" content="Siêu Thị Mini An Bình — thực phẩm tươi mỗi sáng, hàng tiêu dùng giá tốt, giao nhanh trong 60 phút. Đặt giao hàng ngay hôm nay.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Siêu Thị Mini An Bình Trang chủ">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="4" y="4" width="40" height="40" rx="12" fill="#16a34a"/><text x="24" y="31" text-anchor="middle" font-size="22" font-weight="700" fill="#fff" font-family="sans-serif">A</text></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">AN BÌNH</span>
+          <span class="brand-tagline">Siêu Thị Mini</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Trang chủ</a></li>
+          <li><a href="#services" class="nav-link">Dịch vụ</a></li>
+          <li><a href="#pricing" class="nav-link">Bảng giá</a></li>
+          <li><a href="#booking" class="nav-link">Đặt hàng</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+        <div class="nav-mobile-actions">
+          <a href="tel:0399xxxxxx" class="btn btn-ghost btn-full">📞 0399xxxxxx</a>
+          <a href="#booking" class="btn btn-primary btn-full">Đặt hàng ngay</a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:0399xxxxxx" class="header-hotline">📞 0399xxxxxx</a>
+        <a href="#booking" class="btn btn-primary">Đặt hàng ngay</a>
+      </div>
+      <button type="button" class="hamburger" id="hamburger-btn" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="hero section hero-full" id="hero">
+      <img class="hero-bg-img" src="assets/images/hero.jpg" alt="Kệ hàng đầy ắp tại Siêu Thị Mini An Bình" fetchpriority="high">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="section-badge"><span class="badge-dot" aria-hidden="true"></span>MỞ CỬA 6:00 – 22:00 · GIAO NHANH 60 PHÚT</div>
+          
+          <h1 class="hero-title">MUA SẮM NHANH<br><span class="text-gradient">GIÁ TỐT MỖI NGÀY</span></h1>
+          <p class="hero-desc">Thực phẩm tươi về mỗi sáng, hàng tiêu dùng chính hãng, giá niêm yết rõ ràng. Đặt giao trong 60 phút — miễn phí cho đơn từ 200.000đ.</p>
+          <div class="hero-ctas"><a href="#hero-form" class="btn btn-primary btn-lg">Đặt giao ngay</a><a href="#pricing" class="btn btn-outline btn-lg">Xem bảng giá hôm nay</a></div>
+          <div class="hero-trust">
+            <div class="hero-trust-item"><span class="hero-trust-stars" aria-label="Đánh giá cao">★★★★★</span>
+            <span class="hero-trust-text">★★★★★ <strong>4.8/5</strong> — 8.200+ khách quen trong khu vực</span></div>
+            <div class="hero-trust-pills"><span class="trust-pill">Rau tươi mỗi sáng</span><span class="trust-pill">Giá rẻ hơn chợ 5–10%</span><span class="trust-pill">Đổi trả 7 ngày</span></div>
+          </div>
+        </div>
+        <div class="hero-form-card reveal" id="hero-form">
+          <h3>Đặt giao hàng nhanh</h3>
+          <p class="form-sub">Điền đơn — nhân viên gọi xác nhận trong 10 phút.</p>
+          <form class="" id="booking-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label class="field-label" for="booking-name">Họ và tên *</label>
+                <input type="text" id="booking-name" class="field-input" placeholder="Ví dụ: Nguyễn Văn An" autocomplete="name">
+                <p class="field-error" id="error-name" hidden>Vui lòng nhập họ tên (ít nhất 2 ký tự).</p>
+              </div>
+              <div class="form-field">
+                <label class="field-label" for="booking-phone">Số điện thoại *</label>
+                <input type="tel" id="booking-phone" class="field-input" placeholder="Ví dụ: 09xxxxxxxx" autocomplete="tel">
+                <p class="field-error" id="error-phone" hidden>Vui lòng nhập số điện thoại Việt Nam hợp lệ (10 số, bắt đầu bằng 0).</p>
+              </div>
+            </div>
+            <div class="form-field">
+              <label class="field-label" for="booking-product">Sản phẩm / Dịch vụ *</label>
+              <select id="booking-product" class="field-input">
+                <option value="">— Chọn sản phẩm —</option>
+                <option>Rau muống (bó)</option>
+                <option>Thịt ba chỉ heo</option>
+                <option>Gà ta nguyên con</option>
+                <option>Cá lóc đồng</option>
+                <option>Trứng gà (vỉ 10)</option>
+                <option>Dầu ăn 1 lít</option>
+                <option>Mì gói (thùng 30)</option>
+                <option>Sữa tươi 1 lít</option>
+                <option>Gói đi chợ tuần 550K</option>
+                <option>Gói đi chợ tuần 850K</option>
+                <option>Rau củ quả tươi</option>
+                <option>Thịt & hải sản tươi</option>
+                <option>Hàng tiêu dùng</option>
+                <option>Khuyến mãi tuần</option>
+                <option>Giao hàng tận nhà</option>
+                <option>Đặt hàng theo tuần</option>
+              </select>
+              <p class="field-error" id="error-product" hidden>Vui lòng chọn một sản phẩm hoặc dịch vụ.</p>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label class="field-label" for="booking-method">Hình thức</label>
+                <select id="booking-method" class="field-input">
+                  <option>Nhận tại cửa hàng</option>
+                  <option>Giao hàng tận nơi</option>
+                  <option>Tư vấn trước khi mua</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label class="field-label" for="booking-date">Ngày mong muốn</label>
+                <input type="date" id="booking-date" class="field-input">
+              </div>
+            </div>
+            <div class="form-field">
+              <label class="field-label" for="booking-note">Ghi chú</label>
+              <textarea id="booking-note" class="field-input" rows="3" placeholder="Ví dụ: cần giao buổi chiều, muốn màu nâu..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-full">Gửi đơn đặt hàng</button>
+            <p class="form-note">Bấm gửi là bạn đồng ý với <button type="button" class="link-btn" data-policy="terms">Điều khoản dịch vụ</button> và <button type="button" class="link-btn" data-policy="privacy">Chính sách bảo mật</button> (bản demo).</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">BẢNG GIÁ</p>
+          <h2 class="section-title">Giá niêm yết, <span class="text-gradient">không phí ẩn</span></h2>
+          <p class="section-desc">Lọc theo nhóm hoặc gõ tên sản phẩm để tìm nhanh.</p>
+        </div>
+        <div class="pricing-controls reveal">
+          <div class="filter-group" role="group" aria-label="Lọc bảng giá theo nhóm"><button type="button" class="filter-btn active" data-filter="all">Tất cả</button><button type="button" class="filter-btn" data-filter="tuoi-song">Tươi sống</button><button type="button" class="filter-btn" data-filter="tieu-dung">Tiêu dùng</button><button type="button" class="filter-btn" data-filter="goi">Gói đi chợ</button>
+          </div>
+          <input type="search" id="pricing-search" class="pricing-search" placeholder="Tìm sản phẩm, dịch vụ..." aria-label="Tìm trong bảng giá">
+        </div>
+        <div class="pricing-table-wrap reveal">
+          <table class="pricing-table" id="pricing-table">
+            <thead><tr><th scope="col">Sản phẩm / Dịch vụ</th><th scope="col">Nhóm</th><th scope="col">Giá</th><th scope="col">Ghi chú</th><th scope="col"></th></tr></thead>
+            <tbody>
+              <tr data-category="tuoi-song" data-name="rau muống (bó)"><td><strong>Rau muống (bó)</strong><span class="pricing-sub">Tươi sáng nay · 300g/bó</span></td><td>Tươi sống</td><td class="price-cell">8.000đ</td><td>Mua 5 bó tặng 1</td><td><button type="button" class="btn btn-primary btn-sm" data-prefill-product="Rau muống (bó)">Đặt mua</button></td></tr>
+              <tr data-category="tuoi-song" data-name="thịt ba chỉ heo"><td><strong>Thịt ba chỉ heo</strong><span class="pricing-sub">Tươi · cắt theo yêu cầu</span></td><td>Tươi sống</td><td class="price-cell">119.000đ/kg</td><td>Đặt trước giữ phần ngon</td><td><button type="button" class="btn btn-primary btn-sm" data-prefill-product="Thịt ba chỉ heo">Đặt mua</button></td></tr>
+              <tr data-category="tuoi-song" data-name="gà ta nguyên con"><td><strong>Gà ta nguyên con</strong><span class="pricing-sub">1,2 – 1,5kg/con</span></td><td>Tươi sống</td><td class="price-cell">89.000đ/kg</td><td>Làm sạch miễn phí</td><td><button type="button" class="btn btn-primary btn-sm" data-prefill-product="Gà ta nguyên con">Đặt mua</button></td></tr>
+              <tr data-category="tuoi-song" data-name="cá lóc đồng"><td><strong>Cá lóc đồng</strong><span class="pricing-sub">Tươi sống · làm sạch</span></td><td>Tươi sống</td><td class="price-cell">79.000đ/kg</td><td>Về lúc 5h sáng</td><td><button type="button" class="btn btn-primary btn-sm" data-prefill-product="Cá lóc đồng">Đặt mua</button></td></tr>
+              <tr data-category="tuoi-song" data-name="trứng gà (vỉ 10)"><td><strong>Trứng gà (vỉ 10)</strong><span class="pricing-sub">Gà ta · hạn 21 ngày</span></td><td>Tươi sống</td><td class="price-cell">32.000đ</td><td>Mua 3 vỉ giảm 5.000đ</td><td><button type="button" class="btn btn-primary btn-sm" data-prefill-product="Trứng gà (vỉ 10)">Đặt mua</button></td></tr>
+              <tr data-category="tieu-dung" data-name="dầu ăn 1 lít"><td><strong>Dầu ăn 1 lít</strong><span class="pricing-sub">Chính hãng · hạn xa</span></td><td>Tiêu dùng</td><td class="price-cell">45.000đ</td><td>Mua 2 chai giảm 5.000đ</td><td><button type="button" class="btn btn-primary btn-sm" data-prefill-product="Dầu ăn 1 lít">Đặt mua</button></td></tr>
+              <tr data-category="tieu-dung" data-name="mì gói (thùng 30)"><td><strong>Mì gói (thùng 30)</strong><span class="pricing-sub">Nhiều vị · chính hãng</span></td><td>Tiêu dùng</td><td class="price-cell">105.000đ</td><td>Giá tốt nhất khu vực</td><td><button type="button" class="btn btn-primary btn-sm" data-prefill-product="Mì gói (thùng 30)">Đặt mua</button></td></tr>
+              <tr data-category="tieu-dung" data-name="sữa tươi 1 lít"><td><strong>Sữa tươi 1 lít</strong><span class="pricing-sub">Giữ lạnh · hạn 7 ngày</span></td><td>Tiêu dùng</td><td class="price-cell">32.000đ</td><td>Giao kèm thùng giữ lạnh</td><td><button type="button" class="btn btn-primary btn-sm" data-prefill-product="Sữa tươi 1 lít">Đặt mua</button></td></tr>
+              <tr data-category="goi" data-name="gói đi chợ tuần 550k"><td><strong>Gói đi chợ tuần 550K</strong><span class="pricing-sub">Đủ rau thịt trứng 7 ngày</span></td><td>Gói đi chợ</td><td class="price-cell">550.000đ/tuần</td><td>Giảm thêm 5% · giao 2 lần</td><td><button type="button" class="btn btn-primary btn-sm" data-prefill-product="Gói đi chợ tuần 550K">Đặt mua</button></td></tr>
+              <tr data-category="goi" data-name="gói đi chợ tuần 850k"><td><strong>Gói đi chợ tuần 850K</strong><span class="pricing-sub">Gia đình 4–5 người</span></td><td>Gói đi chợ</td><td class="price-cell">850.000đ/tuần</td><td>Giảm thêm 5% · giao 2 lần</td><td><button type="button" class="btn btn-primary btn-sm" data-prefill-product="Gói đi chợ tuần 850K">Đặt mua</button></td></tr>
+            </tbody>
+          </table>
+          <p class="pricing-empty" id="pricing-empty" hidden>Không tìm thấy sản phẩm nào khớp. Thử từ khóa khác hoặc bấm “Tất cả”.</p>
+          <p class="pricing-count" id="pricing-count">Đang hiển thị 10 / 10 sản phẩm</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">DỊCH VỤ &amp; SẢN PHẨM</p>
+          <h2 class="section-title">Mọi thứ bạn cần, <span class="text-gradient">một điểm đến</span></h2>
+          <p class="section-desc">Bấm “Xem chi tiết” để đọc thêm, “Đặt ngay” để điền sẵn vào đơn đặt hàng.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-media"><img src="assets/images/dich-vu-1.jpg" alt="Rau củ quả tươi tại Siêu Thị Mini An Bình" loading="lazy"><span class="service-tag">Tươi mỗi sáng</span></div>
+            <div class="service-body">
+              <h3>Rau củ quả tươi</h3>
+              <p>Rau xanh, củ quả theo mùa về lúc 5h sáng, nhặt tay từng bó, không bán hàng tồn.</p>
+              <p class="service-price">Từ <strong>8.000đ/kg</strong></p>
+              <div class="service-actions">
+                <button type="button" class="btn btn-outline btn-sm" data-detail-title="Rau củ quả tươi" data-detail-body="Rau muống, cải ngọt, cà chua, khoai tây và trái cây theo mùa — giá cập nhật mỗi sáng trên bảng giá. Mua 3kg rau bất kỳ tặng 1 bó hành lá.">Xem chi tiết</button>
+                <button type="button" class="btn btn-primary btn-sm" data-prefill-product="Rau củ quả tươi">Đặt ngay</button>
+              </div>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-media"><img src="assets/images/dich-vu-2.jpg" alt="Thịt & hải sản tươi tại Siêu Thị Mini An Bình" loading="lazy"><span class="service-tag">Nhập mỗi sáng</span></div>
+            <div class="service-body">
+              <h3>Thịt & hải sản tươi</h3>
+              <p>Thịt heo, gà ta, cá tươi cắt theo yêu cầu, cân đủ ký, đóng gói hút chân không.</p>
+              <p class="service-price">Từ <strong>59.000đ/kg</strong></p>
+              <div class="service-actions">
+                <button type="button" class="btn btn-outline btn-sm" data-detail-title="Thịt & hải sản tươi" data-detail-body="Thịt ba chỉ 119.000đ/kg, gà ta 89.000đ/kg, cá lóc 79.000đ/kg. Đặt trước qua form để giữ phần ngon nhất, nhận trong ngày.">Xem chi tiết</button>
+                <button type="button" class="btn btn-primary btn-sm" data-prefill-product="Thịt & hải sản tươi">Đặt ngay</button>
+              </div>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-media"><img src="assets/images/dich-vu-3.jpg" alt="Hàng tiêu dùng tại Siêu Thị Mini An Bình" loading="lazy"><span class="service-tag">Chính hãng</span></div>
+            <div class="service-body">
+              <h3>Hàng tiêu dùng</h3>
+              <p>Dầu ăn, nước mắm, mì gói, sữa, giấy vệ sinh — đủ nhãn hiệu quen thuộc, giá niêm yết.</p>
+              <p class="service-price">Từ <strong>12.000đ</strong></p>
+              <div class="service-actions">
+                <button type="button" class="btn btn-outline btn-sm" data-detail-title="Hàng tiêu dùng" data-detail-body="Hơn 1.200 mặt hàng tiêu dùng chính hãng: dầu ăn, nước mắm, mì gói, sữa tươi, bột giặt, giấy vệ sinh. Giá thấp hơn siêu thị lớn 5–10% nhờ nhập trực tiếp.">Xem chi tiết</button>
+                <button type="button" class="btn btn-primary btn-sm" data-prefill-product="Hàng tiêu dùng">Đặt ngay</button>
+              </div>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-media"><img src="assets/images/dich-vu-4.jpg" alt="Khuyến mãi tuần tại Siêu Thị Mini An Bình" loading="lazy"><span class="service-tag">Giảm mỗi tuần</span></div>
+            <div class="service-body">
+              <h3>Khuyến mãi tuần</h3>
+              <p>Mỗi tuần 20 mặt hàng giảm giá sâu: thịt, trứng, sữa, đồ khô — cập nhật thứ Hai hằng tuần.</p>
+              <p class="service-price">Giảm tới <strong>40%</strong></p>
+              <div class="service-actions">
+                <button type="button" class="btn btn-outline btn-sm" data-detail-title="Khuyến mãi tuần" data-detail-body="Chương trình “Thứ Hai Giá Sốc”: 20 mặt hàng giảm 20–40% mỗi tuần. Khách quen đăng ký nhận bảng khuyến mãi qua Zalo trước 1 ngày.">Xem chi tiết</button>
+                <button type="button" class="btn btn-primary btn-sm" data-prefill-product="Khuyến mãi tuần">Đặt ngay</button>
+              </div>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-media"><img src="assets/images/dich-vu-5.jpg" alt="Giao hàng tận nhà tại Siêu Thị Mini An Bình" loading="lazy"><span class="service-tag">Giao 60 phút</span></div>
+            <div class="service-body">
+              <h3>Giao hàng tận nhà</h3>
+              <p>Giao trong bán kính 3km chỉ trong 60 phút, giữ lạnh cho hàng tươi, miễn phí đơn từ 200.000đ.</p>
+              <p class="service-price">Miễn phí <strong>đơn 200.000đ+</strong></p>
+              <div class="service-actions">
+                <button type="button" class="btn btn-outline btn-sm" data-detail-title="Giao hàng tận nhà" data-detail-body="Giao hàng bằng thùng giữ nhiệt, hàng tươi sống để riêng túi giữ lạnh. Đơn dưới 200.000đ phí giao 10.000đ. Giao 6:00 – 21:00 hằng ngày.">Xem chi tiết</button>
+                <button type="button" class="btn btn-primary btn-sm" data-prefill-product="Giao hàng tận nhà">Đặt ngay</button>
+              </div>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-media"><img src="assets/images/dich-vu-6.jpg" alt="Đặt hàng theo tuần tại Siêu Thị Mini An Bình" loading="lazy"><span class="service-tag">Đặt trước</span></div>
+            <div class="service-body">
+              <h3>Đặt hàng theo tuần</h3>
+              <p>Gói đi chợ tuần: rau, thịt, trứng đủ 7 ngày, giao 2 lần/tuần, giảm thêm 5% tổng đơn.</p>
+              <p class="service-price">Từ <strong>350.000đ/tuần</strong></p>
+              <div class="service-actions">
+                <button type="button" class="btn btn-outline btn-sm" data-detail-title="Đặt hàng theo tuần" data-detail-body="Chọn gói 350.000đ, 550.000đ hoặc 850.000đ/tuần — đủ rau thịt trứng cho gia đình 2–5 người. Giao thứ Hai và thứ Năm, đổi món linh hoạt qua Zalo.">Xem chi tiết</button>
+                <button type="button" class="btn btn-primary btn-sm" data-prefill-product="Đặt hàng theo tuần">Đặt ngay</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <img src="assets/images/ve-chung-toi.jpg" alt="Không gian Siêu Thị Mini An Bình" loading="lazy">
+            <div class="about-badge"><strong>6+ năm</strong><span>phục vụ khu vực</span></div>
+          </div>
+          <div class="about-content reveal">
+            <p class="section-kicker">VỀ AN BÌNH</p>
+            <h2 class="section-title">Chợ nhỏ trong hẻm, <span class='text-gradient'>chuẩn siêu thị lớn</span></h2>
+            <p class="section-desc">An Bình mở cửa từ năm 2019 trong khu dân cư — ban đầu chỉ là sạp rau nhỏ, nay đã là siêu thị mini với hơn 1.200 mặt hàng. Nguyên tắc không đổi: tươi mỗi sáng, cân đủ ký, giá rõ ràng.</p>
+            <div class="counters-grid"><div class="counter-item"><span class="counter-value"><span class="counter-number" data-target="8200" data-suffix="+">0</span></span><span class="counter-label">Khách quen trong khu vực</span></div><div class="counter-item"><span class="counter-value"><span class="counter-number" data-target="1200" data-suffix="+">0</span></span><span class="counter-label">Mặt hàng đang bán</span></div><div class="counter-item"><span class="counter-value"><span class="counter-number" data-target="4.8" data-suffix="/5" data-decimals="1">0</span></span><span class="counter-label">Đánh giá trung bình</span></div><div class="counter-item"><span class="counter-value"><span class="counter-number" data-target="60" data-suffix=" phút">0</span></span><span class="counter-label">Giao hàng nhanh nhất</span></div></div>
+          </div>
+        </div>
+        <div class="features-grid"><div class="feature-card reveal"><span class="feature-icon" aria-hidden="true">🥬</span><h3>Tươi mỗi sáng</h3><p>Rau thịt về lúc 5h sáng, bán hết trong ngày — không hàng tồn qua đêm.</p></div><div class="feature-card reveal"><span class="feature-icon" aria-hidden="true">💰</span><h3>Giá rẻ hơn chợ</h3><p>Nhập trực tiếp từ vựa, rẻ hơn chợ 5–10% mà vẫn tươi và cân đủ.</p></div><div class="feature-card reveal"><span class="feature-icon" aria-hidden="true">🚚</span><h3>Giao nhanh 60 phút</h3><p>Trong 3km giao chỉ 60 phút, thùng giữ nhiệt cho hàng tươi sống.</p></div><div class="feature-card reveal"><span class="feature-icon" aria-hidden="true">🔄</span><h3>Đổi trả 7 ngày</h3><p>Hàng lỗi, dập nát đổi mới trong 7 ngày, không cần hóa đơn.</p></div><div class="feature-card reveal"><span class="feature-icon" aria-hidden="true">📋</span><h3>Giá niêm yết rõ</h3><p>Mọi mặt hàng đều có bảng giá, cân đủ ký, không chặt chém.</p></div><div class="feature-card reveal"><span class="feature-icon" aria-hidden="true">❤️</span><h3>Khách quen ưu đãi</h3><p>Tích điểm mỗi đơn, đủ 1.000.000đ tặng phiếu mua hàng 50.000đ.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section steps-section" id="steps">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">QUY TRÌNH</p>
+          <h2 class="section-title">Chỉ <span class="text-gradient">3 bước</span> là xong</h2>
+        </div>
+        <div class="steps-grid"><div class="step-card reveal"><span class="step-number">01</span><h3>Chọn hàng & đặt giao</h3><p>Điền form đặt giao trong hero, chọn quận, giờ mong muốn — mất chưa tới 1 phút.</p><button type="button" class="btn btn-outline btn-sm" data-detail-title="Bước 1 — Chọn hàng & đặt giao" data-detail-body="Form đặt giao ngay trong phần đầu trang: chỉ cần tên, số điện thoại, quận và giờ mong muốn. Nhân viên gọi xác nhận trong 10 phút.">Tìm hiểu thêm</button></div><div class="step-card reveal"><span class="step-number">02</span><h3>Nhân viên soạn hàng</h3><p>Nhân viên nhặt rau thịt tươi nhất, cân đủ ký, đóng thùng giữ nhiệt cho hàng tươi sống.</p><button type="button" class="btn btn-outline btn-sm" data-detail-title="Bước 2 — Nhân viên soạn hàng" data-detail-body="Đơn được soạn trong 20 phút: rau thịt chọn tay, hàng khô kiểm tra hạn dùng, đóng thùng giữ nhiệt riêng cho đồ tươi sống.">Tìm hiểu thêm</button></div><div class="step-card reveal"><span class="step-number">03</span><h3>Nhận hàng & kiểm tra</h3><p>Nhận trong 60 phút, kiểm tra hàng trước khi trả tiền — không ưng đổi ngay tại chỗ.</p><button type="button" class="btn btn-outline btn-sm" data-detail-title="Bước 3 — Nhận hàng & kiểm tra" data-detail-body="Shipper giao tận cửa trong 60 phút (bán kính 3km). Bạn được mở thùng kiểm tra, cân lại nếu muốn — không ưng món nào đổi ngay.">Tìm hiểu thêm</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">THƯ VIỆN</p>
+          <h2 class="section-title">Ảnh thật, <span class="text-gradient">tại cửa hàng</span></h2>
+          <p class="section-desc">Bấm vào ảnh để xem lớn.</p>
+        </div>
+        <div class="gallery-grid"><figure class="gallery-item reveal"><button type="button" class="gallery-btn" data-gallery-title="Kệ rau tươi buổi sáng" data-gallery-img="assets/images/gallery-1.jpg"><img src="assets/images/gallery-1.jpg" alt="Kệ rau tươi buổi sáng tại An Bình" loading="lazy"></button><figcaption>Kệ rau tươi buổi sáng</figcaption></figure><figure class="gallery-item reveal"><button type="button" class="gallery-btn" data-gallery-title="Quầy thịt tươi cắt theo yêu cầu" data-gallery-img="assets/images/gallery-2.jpg"><img src="assets/images/gallery-2.jpg" alt="Quầy thịt tươi — cắt theo yêu cầu" loading="lazy"></button><figcaption>Quầy thịt tươi cắt theo yêu cầu</figcaption></figure><figure class="gallery-item reveal"><button type="button" class="gallery-btn" data-gallery-title="Kệ hàng tiêu dùng đầy đủ" data-gallery-img="assets/images/gallery-3.jpg"><img src="assets/images/gallery-3.jpg" alt="Kệ hàng tiêu dùng đầy đủ" loading="lazy"></button><figcaption>Kệ hàng tiêu dùng đầy đủ</figcaption></figure><figure class="gallery-item reveal"><button type="button" class="gallery-btn" data-gallery-title="Giao hàng giữ nhiệt tận nhà" data-gallery-img="assets/images/gallery-4.jpg"><img src="assets/images/gallery-4.jpg" alt="Giao hàng giữ nhiệt tận nhà" loading="lazy"></button><figcaption>Giao hàng giữ nhiệt tận nhà</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+      <div class="container">
+        <div class="booking-grid">
+          <div class="booking-info reveal">
+            <p class="section-kicker">ĐẶT GIAO HÀNG</p>
+            <h2 class="section-title">Đặt giao trong <span class='text-gradient'>60 phút</span></h2>
+            <p class="section-desc">Điền đơn bên dưới — nhân viên gọi xác nhận trong 10 phút. Đây là bản demo, đơn không gửi đi thật.</p>
+            <ul class="booking-perks"><li>✔ Giữ phần thịt, rau ngon nhất theo yêu cầu</li><li>✔ Thùng giữ nhiệt cho hàng tươi sống</li><li>✔ Kiểm tra hàng trước khi trả tiền</li><li>✔ Miễn phí giao đơn từ 200.000đ</li></ul>
+            <p class="booking-contact">Cần đặt gấp? Gọi 0399xxxxxx (6:00 – 22:00 hằng ngày) hoặc email anb@xxxxxx.</p>
+          </div>
+          <div class="booking-info reveal">
+            <h3>Form đặt giao ở ngay đầu trang</h3>
+            <p class="section-desc">Cuộn lên đầu trang để điền đơn đặt giao nhanh — chỉ cần tên, số điện thoại và món cần mua.</p>
+            <div class="booking-cta-row"><a href="#hero-form" class="btn btn-primary btn-lg">Điền đơn đặt giao</a>
+            <a href="#pricing" class="btn btn-outline btn-lg">Xem bảng giá hôm nay</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section store-section" id="store">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">CỬA HÀNG</p>
+          <h2 class="section-title">Ghé Siêu Thị Mini An Bình <span class="text-gradient">xem trực tiếp</span></h2>
+        </div>
+        <div class="store-grid">
+          <div class="store-map reveal" role="img" aria-label="Bản đồ vị trí cửa hàng Siêu Thị Mini An Bình">
+            <div class="map-pin" aria-hidden="true">📍</div>
+            <div class="map-card">
+              <strong>Siêu Thị Mini An Bình</strong>
+              <span>45 Lê Văn Sỹ xxxxxx</span>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" id="directions-btn">Chỉ đường tới cửa hàng</button>
+          </div>
+          <div class="store-info reveal">
+            <h3>Thông tin cửa hàng</h3>
+            <ul class="store-list">
+              <li><strong>Địa chỉ:</strong> 45 Lê Văn Sỹ xxxxxx</li>
+              <li><strong>Điện thoại:</strong> <a href="tel:0399xxxxxx">0399xxxxxx</a></li>
+              <li><strong>Email:</strong> <a href="mailto:anb@xxxxxx">anb@xxxxxx</a></li>
+              <li><strong>Giờ mở cửa:</strong> 6:00 – 22:00 hằng ngày</li>
+              <li><strong>Giao hàng:</strong> Kiểm tra hàng rồi mới trả tiền</li>
+            </ul>
+            <div class="store-actions">
+              <a href="tel:0399xxxxxx" class="btn btn-primary">📞 Gọi cửa hàng</a>
+              <button type="button" class="btn btn-outline" id="copy-address-btn">Sao chép địa chỉ</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">CÂU HỎI THƯỜNG GẶP</p>
+          <h2 class="section-title">Thắc mắc thường gặp</h2>
+        </div>
+        <div class="faq-list reveal"><div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">Rau thịt ở An Bình có tươi thật không?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer" hidden><p>Có. Rau củ và thịt cá về lúc 5h sáng mỗi ngày, bán hết trong ngày, không bán hàng tồn qua đêm. Hàng tươi sống được giữ trong thùng giữ nhiệt khi giao.</p></div>
+          </div><div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">Giao hàng mất bao lâu, phí bao nhiêu?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer" hidden><p>Trong bán kính 3km giao chỉ 60 phút. Miễn phí giao cho đơn từ 200.000đ, đơn nhỏ hơn phí 10.000đ. Giao 6:00 – 21:00 hằng ngày.</p></div>
+          </div><div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">Đặt gói đi chợ tuần thì giao như thế nào?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer" hidden><p>Gói tuần giao 2 lần (thứ Hai và thứ Năm). Bạn được đổi món linh hoạt qua Zalo trước 18h hôm trước, và giảm thêm 5% tổng giá trị gói.</p></div>
+          </div><div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">Hàng lỗi hoặc dập nát thì đổi ra sao?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer" hidden><p>Đổi mới trong 7 ngày, không cần hóa đơn — chỉ cần mang hàng tới cửa hàng hoặc chụp ảnh gửi Zalo, nhân viên giao lại món mới trong ngày.</p></div>
+          </div><div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">Có tích điểm cho khách quen không?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer" hidden><p>Có. Mỗi 10.000đ tích 1 điểm, đủ 100 điểm đổi phiếu mua hàng 50.000đ. Khách quen còn được nhận bảng khuyến mãi tuần trước 1 ngày.</p></div>
+          </div><div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">Thanh toán bằng những hình thức nào?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer" hidden><p>Tiền mặt, chuyển khoản và quét mã QR khi nhận hàng. Đơn đặt trước qua form có thể thanh toán trước hoặc trả khi nhận hàng.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand-name">AN BÌNH</span>
+          <p>Siêu Thị Mini An Bình — siêu thị mini.</p>
+          <p>📍 45 Lê Văn Sỹ xxxxxx<br>📞 <a href="tel:0399xxxxxx">0399xxxxxx</a><br>✉️ <a href="mailto:anb@xxxxxx">anb@xxxxxx</a></p>
+        </div>
+        <div class="footer-col">
+          <h4>Mua sắm</h4>
+          <ul>
+            <li><a href="#services">Dịch vụ &amp; sản phẩm</a></li>
+            <li><a href="#pricing">Bảng giá</a></li>
+            <li><a href="#gallery">Thư viện ảnh</a></li>
+            <li><a href="#booking">Đặt hàng</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hỗ trợ</h4>
+          <ul>
+            <li><a href="#faq">Câu hỏi thường gặp</a></li>
+            <li><a href="#store">Cửa hàng</a></li>
+            <li><button type="button" class="link-btn" data-policy="terms">Điều khoản dịch vụ</button></li>
+            <li><button type="button" class="link-btn" data-policy="privacy">Chính sách bảo mật</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kết nối</h4>
+          <div class="social-row">
+            <button type="button" class="social-btn" data-social="Facebook">Facebook</button>
+            <button type="button" class="social-btn" data-social="Zalo">Zalo</button>
+            <button type="button" class="social-btn" data-social="TikTok">TikTok</button>
+            <button type="button" class="social-btn" data-social="YouTube">YouTube</button>
+          </div>
+          <p class="footer-hours">Mở cửa 6:00 – 22:00 hằng ngày</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 XNAMETA · Bộ mẫu landing page miễn phí — <a href="https://github.com/xnameta/ladingpage">github.com/xnameta/ladingpage</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal dùng chung -->
+  <div class="modal" id="demo-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Đóng">✕</button>
+      <div class="modal-media" id="modal-media" hidden><img id="modal-img" src="" alt=""></div>
+      <h3 id="modal-title"></h3>
+      <p id="modal-body"></p>
+      <button type="button" class="btn btn-primary" id="modal-confirm-btn">Đã hiểu</button>
+    </div>
+  </div>
+
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Nút quay lại đầu trang -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Quay lại đầu trang">↑</button>
+</body>
+</html>
