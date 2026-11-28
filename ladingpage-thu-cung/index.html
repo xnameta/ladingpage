@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetCare — Spa, Khách Sạn & Khám Thú Cưng | TP.HCM</title>
+  <meta name="description" content="PetCare — tắm spa, cắt tỉa, khách sạn thú cưng, khám và tiêm phòng. Bác sĩ thú y, camera theo dõi, đón trả tận nhà.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PetCare — Spa, Khách Sạn & Khám Thú Cưng Tận Tâm">
+  <meta property="og:description" content="Tắm spa, cắt tỉa, khách sạn, khám và tiêm phòng — đặt lịch online chỉ trong 1 phút.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+
+  <!-- HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="PetCare — Chăm Sóc Thú Cưng — Trang chủ">
+        <span class="brand-mark" aria-hidden="true">🐾</span>
+        <span class="brand-text">
+          <span class="brand-name">PETCARE</span>
+          <span class="brand-tagline">Thú Cưng • Spa & Khám</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Trang chủ</a></li>
+          <li><a href="#services" class="nav-link">Dịch vụ</a></li>
+          <li><a href="#features" class="nav-link">Vì sao chọn</a></li>
+          <li><a href="#pricing" class="nav-link">Bảng giá</a></li>
+          <li><a href="#booking" class="nav-link">Đặt lịch</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+        <div class="nav-mobile-actions">
+          <a href="tel:0399xxxxxx" class="btn btn-ghost btn-full">📞 0399xxxxxx</a>
+          <a href="#booking" class="btn btn-primary btn-full">Đặt lịch cho bé</a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:0399xxxxxx" class="header-hotline">📞 0399xxxxxx</a>
+        <a href="#booking" class="btn btn-primary">Đặt lịch cho bé</a>
+      </div>
+
+      <button type="button" class="hamburger" id="hamburger-btn" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="section-badge"><span class="badge-dot" aria-hidden="true"></span> THÚ CƯNG — SPA • KHÁCH SẠN • KHÁM — TP.HCM</div>
+          <h1 class="hero-title">BÉ CƯNG KHỎE MẠNH,<br><span class="text-gradient">BẠN YÊN TÂM</span></h1>
+          <p class="hero-desc">Tắm spa, cắt tỉa, khách sạn thú cưng, khám và tiêm phòng — bác sĩ thú y trực tiếp chăm sóc, camera theo dõi 24/7, đón trả tận nhà. Bé cưng được yêu thương như ở nhà.</p>
+          <div class="hero-ctas">
+            <a href="#booking" class="btn btn-primary btn-lg">Đặt lịch cho bé →</a>
+            <a href="#pricing" class="btn btn-outline btn-lg">Xem bảng giá</a>
+          </div>
+          <div class="hero-trust">
+            <div class="hero-trust-item">
+              <span class="hero-trust-stars" aria-label="Đánh giá 4.9/5 trên 5">★★★★★</span>
+              <span class="hero-trust-text"><strong>4.9/5</strong> — 3.100+ đánh giá</span>
+            </div>
+            <div class="hero-trust-pills">
+                            <span class="trust-pill">Mở cửa 08:00 – 20:00</span>
+              <span class="trust-pill">Bác sĩ thú y trực</span>
+              <span class="trust-pill">Đón trả tận nhà</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-card">
+            <img src="assets/images/hero.jpg" alt="Chú chó vui vẻ tại PetCare" class="hero-img" loading="eager">
+            <div class="hero-card-badge">
+              <span class="hero-card-badge-num">6 năm</span>
+              <span class="hero-card-badge-text">chăm sóc thú cưng tận tâm</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DỊCH VỤ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Dịch vụ của chúng tôi</span>
+          <h2 class="section-title">Sáu dịch vụ cho bé cưng</h2>
+          <p class="section-desc">Từ tắm spa thư giãn đến khám sức khỏe định kỳ — dịch vụ nào cũng có bác sĩ thú y theo dõi.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <img src="assets/images/dich-vu-1.jpg" alt="Tắm &amp; Spa" class="service-img" loading="lazy">
+            <div class="service-body">
+              <h3>🛁 Tắm &amp; Spa</h3>
+              <p>Tắm sạch, sấy khô, vệ sinh tai và móng — sữa tắm an toàn cho da nhạy cảm.</p>
+              <span class="service-price">Từ 150.000đ</span>
+              <a href="#pricing" class="service-link" data-filter="tam-spa">Xem thêm →</a>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <img src="assets/images/dich-vu-2.jpg" alt="Cắt tỉa lông" class="service-img" loading="lazy">
+            <div class="service-body">
+              <h3>✂️ Cắt tỉa lông</h3>
+              <p>Cắt tỉa theo giống và theo ý bạn — gọn gàng, xinh xắn, không làm bé sợ.</p>
+              <span class="service-price">Từ 200.000đ</span>
+              <a href="#pricing" class="service-link" data-filter="tam-spa">Xem thêm →</a>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <img src="assets/images/dich-vu-3.jpg" alt="Khách sạn thú cưng" class="service-img" loading="lazy">
+            <div class="service-body">
+              <h3>🏠 Khách sạn thú cưng</h3>
+              <p>Phòng riêng sạch sẽ, ăn uống đúng giờ, camera theo dõi 24/7 khi bạn đi vắng.</p>
+              <span class="service-price">Từ 180.000đ/đêm</span>
+              <a href="#pricing" class="service-link" data-filter="khach-san">Xem thêm →</a>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <img src="assets/images/dich-vu-4.jpg" alt="Khám &amp; Tiêm phòng" class="service-img" loading="lazy">
+            <div class="service-body">
+              <h3>🩺 Khám &amp; Tiêm phòng</h3>
+              <p>Khám tổng quát, tiêm phòng dại, tẩy giun — bác sĩ thú y trực tiếp khám.</p>
+              <span class="service-price">Từ 120.000đ</span>
+              <a href="#pricing" class="service-link" data-filter="y-te">Xem thêm →</a>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <img src="assets/images/dich-vu-5.jpg" alt="Thức ăn &amp; Phụ kiện" class="service-img" loading="lazy">
+            <div class="service-body">
+              <h3>🍖 Thức ăn &amp; Phụ kiện</h3>
+              <p>Hạt, pate, đồ chơi, vòng cổ — hàng chính hãng, tư vấn theo giống và độ tuổi.</p>
+              <span class="service-price">Từ 99.000đ</span>
+              <a href="#pricing" class="service-link" data-filter="do-dung">Xem thêm →</a>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <img src="assets/images/dich-vu-6.jpg" alt="Huấn luyện cơ bản" class="service-img" loading="lazy">
+            <div class="service-body">
+              <h3>🎓 Huấn luyện cơ bản</h3>
+              <p>Dạy ngồi, nằm, đi vệ sinh đúng chỗ — huấn luyện nhẹ nhàng, không đòn roi.</p>
+              <span class="service-price">Từ 990.000đ/4 buổi</span>
+              <a href="#pricing" class="service-link" data-filter="huan-luyen">Xem thêm →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VÌ SAO CHỌN -->
+    <section class="section features" id="features">
+      <div class="container">
+        <div class="features-grid">
+          <div class="features-intro reveal">
+            <span class="section-kicker">Vì sao chọn PetCare</span>
+            <h2 class="section-title">Yêu thương như ở nhà</h2>
+            <p class="section-desc">Chúng tôi không chỉ chăm sóc thú cưng. Chúng tôi chăm sóc một thành viên trong gia đình bạn.</p>
+            <img src="assets/images/ve-chung-toi.jpg" alt="Nhân viên PetCare chăm sóc thú cưng" class="features-img" loading="lazy">
+          </div>
+          <div class="features-list">
+            <div class="feature-item reveal"><span class="feature-icon">🩺</span><div><h3>Bác sĩ thú y trực tiếp</h3><p>Đội ngũ bác sĩ thú y giàu kinh nghiệm, phát hiện sớm vấn đề sức khỏe.</p></div></div>
+            <div class="feature-item reveal"><span class="feature-icon">🧴</span><div><h3>Sản phẩm an toàn</h3><p>Sữa tắm, thức ăn chính hãng, phù hợp từng giống và độ tuổi.</p></div></div>
+            <div class="feature-item reveal"><span class="feature-icon">📹</span><div><h3>Camera theo dõi 24/7</h3><p>Bé ở khách sạn, bạn xem được qua camera bất cứ lúc nào.</p></div></div>
+            <div class="feature-item reveal"><span class="feature-icon">🚗</span><div><h3>Đón trả tận nhà</h3><p>Đón bé tại nhà và trả tận nơi trong nội thành, an toàn, đúng giờ.</p></div></div>
+            <div class="feature-item reveal"><span class="feature-icon">🕙</span><div><h3>Lịch hẹn linh hoạt</h3><p>Đặt lịch online, đổi giờ miễn phí trước 2 tiếng.</p></div></div>
+            <div class="feature-item reveal"><span class="feature-icon">❤️</span><div><h3>Yêu thương như gia đình</h3><p>Mỗi bé có hồ sơ riêng: tính cách, thói quen, món ăn yêu thích.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUY TRÌNH -->
+    <section class="section steps" id="steps">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Đặt lịch dễ dàng</span>
+          <h2 class="section-title">Chỉ 3 bước là bé được chăm sóc</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card reveal"><span class="step-num">1</span><h3>Đặt lịch</h3><p>Chọn dịch vụ và giờ phù hợp qua form bên dưới.</p></div>
+          <div class="step-card reveal"><span class="step-num">2</span><h3>Đưa bé tới / đón tận nhà</h3><p>Bạn đưa bé tới hoặc chúng tôi đón tận nhà đúng giờ hẹn.</p></div>
+          <div class="step-card reveal"><span class="step-num">3</span><h3>Nhận bé &amp; báo cáo</h3><p>Nhận bé kèm báo cáo sức khỏe, ảnh và video trong buổi chăm sóc.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THỐNG KÊ -->
+    <section class="section stats">
+      <div class="container stats-grid">
+        <div class="stat-item reveal"><span class="stat-num"><span class="counter" data-target="8000">0</span>+</span><span class="stat-label">Thú cưng đã chăm sóc</span></div>
+        <div class="stat-item reveal"><span class="stat-num"><span class="counter" data-target="4.9" data-decimal="1">0</span>/5</span><span class="stat-label">Đánh giá trung bình</span></div>
+        <div class="stat-item reveal"><span class="stat-num"><span class="counter" data-target="40">0</span>+</span><span class="stat-label">Dịch vụ &amp; sản phẩm</span></div>
+        <div class="stat-item reveal"><span class="stat-num"><span class="counter" data-target="6">0</span> năm</span><span class="stat-label">Kinh nghiệm chăm sóc</span></div>
+      </div>
+    </section>
+
+    <!-- BẢNG GIÁ -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Bảng giá dịch vụ</span>
+          <h2 class="section-title">Dịch vụ được chọn nhiều nhất</h2>
+          <p class="section-desc">Giá đã bao gồm VAT. Lọc theo nhóm dịch vụ hoặc tìm tên dịch vụ bạn cần.</p>
+        </div>
+        <div class="menu-tools reveal">
+          <div class="menu-filters" role="group" aria-label="Lọc theo nhóm">
+            <button type="button" class="filter-btn active" data-filter="all">Tất cả</button>
+            <button type="button" class="filter-btn" data-filter="tam-spa">Tắm &amp; Spa</button>
+            <button type="button" class="filter-btn" data-filter="khach-san">Khách sạn</button>
+            <button type="button" class="filter-btn" data-filter="y-te">Khám &amp; Tiêm phòng</button>
+            <button type="button" class="filter-btn" data-filter="do-dung">Thức ăn &amp; Phụ kiện</button>
+            <button type="button" class="filter-btn" data-filter="huan-luyen">Huấn luyện</button>
+          </div>
+          <input type="search" id="menu-search" class="menu-search" placeholder="🔍 Tìm dịch vụ..." aria-label="Tìm kiếm">
+        </div>
+        <p class="menu-empty" id="menu-empty" hidden>Không tìm thấy mục nào phù hợp. Thử từ khóa khác nhé!</p>
+        <div class="menu-table-wrap reveal">
+          <table class="menu-table">
+            <thead><tr><th>Tên</th><th>Mô tả</th><th>Nhóm</th><th>Giá</th><th><span class="sr-only">Đặt</span></th></tr></thead>
+            <tbody>
+              <tr data-category="tam-spa"><td><strong>Tắm chó nhỏ (dưới 10kg)</strong></td><td>Tắm, sấy khô, vệ sinh tai và móng</td><td>Tắm &amp; Spa</td><td class="price">150.000đ</td><td><button type="button" class="btn-order" data-dish="Tắm chó nhỏ (dưới 10kg)" data-price="150.000đ">Đặt ngay</button></td></tr>
+              <tr data-category="tam-spa"><td><strong>Tắm chó lớn (trên 10kg)</strong></td><td>Tắm, sấy khô, vệ sinh tai và móng</td><td>Tắm &amp; Spa</td><td class="price">250.000đ</td><td><button type="button" class="btn-order" data-dish="Tắm chó lớn (trên 10kg)" data-price="250.000đ">Đặt ngay</button></td></tr>
+              <tr data-category="tam-spa"><td><strong>Spa trọn gói</strong></td><td>Tắm + cắt tỉa + vệ sinh toàn diện</td><td>Tắm &amp; Spa</td><td class="price">350.000đ</td><td><button type="button" class="btn-order" data-dish="Spa trọn gói" data-price="350.000đ">Đặt ngay</button></td></tr>
+              <tr data-category="tam-spa"><td><strong>Cắt tỉa lông</strong></td><td>Cắt tỉa theo giống, theo ý chủ</td><td>Tắm &amp; Spa</td><td class="price">200.000đ</td><td><button type="button" class="btn-order" data-dish="Cắt tỉa lông" data-price="200.000đ">Đặt ngay</button></td></tr>
+              <tr data-category="khach-san"><td><strong>Khách sạn thú cưng (1 đêm)</strong></td><td>Phòng riêng, ăn đúng giờ, camera 24/7</td><td>Khách sạn</td><td class="price">180.000đ</td><td><button type="button" class="btn-order" data-dish="Khách sạn thú cưng (1 đêm)" data-price="180.000đ">Đặt ngay</button></td></tr>
+              <tr data-category="y-te"><td><strong>Khám tổng quát</strong></td><td>Bác sĩ thú y khám toàn diện</td><td>Khám &amp; Tiêm phòng</td><td class="price">120.000đ</td><td><button type="button" class="btn-order" data-dish="Khám tổng quát" data-price="120.000đ">Đặt ngay</button></td></tr>
+              <tr data-category="y-te"><td><strong>Tiêm phòng dại</strong></td><td>Vắc xin chính hãng, có sổ theo dõi</td><td>Khám &amp; Tiêm phòng</td><td class="price">150.000đ</td><td><button type="button" class="btn-order" data-dish="Tiêm phòng dại" data-price="150.000đ">Đặt ngay</button></td></tr>
+              <tr data-category="do-dung"><td><strong>Thức ăn hạt 1kg</strong></td><td>Hạt chính hãng theo giống và độ tuổi</td><td>Thức ăn &amp; Phụ kiện</td><td class="price">220.000đ</td><td><button type="button" class="btn-order" data-dish="Thức ăn hạt 1kg" data-price="220.000đ">Đặt ngay</button></td></tr>
+              <tr data-category="do-dung"><td><strong>Đồ chơi &amp; phụ kiện</strong></td><td>Bóng, dây dắt, vòng cổ, bát ăn</td><td>Thức ăn &amp; Phụ kiện</td><td class="price">99.000đ</td><td><button type="button" class="btn-order" data-dish="Đồ chơi &amp; phụ kiện" data-price="99.000đ">Đặt ngay</button></td></tr>
+              <tr data-category="huan-luyen"><td><strong>Gói huấn luyện 4 buổi</strong></td><td>Ngồi, nằm, đi vệ sinh đúng chỗ</td><td>Huấn luyện</td><td class="price">990.000đ</td><td><button type="button" class="btn-order" data-dish="Gói huấn luyện 4 buổi" data-price="990.000đ">Đặt ngay</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="pricing-note reveal">💡 Khách quen đặt lịch spa định kỳ được giảm 10%. Liên hệ <a href="tel:0399xxxxxx">0399xxxxxx</a> để được tư vấn theo giống của bé.</p>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Bé cưng tại PetCare</span>
+          <h2 class="section-title">Một góc PetCare</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal"><img src="assets/images/gallery-1.jpg" alt="Giờ chơi của các bé" loading="lazy"><figcaption>Giờ chơi của các bé</figcaption></figure>
+          <figure class="gallery-item reveal"><img src="assets/images/gallery-2.jpg" alt="Mèo cưng thư giãn" loading="lazy"><figcaption>Mèo cưng thư giãn</figcaption></figure>
+          <figure class="gallery-item reveal"><img src="assets/images/gallery-3.jpg" alt="Sau buổi spa" loading="lazy"><figcaption>Sau buổi spa</figcaption></figure>
+          <figure class="gallery-item reveal"><img src="assets/images/gallery-4.jpg" alt="Bé cưng vui vẻ" loading="lazy"><figcaption>Bé cưng vui vẻ</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ĐẶT LỊCH -->
+    <section class="section booking" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-intro reveal">
+          <span class="section-kicker">Đặt lịch trước</span>
+          <h2 class="section-title">Đặt lịch cho bé ngay hôm nay</h2>
+          <p class="section-desc">Điền thông tin bên cạnh — chúng tôi sẽ gọi điện xác nhận trong 15 phút (giờ mở cửa 08:00 – 20:00).</p>
+          <ul class="booking-info">
+            <li>📍 56 Trần Hưng Đạo xxxxxx</li>
+            <li>📞 Hotline: <a href="tel:0399xxxxxx">0399xxxxxx</a></li>
+            <li>🕙 Mở cửa: 08:00 – 20:00 (cả tuần)</li>
+            <li>💳 Thanh toán: tiền mặt, chuyển khoản, thẻ</li>
+          </ul>
+        </div>
+        <form class="booking-form reveal" id="booking-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bk-name">Họ và tên *</label>
+              <input type="text" id="bk-name" name="name" placeholder="VD: Nguyễn Văn An" required>
+              <small class="form-error" id="err-name"></small>
+            </div>
+            <div class="form-group">
+              <label for="bk-phone">Số điện thoại *</label>
+              <input type="tel" id="bk-phone" name="phone" placeholder="VD: 0399xxxxxx" required>
+              <small class="form-error" id="err-phone"></small>
+            </div>
+          </div>
+          <div class="form-row three">
+            <div class="form-group">
+              <label for="bk-date">Ngày *</label>
+              <input type="date" id="bk-date" name="date" required>
+              <small class="form-error" id="err-date"></small>
+            </div>
+            <div class="form-group">
+              <label for="bk-time">Giờ *</label>
+              <select id="bk-time" name="time" required>
+                <option value="">— Chọn giờ —</option>
+                <option>08:00</option>
+                <option>09:00</option>
+                <option>10:00</option>
+                <option>13:00</option>
+                <option>14:00</option>
+                <option>15:00</option>
+                <option>17:00</option>
+                <option>19:00</option>
+              </select>
+              <small class="form-error" id="err-time"></small>
+            </div>
+            <div class="form-group">
+              <label for="bk-guests">Loại thú cưng *</label>
+              <select id="bk-guests" name="guests" required>
+                <option value="">— Chọn —</option>
+                <option>Chó</option>
+                <option>Mèo</option>
+                <option>Thú nhỏ khác</option>
+                <option>Nhiều bé</option>
+              </select>
+              <small class="form-error" id="err-guests"></small>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="bk-note">Ghi chú (không bắt buộc)</label>
+            <textarea id="bk-note" name="note" rows="3" placeholder="VD: Bé Poodle 3kg, sợ nước, dị ứng sữa tắm hương hoa..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-full">Đặt lịch cho bé</button>
+          <p class="form-demo-note">Bản demo: thông tin chỉ hiển thị thông báo thành công, không gửi đi đâu.</p>
+          <div class="form-success" id="form-success" role="status" hidden>
+            ✅ <strong>Đặt lịch thành công (demo)!</strong> Cảm ơn <span id="success-name"></span> — chúng tôi sẽ gọi xác nhận trong 15 phút.
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head reveal">
+          <span class="section-kicker">Câu hỏi thường gặp</span>
+          <h2 class="section-title">Bạn hỏi — PetCare trả lời</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item reveal"><button type="button" class="faq-q" aria-expanded="false">Cần chuẩn bị gì khi đưa bé tới?<span class="faq-icon">+</span></button><div class="faq-a"><p>Chỉ cần sổ tiêm phòng (nếu có) và đồ ăn quen thuộc của bé. Còn lại — sữa tắm, khăn, đồ chơi — PetCare đã chuẩn bị sẵn.</p></div></div>
+          <div class="faq-item reveal"><button type="button" class="faq-q" aria-expanded="false">Tôi có xem được bé khi gửi khách sạn không?<span class="faq-icon">+</span></button><div class="faq-a"><p>Có. Phòng khách sạn có camera, bạn xem được qua điện thoại bất cứ lúc nào, và nhân viên gửi ảnh bé mỗi ngày.</p></div></div>
+          <div class="faq-item reveal"><button type="button" class="faq-q" aria-expanded="false">Bé chưa tiêm phòng đầy đủ có được tắm không?<span class="faq-icon">+</span></button><div class="faq-a"><p>Được tắm, nhưng bé chưa tiêm đủ không được gửi khách sạn chung với các bé khác để tránh lây bệnh. Nhân viên sẽ tư vấn lịch tiêm cho bé.</p></div></div>
+          <div class="faq-item reveal"><button type="button" class="faq-q" aria-expanded="false">Có đón bé tận nhà không?<span class="faq-icon">+</span></button><div class="faq-a"><p>Có, đón trả tận nhà trong nội thành, phí 30.000đ/lượt, miễn phí cho khách đặt khách sạn từ 3 đêm.</p></div></div>
+          <div class="faq-item reveal"><button type="button" class="faq-q" aria-expanded="false">Bé hung dữ, sợ người lạ thì sao?<span class="faq-icon">+</span></button><div class="faq-a"><p>Nhân viên được đào tạo xử lý thú cưng nhút nhát và hung dữ. Bạn ghi chú tính cách bé trong form, chúng tôi sắp xếp nhân viên phù hợp.</p></div></div>
+          <div class="faq-item reveal"><button type="button" class="faq-q" aria-expanded="false">Hủy hoặc đổi giờ đặt lịch có mất phí không?<span class="faq-icon">+</span></button><div class="faq-a"><p>Hoàn toàn miễn phí nếu bạn báo trước ít nhất 2 tiếng qua hotline.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta">
+      <div class="container">
+        <div class="cta-box reveal">
+          <h2>Bé cưng xứng đáng được chăm sóc tốt nhất.</h2>
+          <p>Đặt lịch trong 1 phút — bé được tắm spa, khám sức khỏe, bạn thì yên tâm.</p>
+          <div class="cta-actions">
+            <a href="#booking" class="btn btn-light btn-lg">Đặt lịch cho bé</a>
+            <a href="tel:0399xxxxxx" class="btn btn-outline-light btn-lg">📞 0399xxxxxx</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <span class="brand-name footer-brand">🐾 PETCARE</span>
+        <p>Spa, khách sạn và khám thú cưng tận tâm — bác sĩ thú y, camera 24/7, đón trả tận nhà từ năm 2020.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Liên kết nhanh</h3>
+        <ul>
+          <li><a href="#services">Dịch vụ</a></li>
+          <li><a href="#pricing">Bảng giá</a></li>
+          <li><a href="#booking">Đặt lịch</a></li>
+          <li><a href="#faq">Câu hỏi thường gặp</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Liên hệ</h3>
+        <ul>
+          <li>📍 56 Trần Hưng Đạo xxxxxx</li>
+          <li>📞 <a href="tel:0399xxxxxx">0399xxxxxx</a></li>
+          <li>✉️ <a href="mailto:pe@xxxxxx">pe@xxxxxx</a></li>
+          <li>🕙 08:00 – 20:00 (cả tuần)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2026 PetCare — Chăm Sóc Thú Cưng. Bản Frontend Demo — nội dung minh họa.<br>© 2026 XNAMETA · Bộ mẫu landing page miễn phí — <a href="https://github.com/xnameta/ladingpage" style="color:inherit;text-decoration:underline">github.com/xnameta/ladingpage</a></span>
+        <span><button type="button" class="footer-link-btn" data-modal="privacy">Chính sách bảo mật</button> • <button type="button" class="footer-link-btn" data-modal="terms">Điều khoản</button></span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Về đầu trang">↑</button>
+
+  <!-- MODAL DEMO -->
+  <div class="modal-overlay" id="modal-overlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Đóng">✕</button>
+      <h3 id="modal-title">Thông báo</h3>
+      <p id="modal-body"></p>
+      <button type="button" class="btn btn-primary" id="modal-ok">Đã hiểu</button>
+    </div>
+  </div>
+</body>
+</html>
