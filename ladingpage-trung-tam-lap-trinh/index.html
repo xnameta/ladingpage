@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lập Trình Tương Lai — Trung tâm lập trình · Hà Nội | Học thử miễn phí</title>
+  <meta name="description" content="Lập Trình Tương Lai — Học lập trình thật bằng dự án thật: web, app, game và AI. Từ chưa biết gì đến làm được sản phẩm deploy lên mạng — có mentor kèm 1–1 và cam kết việc làm.. Đăng ký học thử miễn phí buổi đầu tiên.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lập Trình Tương Lai — Học thử miễn phí">
+  <meta property="og:description" content="Học lập trình thật bằng dự án thật: web, app, game và AI. Từ chưa biết gì đến làm được sản phẩm deploy lên mạng — có mentor kèm 1–1 và cam kết việc làm.. Học thử miễn phí buổi đầu tiên.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Inter:wght@400;500;600;700;800&display=swap&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Lập Trình Tương Lai — Trang chủ">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-text">
+          <span class="brand-name">LẬP TRÌNH TƯƠNG LAI</span>
+          <span class="brand-tagline">Trung tâm lập trình · Hà Nội</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Trang chủ</a></li>
+          <li><a href="#courses" class="nav-link">Khóa học</a></li>
+          <li><a href="#features" class="nav-link">Vì sao chọn</a></li>
+          <li><a href="#pricing" class="nav-link">Học phí</a></li>
+          <li><a href="#booking" class="nav-link">Học thử</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+        <div class="nav-mobile-actions">
+          <a href="tel:0399xxxxxx" class="btn btn-outline btn-full">📞 0399xxxxxx</a>
+          <a href="#booking" class="btn btn-primary">Học thử miễn phí</a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:0399xxxxxx" class="header-hotline">📞 0399xxxxxx</a>
+        <a href="#booking" class="btn btn-primary">Học thử miễn phí</a>
+      </div>
+      <button type="button" class="hamburger" id="hamburger-btn" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge"><span class="badge-dot" aria-hidden="true"></span>TRUNG TÂM LẬP TRÌNH — TUYỂN SINH 2026</div>
+          <h1 class="hero-title">CODE VÀO TƯƠNG LAI<br><span class="text-gradient">TỪ HÔM NAY</span></h1>
+          <p class="hero-desc">Học lập trình thật bằng dự án thật: web, app, game và AI. Từ chưa biết gì đến làm được sản phẩm deploy lên mạng — có mentor kèm 1–1 và cam kết việc làm.</p>
+          <div class="hero-ctas">
+            <a href="#booking" class="btn btn-primary btn-lg">Đăng ký học thử miễn phí →</a>
+            <a href="#pricing" class="btn btn-outline btn-lg">Xem học phí</a>
+          </div>
+          <div class="hero-trust">
+            <div>
+              <span class="hero-trust-stars" aria-label="Đánh giá 4.9 trên 5">★★★★★</span>
+              <span class="hero-trust-text"><strong>4.9/5</strong> — 3.200+ đánh giá từ học viên và phụ huynh</span>
+            </div>
+            <div class="hero-trust-pills">
+              <span class="trust-pill">✓ Cam kết bằng văn bản</span>
+              <span class="trust-pill">✓ Lớp nhỏ, kèm sát từng bạn</span>
+              <span class="trust-pill">✓ Học thử miễn phí buổi đầu</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="terminal">
+            <div class="terminal-bar"><span class="terminal-dot" style="background:#ff5f57"></span><span class="terminal-dot" style="background:#febc2e"></span><span class="terminal-dot" style="background:#28c840"></span></div>
+            <div class="terminal-body" id="terminal-body"></div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-card-row"><span class="hero-card-label">Khóa Python cơ bản khai giảng</span><span class="hero-card-badge">Còn 10 chỗ</span></div>
+            <p class="hero-card-service">Python Foundation — 28 buổi</p>
+            <p class="hero-card-time">Tối 2 · 4 · 6 · 19:00 – 21:00</p>
+            <div class="hero-card-price"><span class="hero-card-old">7.900.000đ</span><span class="hero-card-new">5.900.000đ</span><span class="hero-card-note">Giảm 25% đến 30/11</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="services section" id="courses">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">KHÓA HỌC NỔI BẬT</span>
+          <h2 class="section-title">CHỌN ĐÚNG KHÓA, ĐI ĐÚNG LỘ TRÌNH</h2>
+          <p class="section-subtitle">6 chương trình cho mọi độ tuổi và mục tiêu — từ trẻ em đến người đi làm.</p>
+        </div>
+        <div class="services-grid"><article class="service-card reveal">
+            <div class="service-img">
+              <img src="assets/images/dich-vu-1.jpg" alt="Màn hình máy tính hiển thị code lập trình" loading="lazy">
+              <span class="service-tag">Cho người mới</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-name">Python cơ bản</h3>
+              <p class="service-desc">Từ biến, vòng lặp đến làm game và web app nhỏ. Học viên ra mắt 3 sản phẩm Python sau khóa.</p>
+              <div class="service-meta"><span>⏱ 28 buổi</span><span>👥 Nhóm 12 bạn</span><span>🎯 3 sản phẩm thật</span></div>
+              <div class="service-foot">
+                <span class="service-price">5.900.000đ <small>/ khóa</small></span>
+                <button type="button" class="btn-link" data-explore-service="Cơ bản">Xem học phí →</button>
+              </div>
+            </div>
+          </article><article class="service-card reveal">
+            <div class="service-img">
+              <img src="assets/images/dich-vu-2.jpg" alt="Laptop hiển thị code website" loading="lazy">
+              <span class="service-tag tag-blue">Bán chạy nhất</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-name">Lập trình web Full-stack</h3>
+              <p class="service-desc">HTML, CSS, JavaScript, React và Node.js. Học viên tự tay làm 1 website hoàn chỉnh và deploy thật.</p>
+              <div class="service-meta"><span>⏱ 36 buổi</span><span>👥 Nhóm 12 bạn</span><span>🎯 1 website deploy thật</span></div>
+              <div class="service-foot">
+                <span class="service-price">9.900.000đ <small>/ khóa</small></span>
+                <button type="button" class="btn-link" data-explore-service="Web &amp; App">Xem học phí →</button>
+              </div>
+            </div>
+          </article><article class="service-card reveal">
+            <div class="service-img">
+              <img src="assets/images/dich-vu-3.jpg" alt="Màn hình code game đầy màu sắc" loading="lazy">
+              <span class="service-tag">Cho bé 10+</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-name">Lập trình game</h3>
+              <p class="service-desc">Làm game 2D với Unity và Godot. Học viên ra mắt 1 game chơi được trên điện thoại.</p>
+              <div class="service-meta"><span>⏱ 32 buổi</span><span>👥 Nhóm 10 bạn</span><span>🎯 1 game hoàn chỉnh</span></div>
+              <div class="service-foot">
+                <span class="service-price">8.500.000đ <small>/ khóa</small></span>
+                <button type="button" class="btn-link" data-explore-service="AI &amp; Game">Xem học phí →</button>
+              </div>
+            </div>
+          </article><article class="service-card reveal">
+            <div class="service-img">
+              <img src="assets/images/dich-vu-4.jpg" alt="Màn hình code trí tuệ nhân tạo" loading="lazy">
+              <span class="service-tag tag-blue">Nâng cao</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-name">AI &amp; Machine Learning</h3>
+              <p class="service-desc">Python, dữ liệu và mô hình AI thực tế: chatbot, nhận diện ảnh. Học viên làm 1 dự án AI demo.</p>
+              <div class="service-meta"><span>⏱ 32 buổi</span><span>👥 Nhóm 10 bạn</span><span>🎯 1 dự án AI</span></div>
+              <div class="service-foot">
+                <span class="service-price">11.500.000đ <small>/ khóa</small></span>
+                <button type="button" class="btn-link" data-explore-service="Trẻ em">Xem học phí →</button>
+              </div>
+            </div>
+          </article><article class="service-card reveal">
+            <div class="service-img">
+              <img src="assets/images/dich-vu-5.jpg" alt="Trẻ em học lập trình trên máy tính" loading="lazy">
+              <span class="service-tag">Cho bé 7+</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-name">Lập trình trẻ em (Scratch)</h3>
+              <p class="service-desc">Bé 7–12 tuổi học lập trình qua kéo thả khối lệnh, làm game và phim hoạt hình của riêng mình.</p>
+              <div class="service-meta"><span>⏱ 20 buổi</span><span>👥 Nhóm 10 bé</span><span>🎯 5 game tự làm</span></div>
+              <div class="service-foot">
+                <span class="service-price">3.900.000đ <small>/ khóa</small></span>
+                <button type="button" class="btn-link" data-explore-service="Cơ bản">Xem học phí →</button>
+              </div>
+            </div>
+          </article><article class="service-card reveal">
+            <div class="service-img">
+              <img src="assets/images/dich-vu-6.jpg" alt="Học viên đang gõ code trên laptop" loading="lazy">
+              <span class="service-tag tag-blue">Chứng chỉ</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-name">Luyện thi tin học &amp; IC3</h3>
+              <p class="service-desc">Luyện thi chứng chỉ tin học quốc tế IC3, MOS và Olympic Tin học cho học sinh.</p>
+              <div class="service-meta"><span>⏱ 24 buổi</span><span>👥 Nhóm 12 bạn</span><span>🎯 Chứng chỉ IC3</span></div>
+              <div class="service-foot">
+                <span class="service-price">4.900.000đ <small>/ khóa</small></span>
+                <button type="button" class="btn-link" data-explore-service="Cơ bản">Xem học phí →</button>
+              </div>
+            </div>
+          </article></div>
+      </div>
+    </section><section class="features section section-alt" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">VÌ SAO CHỌN LẬP TRÌNH TƯƠNG LAI</span>
+          <h2 class="section-title">HỌC THẬT — TIẾN BỘ THẬT — ĐO ĐƯỢC</h2>
+          <p class="section-subtitle">Chúng tôi không hứa suông: mọi cam kết đều ghi rõ trong hợp đồng, và tiến bộ được đo bằng bài kiểm tra định kỳ.</p>
+        </div>
+        <div class="features-grid"><article class="feature-card reveal">
+            <div class="feature-icon-wrap" aria-hidden="true">💻</div>
+            <h3 class="feature-title">Học bằng dự án thật</h3>
+            <p class="feature-desc">Mỗi khóa kết thúc bằng 1 sản phẩm chạy được thật: website, app hoặc game — có link demo để khoe với nhà tuyển dụng.</p>
+          </article><article class="feature-card reveal">
+            <div class="feature-icon-wrap" aria-hidden="true">👨‍💻</div>
+            <h3 class="feature-title">Mentor là lập trình viên đang làm nghề</h3>
+            <p class="feature-desc">Giảng viên đang làm tại các công ty công nghệ, kèm code review từng bài tập như trong công ty thật.</p>
+          </article><article class="feature-card reveal">
+            <div class="feature-icon-wrap" aria-hidden="true">🚀</div>
+            <h3 class="feature-title">Cam kết việc làm / thực tập</h3>
+            <p class="feature-desc">Học viên khóa Full-stack và AI được giới thiệu thực tập tại doanh nghiệp đối tác sau khi tốt nghiệp.</p>
+          </article><article class="feature-card reveal">
+            <div class="feature-icon-wrap" aria-hidden="true">📚</div>
+            <h3 class="feature-title">Lộ trình từ 0 đến đi làm</h3>
+            <p class="feature-desc">Roadmap rõ ràng 6–12 tháng: cơ bản → chuyên sâu → dự án → phỏng vấn thử và nộp hồ sơ.</p>
+          </article><article class="feature-card reveal">
+            <div class="feature-icon-wrap" aria-hidden="true">👥</div>
+            <h3 class="feature-title">Lớp nhỏ tối đa 12 bạn</h3>
+            <p class="feature-desc">Mentor xem được code của từng bạn, sửa lỗi và gợi ý cách viết code sạch ngay trong buổi học.</p>
+          </article><article class="feature-card reveal">
+            <div class="feature-icon-wrap" aria-hidden="true">🎓</div>
+            <h3 class="feature-title">Chứng nhận &amp; portfolio</h3>
+            <p class="feature-desc">Chứng nhận hoàn thành khóa học kèm portfolio dự án — tài sản thật khi xin việc hoặc du học.</p>
+          </article></div>
+      </div>
+    </section><section class="statistics section" id="statistics" aria-label="Thống kê Lập Trình Tương Lai">
+      <div class="container">
+        <div class="stats-grid reveal"><div class="stat-box">
+            <div class="stat-value" data-counter="6400" data-suffix="+">6.400+</div>
+            <div class="stat-label">Học viên đã tốt nghiệp</div>
+          </div><div class="stat-box">
+            <div class="stat-value" data-counter="92" data-suffix="%">92%</div>
+            <div class="stat-label">Học viên có việc sau 6 tháng</div>
+          </div><div class="stat-box">
+            <div class="stat-value" data-counter="35" data-suffix="+">35+</div>
+            <div class="stat-label">Mentor lập trình viên</div>
+          </div><div class="stat-box">
+            <div class="stat-value" data-counter="48" data-suffix="+">48+</div>
+            <div class="stat-label">Dự án học viên đã deploy</div>
+          </div></div>
+        <p class="stats-note">* Số liệu tham khảo từ nội dung giới thiệu hiện có.</p>
+      </div>
+    </section><section class="how-it-works section" id="how-it-works">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">BẮT ĐẦU CHỈ VỚI 3 BƯỚC</span>
+          <h2 class="section-title">ĐĂNG KÝ HỌC THỬ ĐƠN GIẢN</h2>
+          <p class="section-subtitle">Chưa biết trình độ của mình ở đâu? Cứ đăng ký — buổi đầu tiên hoàn toàn miễn phí và không ràng buộc.</p>
+        </div>
+        <div class="steps-grid"><article class="step-card reveal">
+            <div class="step-number">01</div>
+            <h3 class="step-title">Test đầu vào &amp; tư vấn lộ trình</h3>
+            <p class="step-desc">Bài test tư duy logic 20 phút (miễn phí) để xếp đúng trình độ — chưa biết gì cũng học được từ đầu.</p>
+          </article><article class="step-card reveal">
+            <div class="step-number">02</div>
+            <h3 class="step-title">Học &amp; làm dự án mỗi tuần</h3>
+            <p class="step-desc">Học lý thuyết ngắn, code ngay trên lớp, mentor review code và giao dự án nhỏ mỗi tuần.</p>
+          </article><article class="step-card reveal">
+            <div class="step-number">03</div>
+            <h3 class="step-title">Demo sản phẩm &amp; xin việc</h3>
+            <p class="step-desc">Cuối khóa demo sản phẩm trước lớp, hoàn thiện portfolio và được giới thiệu thực tập/việc làm.</p>
+          </article></div>
+      </div>
+    </section><section class="gallery section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">KHÔNG GIAN HỌC TẬP</span>
+          <h2 class="section-title">LỚP HỌC &amp; ĐỘI NGŨ GIẢNG VIÊN</h2>
+          <p class="section-subtitle">Không gian học tập hiện đại, sĩ số nhỏ, tương tác nhiều, không khí học tập cởi mở.</p>
+        </div>
+        <div class="gallery-grid reveal"><figure class="gallery-item">
+            <img src="assets/images/gallery-1.jpg" alt="Phòng lab lập trình" loading="lazy">
+            <figcaption class="gallery-caption"><strong>Phòng lab lập trình</strong><span>Phòng máy cấu hình mạnh, 2 màn hình mỗi chỗ ngồi</span></figcaption>
+          </figure><figure class="gallery-item">
+            <img src="assets/images/gallery-2.jpg" alt="Mentor kèm 1–1" loading="lazy">
+            <figcaption class="gallery-caption"><strong>Mentor kèm 1–1</strong><span>Mentor review code cùng học viên sau giờ học</span></figcaption>
+          </figure><figure class="gallery-item">
+            <img src="assets/images/gallery-3.jpg" alt="Hackathon học viên" loading="lazy">
+            <figcaption class="gallery-caption"><strong>Hackathon học viên</strong><span>Đêm code 24h — học viên làm sản phẩm trong 1 ngày</span></figcaption>
+          </figure><figure class="gallery-item">
+            <img src="assets/images/gallery-4.jpg" alt="Lớp học buổi tối" loading="lazy">
+            <figcaption class="gallery-caption"><strong>Lớp học buổi tối</strong><span>Lớp tối cho người đi làm, học 19:00–21:00</span></figcaption>
+          </figure></div>
+      </div>
+    </section><section class="pricing section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">HỌC PHÍ MINH BẠCH</span>
+          <h2 class="section-title">BẢNG HỌC PHÍ THEO KHÓA HỌC</h2>
+          <p class="section-subtitle">Lọc theo nhóm khóa học hoặc tìm kiếm nhanh theo tên khóa.
+            <span class="demo-price-note">Học phí hiển thị bên dưới chỉ mang tính chất minh họa cho bản Demo, không phải học phí chính thức.</span></p>
+        </div>
+        <div class="pricing-controls reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Lọc khóa học"><button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">Tất cả</button><button type="button" class="filter-tab" data-filter="Cơ bản" role="tab" aria-selected="false">Cơ bản</button><button type="button" class="filter-tab" data-filter="Web &amp; App" role="tab" aria-selected="false">Web &amp; App</button><button type="button" class="filter-tab" data-filter="AI &amp; Game" role="tab" aria-selected="false">AI &amp; Game</button><button type="button" class="filter-tab" data-filter="Trẻ em" role="tab" aria-selected="false">Trẻ em</button></div>
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input type="search" id="service-search" class="search-input" placeholder="Tìm khóa học..." aria-label="Tìm kiếm khóa học">
+          </div>
+        </div>
+        <div class="pricing-list" id="pricing-list"><article class="pricing-item reveal" data-platform="Cơ bản" data-search="python co ban foundation nguoi moi">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Cơ bản</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Python Foundation — 28 buổi</h3>
+                <p class="pricing-meta">Cơ bản · Từ chưa biết gì · 3 sản phẩm</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">5.900.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Python Foundation — 28 buổi" data-service-category="Cơ bản" data-service-price="5.900.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Cơ bản" data-search="javascript co ban web tuong tac">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Cơ bản</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">JavaScript cơ bản — 24 buổi</h3>
+                <p class="pricing-meta">Cơ bản · Ngôn ngữ của web · Làm web tương tác</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">5.400.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="JavaScript cơ bản — 24 buổi" data-service-category="Cơ bản" data-service-price="5.400.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Web &amp; App" data-search="web fullstack react nodejs deploy">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Web &amp; App</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Web Full-stack — 36 buổi</h3>
+                <p class="pricing-meta">React + Node.js · 1 website deploy thật</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">9.900.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Web Full-stack — 36 buổi" data-service-category="Web &amp; App" data-service-price="9.900.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Web &amp; App" data-search="app mobile flutter android ios">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Web &amp; App</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">App Mobile Flutter — 32 buổi</h3>
+                <p class="pricing-meta">Làm app Android &amp; iOS · 1 app hoàn chỉnh</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">9.500.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="App Mobile Flutter — 32 buổi" data-service-category="Web &amp; App" data-service-price="9.500.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="AI &amp; Game" data-search="ai machine learning python du lieu">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">AI &amp; Game</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">AI &amp; Machine Learning — 32 buổi</h3>
+                <p class="pricing-meta">Python, dữ liệu · 1 dự án AI demo</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">11.500.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="AI &amp; Machine Learning — 32 buổi" data-service-category="AI &amp; Game" data-service-price="11.500.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="AI &amp; Game" data-search="lap trinh game unity 2d dien thoai">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">AI &amp; Game</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Lập trình game Unity — 32 buổi</h3>
+                <p class="pricing-meta">Game 2D · 1 game chơi được trên điện thoại</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">8.500.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Lập trình game Unity — 32 buổi" data-service-category="AI &amp; Game" data-service-price="8.500.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Trẻ em" data-search="scratch tre em be game keo tha">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Trẻ em</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Scratch cho trẻ em — 20 buổi</h3>
+                <p class="pricing-meta">Bé 7–12 tuổi · 5 game tự làm</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">3.900.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Scratch cho trẻ em — 20 buổi" data-service-category="Trẻ em" data-service-price="3.900.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Trẻ em" data-search="python tre em be game ung dung">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Trẻ em</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Python cho trẻ em — 20 buổi</h3>
+                <p class="pricing-meta">Bé 10–14 tuổi · Game và ứng dụng nhỏ</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">4.200.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Python cho trẻ em — 20 buổi" data-service-category="Trẻ em" data-service-price="4.200.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Cơ bản" data-search="luyen thi ic3 chung chi tin hoc">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Cơ bản</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Luyện thi IC3 — 24 buổi</h3>
+                <p class="pricing-meta">Chứng chỉ tin học quốc tế · Thi thử mỗi tuần</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">4.900.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Luyện thi IC3 — 24 buổi" data-service-category="Cơ bản" data-service-price="4.900.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Web &amp; App" data-search="data analysis sql excel power bi bao cao">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Web &amp; App</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Data Analysis — 28 buổi</h3>
+                <p class="pricing-meta">SQL, Excel nâng cao, Power BI · 1 báo cáo thật</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">7.800.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Data Analysis — 28 buổi" data-service-category="Web &amp; App" data-service-price="7.800.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article></div>
+        <div class="pricing-empty hidden" id="pricing-empty">Không tìm thấy khóa học phù hợp với từ khóa của bạn. Vui lòng thử từ khóa hoặc bộ lọc khác.</div>
+      </div>
+    </section><section class="booking section" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-info reveal">
+          <span class="section-eyebrow">ĐĂNG KÝ HỌC THỬ</span>
+          <h2 class="section-title">ĐĂNG KÝ TƯ VẤN LỘ TRÌNH</h2>
+          <p class="section-subtitle">Để lại thông tin, mentor sẽ gọi lại tư vấn khóa học phù hợp với mục tiêu và trình độ hiện tại của bạn.</p>
+          
+          <img class="booking-photo" src="assets/images/gioi-thieu.jpg" alt="Nhóm học viên đang cùng nhau làm dự án" loading="lazy">
+          <ul class="booking-contacts">
+            <li><span class="booking-contact-icon" aria-hidden="true">📍</span><div><strong>Cơ sở 1</strong><span>88 Duy Tân xxxxxx</span></div></li>
+            <li><span class="booking-contact-icon" aria-hidden="true">📍</span><div><strong>Cơ sở 2</strong><span>12 Trần Đại Nghĩa xxxxxx</span></div></li>
+            <li><span class="booking-contact-icon" aria-hidden="true">📞</span><div><strong>Hotline</strong><a href="tel:0399xxxxxx">0399xxxxxx</a></div></li>
+            <li><span class="booking-contact-icon" aria-hidden="true">🕘</span><div><strong>Giờ làm việc</strong><span>8:00 – 21:30 hằng ngày</span></div></li>
+          </ul>
+          <p class="booking-note">* Học thử miễn phí 1 buổi, không ràng buộc đăng ký.</p>
+        </div>
+        <form class="booking-form reveal" id="booking-form" novalidate>
+          <h3 class="booking-form-title">Phiếu đăng ký học thử</h3>
+          <p class="form-success hidden" id="booking-success" role="status"></p>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="booking-name">Họ tên <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="booking-name" name="name" placeholder="Ví dụ: Nguyễn Văn An" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="booking-phone">Số điện thoại <span class="required" aria-hidden="true">*</span></label>
+              <input type="tel" id="booking-phone" name="phone" placeholder="Ví dụ: 0399xxxxxx" autocomplete="tel" required>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="booking-service">Chọn khóa học quan tâm <span class="required" aria-hidden="true">*</span></label>
+            <select id="booking-service" name="service" required>
+              <option value="" selected>— Chọn khóa học —</option>
+              <option>Python cơ bản</option><option>Lập trình web Full-stack</option><option>Lập trình game</option><option>AI &amp; Machine Learning</option><option>Lập trình trẻ em (Scratch)</option><option>Luyện thi tin học &amp; IC3</option><option>Chưa biết — cần tư vấn</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="booking-date">Ngày mong muốn</label>
+              <input type="date" id="booking-date" name="date">
+            </div>
+            <div class="form-field">
+              <label for="booking-time">Khung giờ</label>
+              <select id="booking-time" name="time">
+                <option value="" selected>— Chọn giờ —</option>
+                <option>08:00 – 09:30</option><option>09:30 – 11:00</option>
+                <option>14:00 – 15:30</option><option>15:30 – 17:00</option>
+                <option>18:00 – 19:30</option><option>19:30 – 21:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="booking-note">Mục tiêu học tập (không bắt buộc)</label>
+            <textarea id="booking-note" name="note" rows="3" placeholder="Ví dụ: Muốn đạt mục tiêu trong 6 tháng tới..."></textarea>
+          </div>
+          <p class="form-error hidden" id="booking-error" role="alert"></p>
+          <button type="submit" class="btn btn-primary btn-lg btn-full">Đăng ký học thử miễn phí</button>
+          <p class="form-demo-note">Bản Frontend Demo — thông tin đăng ký chưa được gửi đi hay lưu trữ ở đâu.</p>
+        </form>
+      </div>
+    </section><section class="faq section section-alt" id="faq">
+      <div class="container faq-container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">GIẢI ĐÁP THẮC MẮC</span>
+          <h2 class="section-title">CÂU HỎI THƯỜNG GẶP</h2>
+          <p class="section-subtitle">Những thông tin cơ bản giúp bạn yên tâm hơn trước khi đăng ký học thử tại Lập Trình Tương Lai.</p>
+        </div>
+        <div class="faq-list" id="faq-list"><div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Chưa biết gì về máy tính có học lập trình được không?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden><p>Được. Khóa Foundation dạy từ con số 0: cách dùng máy tính, tư duy logic rồi mới đến code. Chỉ cần biết gõ phím và dùng trình duyệt là đủ.</p></div>
+          </div><div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Học bao lâu thì đi làm được?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden><p>Lộ trình Full-stack trung bình 6–9 tháng (học 3 buổi/tuần) là đủ portfolio để xin thực tập. Học viên chăm chỉ có thể rút ngắn còn 5–6 tháng.</p></div>
+          </div><div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Học online hay offline tốt hơn?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden><p>Cả hai đều có. Lớp offline tại Hà Nội tương tác trực tiếp với mentor; lớp online học qua Zoom có trợ giảng kèm riêng và xem lại video bài giảng.</p></div>
+          </div><div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Trung tâm có cam kết việc làm không?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden><p>Có cam kết giới thiệu thực tập tại doanh nghiệp đối tác cho học viên tốt nghiệp loại khá trở lên khóa Full-stack và AI, kèm 2 buổi phỏng vấn thử.</p></div>
+          </div><div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Bé 7 tuổi học lập trình có sớm quá không?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden><p>Không. Bé học Scratch bằng kéo thả khối lệnh như chơi game — rèn tư duy logic và sáng tạo, không cần gõ code. Lớp trẻ em học 90 phút/buổi, có giờ giải lao.</p></div>
+          </div><div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Học phí có trả góp được không?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden><p>Có, chia 3 đợt trong khóa. Đăng ký sớm được giảm 10–25% tùy khóa và tặng 1 tháng dùng phòng lab ngoài giờ.</p></div>
+          </div></div>
+      </div>
+    </section><section class="cta-section section" id="cta">
+      <div class="container">
+        <div class="cta-box reveal">
+          <h2 class="cta-title">DÒNG CODE ĐẦU TIÊN BẮT ĐẦU TỪ HÔM NAY</h2>
+          <p class="cta-desc">Đăng ký học thử miễn phí — viết dòng code đầu tiên cùng mentor và nhận lộ trình học cá nhân của riêng bạn.</p>
+          <div class="cta-actions">
+            <a href="#booking" class="btn btn-primary btn-lg">Đăng ký học thử miễn phí</a>
+            <a href="tel:0399xxxxxx" class="btn btn-outline btn-lg">Gọi 0399xxxxxx</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#hero" class="brand">
+            <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+            <span class="brand-text">
+              <span class="brand-name">LẬP TRÌNH TƯƠNG LAI</span>
+              <span class="brand-tagline">Trung tâm lập trình · Hà Nội</span>
+            </span>
+          </a>
+          <p class="footer-about">Lập Trình Tương Lai — Học lập trình thật bằng dự án thật: web, app, game và AI. Từ chưa biết gì đến làm được sản phẩm deploy lên mạng — có mentor kèm 1–1 và cam kết việc làm.. Lộ trình rõ ràng, lớp nhỏ kèm sát từng học viên và cam kết tiến bộ bằng văn bản.</p>
+          <div class="footer-social">
+            <button type="button" class="social-btn" data-social="Facebook">Facebook</button>
+            <button type="button" class="social-btn" data-social="Zalo">Zalo</button>
+            <button type="button" class="social-btn" data-social="TikTok">TikTok</button>
+            <button type="button" class="social-btn" data-social="YouTube">YouTube</button>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Liên kết nhanh</h3>
+          <ul class="footer-links">
+            <li><a href="#hero">Trang chủ</a></li>
+            <li><a href="#courses">Khóa học</a></li>
+            <li><a href="#features">Vì sao chọn Lập Trình Tương Lai</a></li>
+            <li><a href="#pricing">Học phí</a></li>
+            <li><a href="#booking">Học thử miễn phí</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Khóa học</h3>
+          <ul class="footer-links">
+            <li><a href="#courses">Python cơ bản</a></li><li><a href="#courses">Lập trình web Full-stack</a></li><li><a href="#courses">Lập trình game</a></li><li><a href="#courses">AI &amp; Machine Learning</a></li><li><a href="#courses">Lập trình trẻ em (Scratch)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Liên hệ</h3>
+          <ul class="footer-links">
+            <li>88 Duy Tân xxxxxx</li>
+            <li>12 Trần Đại Nghĩa xxxxxx</li>
+            <li><a href="tel:0399xxxxxx">0399xxxxxx</a></li>
+            <li><a href="mailto:co@xxxxxx">co@xxxxxx</a></li>
+            <li>Mở cửa: 8:00 – 21:30 hằng ngày</li>
+            <li><button type="button" class="footer-link-btn" data-demo-action="privacy">Chính sách bảo mật</button></li>
+            <li><button type="button" class="footer-link-btn" data-demo-action="terms">Điều khoản dịch vụ</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 Lập Trình Tương Lai. All rights reserved. (Bản giao diện Frontend Demo)</p>
+        <p class="copyright">© 2026 XNAMETA · Bộ mẫu landing page miễn phí — <a href="https://github.com/xnameta/ladingpage" style="color:inherit;text-decoration:underline">github.com/xnameta/ladingpage</a></p>
+      </div>
+    </div>
+  </footer>
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Quay lại đầu trang">↑</button>
+  <div class="modal-overlay" id="demo-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Đóng hộp thoại">×</button>
+      <div class="modal-badge">THÔNG BÁO DEMO FRONTEND</div>
+      <h3 class="modal-title" id="modal-title">Chức năng đang ở chế độ Demo</h3>
+      <p class="modal-body" id="modal-body">Đây là phiên bản giao diện Landing Page DEMO (chỉ gồm HTML5, CSS3 và JavaScript thuần), chưa kết nối backend hay cơ sở dữ liệu thật.</p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="modal-confirm-btn">Đã hiểu</button>
+      </div>
+    </div>
+  </div>
+  
+</body>
+</html>
