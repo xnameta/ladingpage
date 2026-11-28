@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Âm Nhạc Tài Năng — Trung tâm dạy nhạc · Hà Nội | Học thử miễn phí</title>
+  <meta name="description" content="Âm Nhạc Tài Năng — Học piano, guitar, trống, violin và thanh nhạc cùng nghệ sĩ biểu diễn thực thụ. Lớp 1–1 và nhóm nhỏ, phòng tập chuẩn âm thanh, biểu diễn định kỳ trên sân khấu thật.. Đăng ký học thử miễn phí buổi đầu tiên.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Âm Nhạc Tài Năng — Học thử miễn phí">
+  <meta property="og:description" content="Học piano, guitar, trống, violin và thanh nhạc cùng nghệ sĩ biểu diễn thực thụ. Lớp 1–1 và nhóm nhỏ, phòng tập chuẩn âm thanh, biểu diễn định kỳ trên sân khấu thật.. Học thử miễn phí buổi đầu tiên.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Âm Nhạc Tài Năng — Trang chủ">
+        <span class="brand-mark" aria-hidden="true">♪</span>
+        <span class="brand-text">
+          <span class="brand-name">ÂM NHẠC TÀI NĂNG</span>
+          <span class="brand-tagline">Trung tâm dạy nhạc · Hà Nội</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Trang chủ</a></li>
+          <li><a href="#courses" class="nav-link">Khóa học</a></li>
+          <li><a href="#features" class="nav-link">Vì sao chọn</a></li>
+          <li><a href="#pricing" class="nav-link">Học phí</a></li>
+          <li><a href="#booking" class="nav-link">Học thử</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+        <div class="nav-mobile-actions">
+          <a href="tel:0399xxxxxx" class="btn btn-outline btn-full">📞 0399xxxxxx</a>
+          <a href="#booking" class="btn btn-primary">Học thử miễn phí</a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:0399xxxxxx" class="header-hotline">📞 0399xxxxxx</a>
+        <a href="#booking" class="btn btn-primary">Học thử miễn phí</a>
+      </div>
+      <button type="button" class="hamburger" id="hamburger-btn" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge"><span class="badge-dot" aria-hidden="true"></span>TRUNG TÂM DẠY NHẠC — TUYỂN SINH 2026</div>
+          <h1 class="hero-title">ĐÁNH THỨC GIAI ĐIỆU<br><span class="text-gradient">TRONG BẠN</span></h1>
+          <p class="hero-desc">Học piano, guitar, trống, violin và thanh nhạc cùng nghệ sĩ biểu diễn thực thụ. Lớp 1–1 và nhóm nhỏ, phòng tập chuẩn âm thanh, biểu diễn định kỳ trên sân khấu thật.</p>
+          <div class="hero-ctas">
+            <a href="#booking" class="btn btn-primary btn-lg">Đăng ký học thử miễn phí →</a>
+            <a href="#pricing" class="btn btn-outline btn-lg">Xem học phí</a>
+          </div>
+          <div class="hero-trust">
+            <div>
+              <span class="hero-trust-stars" aria-label="Đánh giá 4.9 trên 5">★★★★★</span>
+              <span class="hero-trust-text"><strong>4.9/5</strong> — 3.200+ đánh giá từ học viên và phụ huynh</span>
+            </div>
+            <div class="hero-trust-pills">
+              <span class="trust-pill">✓ Cam kết bằng văn bản</span>
+              <span class="trust-pill">✓ Lớp nhỏ, kèm sát từng bạn</span>
+              <span class="trust-pill">✓ Học thử miễn phí buổi đầu</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-form reveal" id="booking">
+          <form id="booking-form" novalidate>
+            <h3 class="booking-form-title">Đặt buổi học thử miễn phí</h3>
+            <p class="form-success hidden" id="booking-success" role="status"></p>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="booking-name">Họ tên <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="booking-name" name="name" placeholder="Ví dụ: Nguyễn Văn An" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="booking-phone">Số điện thoại <span class="required" aria-hidden="true">*</span></label>
+              <input type="tel" id="booking-phone" name="phone" placeholder="Ví dụ: 0399xxxxxx" autocomplete="tel" required>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="booking-service">Chọn khóa học quan tâm <span class="required" aria-hidden="true">*</span></label>
+            <select id="booking-service" name="service" required>
+              <option value="" selected>— Chọn khóa học —</option>
+              <option>Piano cổ điển &amp; đệm hát</option><option>Guitar acoustic &amp; điện</option><option>Trống &amp; nhạc cụ gõ</option><option>Thanh nhạc &amp; luyện giọng</option><option>Violin &amp; nhạc cụ dây</option><option>Lý thuyết &amp; sáng tác</option><option>Chưa biết — cần tư vấn</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="booking-date">Ngày mong muốn</label>
+              <input type="date" id="booking-date" name="date">
+            </div>
+            <div class="form-field">
+              <label for="booking-time">Khung giờ</label>
+              <select id="booking-time" name="time">
+                <option value="" selected>— Chọn giờ —</option>
+                <option>08:00 – 09:30</option><option>09:30 – 11:00</option>
+                <option>14:00 – 15:30</option><option>15:30 – 17:00</option>
+                <option>18:00 – 19:30</option><option>19:30 – 21:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="booking-note">Mục tiêu học tập (không bắt buộc)</label>
+            <textarea id="booking-note" name="note" rows="3" placeholder="Ví dụ: Muốn đạt mục tiêu trong 6 tháng tới..."></textarea>
+          </div>
+          <p class="form-error hidden" id="booking-error" role="alert"></p>
+          <button type="submit" class="btn btn-primary btn-lg btn-full">Đăng ký học thử miễn phí</button>
+          <p class="form-demo-note">Bản Frontend Demo — thông tin đăng ký chưa được gửi đi hay lưu trữ ở đâu.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="services section" id="courses">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">KHÓA HỌC NỔI BẬT</span>
+          <h2 class="section-title">CHỌN ĐÚNG KHÓA, ĐI ĐÚNG LỘ TRÌNH</h2>
+          <p class="section-subtitle">6 chương trình cho mọi độ tuổi và mục tiêu — từ trẻ em đến người đi làm.</p>
+        </div>
+        <div class="services-grid"><article class="service-card reveal">
+            <div class="service-img">
+              <img src="assets/images/dich-vu-1.jpg" alt="Học viên đang chơi đàn piano" loading="lazy">
+              <span class="service-tag">Bán chạy nhất</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-name">Piano cổ điển &amp; đệm hát</h3>
+              <p class="service-desc">Từ nốt nhạc đầu tiên đến chơi trọn vẹn một bản nhạc. Giáo trình quốc tế, luyện ngón bài bản, thi chứng chỉ ABRSM.</p>
+              <div class="service-meta"><span>⏱ 24 buổi</span><span>👥 1–1 / nhóm 6</span><span>🎯 Chơi được 10 bản nhạc</span></div>
+              <div class="service-foot">
+                <span class="service-price">4.900.000đ <small>/ khóa</small></span>
+                <button type="button" class="btn-link" data-explore-service="Piano">Xem học phí →</button>
+              </div>
+            </div>
+          </article><article class="service-card reveal">
+            <div class="service-img">
+              <img src="assets/images/dich-vu-2.jpg" alt="Chàng trai ôm đàn guitar acoustic" loading="lazy">
+              <span class="service-tag tag-blue">Cho người mới</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-name">Guitar acoustic &amp; điện</h3>
+              <p class="service-desc">Đệm hát, fingerstyle, solo và chơi ban nhạc. Học viên được tập cùng ban nhạc thật từ buổi thứ 8.</p>
+              <div class="service-meta"><span>⏱ 20 buổi</span><span>👥 Nhóm 8 bạn</span><span>🎯 Đệm hát 20 bài</span></div>
+              <div class="service-foot">
+                <span class="service-price">3.600.000đ <small>/ khóa</small></span>
+                <button type="button" class="btn-link" data-explore-service="Guitar">Xem học phí →</button>
+              </div>
+            </div>
+          </article><article class="service-card reveal">
+            <div class="service-img">
+              <img src="assets/images/dich-vu-3.jpg" alt="Bàn DJ và thiết bị âm thanh sân khấu" loading="lazy">
+              <span class="service-tag">Sôi động nhất</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-name">Trống &amp; nhạc cụ gõ</h3>
+              <p class="service-desc">Giữ nhịp vững, chơi đủ thể loại từ pop, rock đến jazz. Phòng trống cách âm, trống điện và trống jazz đầy đủ.</p>
+              <div class="service-meta"><span>⏱ 20 buổi</span><span>👥 Nhóm 6 bạn</span><span>🎯 Chơi trọn bộ 1 bài</span></div>
+              <div class="service-foot">
+                <span class="service-price">3.800.000đ <small>/ khóa</small></span>
+                <button type="button" class="btn-link" data-explore-service="Trống &amp; Gõ">Xem học phí →</button>
+              </div>
+            </div>
+          </article><article class="service-card reveal">
+            <div class="service-img">
+              <img src="assets/images/dich-vu-4.jpg" alt="Ca sĩ đang hát vào micro trên sân khấu" loading="lazy">
+              <span class="service-tag tag-blue">1 kèm 1</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-name">Thanh nhạc &amp; luyện giọng</h3>
+              <p class="service-desc">Hơi thở, phát âm, ngân rung và cảm xúc bài hát. Phòng thu mini để học viên nghe lại giọng của mình.</p>
+              <div class="service-meta"><span>⏱ 16 buổi</span><span>👥 1–1</span><span>🎯 Hát live tự tin</span></div>
+              <div class="service-foot">
+                <span class="service-price">4.200.000đ <small>/ khóa</small></span>
+                <button type="button" class="btn-link" data-explore-service="Thanh nhạc">Xem học phí →</button>
+              </div>
+            </div>
+          </article><article class="service-card reveal">
+            <div class="service-img">
+              <img src="assets/images/dich-vu-5.jpg" alt="Dàn nhạc giao hưởng đang biểu diễn" loading="lazy">
+              <span class="service-tag">Cho bé 6+</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-name">Violin &amp; nhạc cụ dây</h3>
+              <p class="service-desc">Tư thế, kéo vĩ và nhạc cảm cổ điển. Học viên nhỏ tuổi học qua trò chơi âm thanh, không gò ép.</p>
+              <div class="service-meta"><span>⏱ 24 buổi</span><span>👥 Nhóm 6 bạn</span><span>🎯 Chơi 8 bản cổ điển</span></div>
+              <div class="service-foot">
+                <span class="service-price">5.400.000đ <small>/ khóa</small></span>
+                <button type="button" class="btn-link" data-explore-service="Piano">Xem học phí →</button>
+              </div>
+            </div>
+          </article><article class="service-card reveal">
+            <div class="service-img">
+              <img src="assets/images/dich-vu-6.jpg" alt="Bản nhạc viết tay trên giấy khuông nhạc" loading="lazy">
+              <span class="service-tag tag-blue">Sáng tạo</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-name">Lý thuyết &amp; sáng tác</h3>
+              <p class="service-desc">Nhạc lý, hòa âm và sáng tác ca khúc đầu tay. Học viên tốt nghiệp ra mắt 1 ca khúc của riêng mình.</p>
+              <div class="service-meta"><span>⏱ 12 buổi</span><span>👥 Nhóm 10 bạn</span><span>🎯 1 ca khúc riêng</span></div>
+              <div class="service-foot">
+                <span class="service-price">2.900.000đ <small>/ khóa</small></span>
+                <button type="button" class="btn-link" data-explore-service="Piano">Xem học phí →</button>
+              </div>
+            </div>
+          </article></div>
+      </div>
+    </section><section class="features section section-alt" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">VÌ SAO CHỌN ÂM NHẠC TÀI NĂNG</span>
+          <h2 class="section-title">HỌC THẬT — TIẾN BỘ THẬT — ĐO ĐƯỢC</h2>
+          <p class="section-subtitle">Chúng tôi không hứa suông: mọi cam kết đều ghi rõ trong hợp đồng, và tiến bộ được đo bằng bài kiểm tra định kỳ.</p>
+        </div>
+        <div class="features-grid"><article class="feature-card reveal">
+            <div class="feature-icon-wrap" aria-hidden="true">🎹</div>
+            <h3 class="feature-title">Giáo viên là nghệ sĩ biểu diễn</h3>
+            <p class="feature-desc">Giảng viên tốt nghiệp Nhạc viện, đang biểu diễn tại các phòng trà và dàn nhạc — dạy bằng kinh nghiệm sân khấu thật.</p>
+          </article><article class="feature-card reveal">
+            <div class="feature-icon-wrap" aria-hidden="true">🎵</div>
+            <h3 class="feature-title">Phòng tập chuẩn âm thanh</h3>
+            <p class="feature-desc">12 phòng tập cách âm, đàn piano cơ, trống điện, hệ thống loa kiểm âm — học viên tập đúng chuẩn ngay từ đầu.</p>
+          </article><article class="feature-card reveal">
+            <div class="feature-icon-wrap" aria-hidden="true">🎤</div>
+            <h3 class="feature-title">Biểu diễn định kỳ mỗi quý</h3>
+            <p class="feature-desc">Đêm nhạc học viên 3 tháng/lần trên sân khấu thật, có khán giả và quay video kỷ niệm cho gia đình.</p>
+          </article><article class="feature-card reveal">
+            <div class="feature-icon-wrap" aria-hidden="true">📜</div>
+            <h3 class="feature-title">Lộ trình thi chứng chỉ ABRSM</h3>
+            <p class="feature-desc">Lộ trình rõ ràng từ Grade 1 đến Grade 8, luyện thi chứng chỉ quốc tế ABRSM và Trinity.</p>
+          </article><article class="feature-card reveal">
+            <div class="feature-icon-wrap" aria-hidden="true">👥</div>
+            <h3 class="feature-title">Lớp nhỏ tối đa 8 học viên</h3>
+            <p class="feature-desc">Giáo viên nghe được từng tiếng đàn của mỗi bạn, sửa tay và nhịp ngay trong buổi học.</p>
+          </article><article class="feature-card reveal">
+            <div class="feature-icon-wrap" aria-hidden="true">🎧</div>
+            <h3 class="feature-title">App luyện tập tại nhà</h3>
+            <p class="feature-desc">Bài tập nghe, metronome và video hướng dẫn theo từng buổi — phụ huynh theo dõi tiến độ mỗi tuần.</p>
+          </article></div>
+      </div>
+    </section><section class="statistics section" id="statistics" aria-label="Thống kê Âm Nhạc Tài Năng">
+      <div class="container">
+        <div class="stats-grid reveal"><div class="stat-box">
+            <div class="stat-value" data-counter="5200" data-suffix="+">5.200+</div>
+            <div class="stat-label">Học viên đã tốt nghiệp</div>
+          </div><div class="stat-box">
+            <div class="stat-value" data-counter="96" data-suffix="%">96%</div>
+            <div class="stat-label">Học viên chơi được nhạc sau khóa</div>
+          </div><div class="stat-box">
+            <div class="stat-value" data-counter="28" data-suffix="+">28+</div>
+            <div class="stat-label">Giáo viên &amp; nghệ sĩ giảng dạy</div>
+          </div><div class="stat-box">
+            <div class="stat-value" data-counter="12" data-suffix=" năm">12 năm</div>
+            <div class="stat-label">Kinh nghiệm đào tạo âm nhạc</div>
+          </div></div>
+        <p class="stats-note">* Số liệu tham khảo từ nội dung giới thiệu hiện có.</p>
+      </div>
+    </section><section class="gallery section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">KHÔNG GIAN HỌC TẬP</span>
+          <h2 class="section-title">LỚP HỌC &amp; ĐỘI NGŨ GIẢNG VIÊN</h2>
+          <p class="section-subtitle">Không gian học tập hiện đại, sĩ số nhỏ, tương tác nhiều, không khí học tập cởi mở.</p>
+        </div>
+        <div class="gallery-grid reveal"><figure class="gallery-item">
+            <img src="assets/images/gallery-1.jpg" alt="Phòng tập piano" loading="lazy">
+            <figcaption class="gallery-caption"><strong>Phòng tập piano</strong><span>Đàn piano cơ và phòng tập cách âm chuẩn âm thanh</span></figcaption>
+          </figure><figure class="gallery-item">
+            <img src="assets/images/gallery-2.jpg" alt="Đêm nhạc học viên" loading="lazy">
+            <figcaption class="gallery-caption"><strong>Đêm nhạc học viên</strong><span>Học viên biểu diễn trên sân khấu trước khán giả</span></figcaption>
+          </figure><figure class="gallery-item">
+            <img src="assets/images/gallery-3.jpg" alt="Lớp thanh nhạc" loading="lazy">
+            <figcaption class="gallery-caption"><strong>Lớp thanh nhạc</strong><span>Luyện giọng với micro và phòng thu mini</span></figcaption>
+          </figure><figure class="gallery-item">
+            <img src="assets/images/gallery-4.jpg" alt="Phòng thu &amp; sản xuất" loading="lazy">
+            <figcaption class="gallery-caption"><strong>Phòng thu &amp; sản xuất</strong><span>Học viên thu âm ca khúc của riêng mình</span></figcaption>
+          </figure></div>
+      </div>
+    </section><section class="how-it-works section" id="how-it-works">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">BẮT ĐẦU CHỈ VỚI 3 BƯỚC</span>
+          <h2 class="section-title">ĐĂNG KÝ HỌC THỬ ĐƠN GIẢN</h2>
+          <p class="section-subtitle">Chưa biết trình độ của mình ở đâu? Cứ đăng ký — buổi đầu tiên hoàn toàn miễn phí và không ràng buộc.</p>
+        </div>
+        <div class="steps-grid"><article class="step-card reveal">
+            <div class="step-number">01</div>
+            <h3 class="step-title">Học thử miễn phí 1 buổi</h3>
+            <p class="step-desc">Trải nghiệm 1 buổi học thật với giáo viên, thử nhạc cụ và được tư vấn lộ trình phù hợp với trình độ.</p>
+          </article><article class="step-card reveal">
+            <div class="step-number">02</div>
+            <h3 class="step-title">Chọn nhạc cụ &amp; lịch học</h3>
+            <p class="step-desc">Cố vấn xếp lớp theo độ tuổi, trình độ và khung giờ rảnh của bạn — học 1–1 hoặc nhóm nhỏ.</p>
+          </article><article class="step-card reveal">
+            <div class="step-number">03</div>
+            <h3 class="step-title">Luyện tập &amp; biểu diễn</h3>
+            <p class="step-desc">Học theo giáo trình, tập tại nhà với app, và biểu diễn trên sân khấu đêm nhạc học viên mỗi quý.</p>
+          </article></div>
+      </div>
+    </section><section class="pricing section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">HỌC PHÍ MINH BẠCH</span>
+          <h2 class="section-title">BẢNG HỌC PHÍ THEO KHÓA HỌC</h2>
+          <p class="section-subtitle">Lọc theo nhóm khóa học hoặc tìm kiếm nhanh theo tên khóa.
+            <span class="demo-price-note">Học phí hiển thị bên dưới chỉ mang tính chất minh họa cho bản Demo, không phải học phí chính thức.</span></p>
+        </div>
+        <div class="pricing-controls reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Lọc khóa học"><button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">Tất cả</button><button type="button" class="filter-tab" data-filter="Piano" role="tab" aria-selected="false">Piano</button><button type="button" class="filter-tab" data-filter="Guitar" role="tab" aria-selected="false">Guitar</button><button type="button" class="filter-tab" data-filter="Trống &amp; Gõ" role="tab" aria-selected="false">Trống &amp; Gõ</button><button type="button" class="filter-tab" data-filter="Thanh nhạc" role="tab" aria-selected="false">Thanh nhạc</button></div>
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input type="search" id="service-search" class="search-input" placeholder="Tìm khóa học..." aria-label="Tìm kiếm khóa học">
+          </div>
+        </div>
+        <div class="pricing-list" id="pricing-list"><article class="pricing-item reveal" data-platform="Piano" data-search="piano co ban foundation nguoi moi">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Piano</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Piano Foundation — 24 buổi</h3>
+                <p class="pricing-meta">Cơ bản · Từ chưa biết gì · 1–1 hoặc nhóm 6</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">4.900.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Piano Foundation — 24 buổi" data-service-category="Piano" data-service-price="4.900.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Piano" data-search="piano nang cao co dien abrsm grade">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Piano</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Piano nâng cao — 24 buổi</h3>
+                <p class="pricing-meta">Chơi cổ điển &amp; đệm hát nâng cao · Thi ABRSM Grade 3–5</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">6.500.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Piano nâng cao — 24 buổi" data-service-category="Piano" data-service-price="6.500.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Guitar" data-search="guitar dem hat acoustic hop am">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Guitar</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Guitar đệm hát — 20 buổi</h3>
+                <p class="pricing-meta">Đệm hát 20 bài · Hợp âm, điệu và chuyển hợp âm</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">3.600.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Guitar đệm hát — 20 buổi" data-service-category="Guitar" data-service-price="3.600.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Guitar" data-search="guitar dien rock solo ban nhac">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Guitar</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Guitar điện &amp; ban nhạc — 20 buổi</h3>
+                <p class="pricing-meta">Solo, riff rock · Tập cùng ban nhạc thật</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">4.400.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Guitar điện &amp; ban nhạc — 20 buổi" data-service-category="Guitar" data-service-price="4.400.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Trống &amp; Gõ" data-search="trong co ban nhip rudiment">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Trống &amp; Gõ</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Trống cơ bản — 20 buổi</h3>
+                <p class="pricing-meta">Giữ nhịp, rudiment, chơi trọn bộ 1 bài</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">3.800.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Trống cơ bản — 20 buổi" data-service-category="Trống &amp; Gõ" data-service-price="3.800.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Trống &amp; Gõ" data-search="trong nang cao jazz groove fill">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Trống &amp; Gõ</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Trống nâng cao &amp; jazz — 20 buổi</h3>
+                <p class="pricing-meta">Fill, groove jazz, chơi cùng ban nhạc</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">4.800.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Trống nâng cao &amp; jazz — 20 buổi" data-service-category="Trống &amp; Gõ" data-service-price="4.800.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Thanh nhạc" data-search="thanh nhac co ban hoi tho phat am">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Thanh nhạc</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Thanh nhạc cơ bản — 16 buổi</h3>
+                <p class="pricing-meta">Hơi thở, phát âm, hát đúng nhịp &amp; cao độ</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">4.200.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Thanh nhạc cơ bản — 16 buổi" data-service-category="Thanh nhạc" data-service-price="4.200.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Thanh nhạc" data-search="thanh nhac bieu dien san khau live">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Thanh nhạc</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Thanh nhạc biểu diễn — 16 buổi</h3>
+                <p class="pricing-meta">Ngân rung, cảm xúc, hát live trên sân khấu</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">5.200.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Thanh nhạc biểu diễn — 16 buổi" data-service-category="Thanh nhạc" data-service-price="5.200.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Piano" data-search="violin tre em be nho tuoi co dien">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Piano</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Violin trẻ em — 24 buổi</h3>
+                <p class="pricing-meta">Bé 6–12 tuổi · Học qua trò chơi âm thanh</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">5.400.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Violin trẻ em — 24 buổi" data-service-category="Piano" data-service-price="5.400.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article><article class="pricing-item reveal" data-platform="Thanh nhạc" data-search="sang tac ca khuc nhac ly hoa am">
+            <div class="pricing-item-main">
+              <div>
+                <div class="pricing-badges"><span class="badge-platform">Thanh nhạc</span><span class="badge-demo-label">Học phí minh họa</span></div>
+                <h3 class="pricing-name">Sáng tác ca khúc — 12 buổi</h3>
+                <p class="pricing-meta">Nhạc lý, hòa âm · Ra mắt 1 ca khúc riêng</p>
+              </div>
+            </div>
+            <div class="pricing-item-right">
+              <div class="pricing-price"><span class="price-amount">2.900.000đ</span><span class="price-unit">/ khóa (Minh họa)</span></div>
+              <button type="button" class="btn btn-outline btn-sm" data-service-name="Sáng tác ca khúc — 12 buổi" data-service-category="Thanh nhạc" data-service-price="2.900.000đ / khóa (Minh họa)">Đăng ký học thử</button>
+            </div>
+          </article></div>
+        <div class="pricing-empty hidden" id="pricing-empty">Không tìm thấy khóa học phù hợp với từ khóa của bạn. Vui lòng thử từ khóa hoặc bộ lọc khác.</div>
+      </div>
+    </section><section class="faq section section-alt" id="faq">
+      <div class="container faq-container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">GIẢI ĐÁP THẮC MẮC</span>
+          <h2 class="section-title">CÂU HỎI THƯỜNG GẶP</h2>
+          <p class="section-subtitle">Những thông tin cơ bản giúp bạn yên tâm hơn trước khi đăng ký học thử tại Âm Nhạc Tài Năng.</p>
+        </div>
+        <div class="faq-list" id="faq-list"><div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Chưa biết gì về nhạc có học được không?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden><p>Hoàn toàn được. Hơn 70% học viên bắt đầu từ con số 0. Buổi học thử sẽ giúp giáo viên đánh giá năng khiếu và xếp lớp phù hợp, không cần biết đọc nhạc trước.</p></div>
+          </div><div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Nên cho bé học nhạc cụ nào trước?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden><p>Piano là lựa chọn phổ biến nhất cho bé 5–8 tuổi vì dễ làm quen và rèn nhạc cảm. Bé lớn hơn có thể chọn guitar, trống hoặc violin tùy sở thích — buổi học thử sẽ giúp bé tự chọn.</p></div>
+          </div><div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Trung tâm có cho thuê / mượn nhạc cụ tập không?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden><p>Có. Học viên được mượn đàn tập tại phòng tập miễn phí ngoài giờ học, và được tư vấn mua đàn phù hợp ngân sách khi muốn tập tại nhà.</p></div>
+          </div><div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Học bao lâu thì chơi được một bài hoàn chỉnh?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden><p>Trung bình 8–12 buổi cho một bài đơn giản (piano/guitar), 16–20 buổi cho bài phức tạp hơn. Tiến độ tùy vào thời gian tập tại nhà của mỗi bạn.</p></div>
+          </div><div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Có lớp học cho người lớn đi làm không?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden><p>Có. Lớp tối 18:00–21:00 các ngày 2–4–6 hoặc 3–5–7, và lớp cuối tuần. Người bận rộn có thể học 1–1 với lịch linh hoạt.</p></div>
+          </div><div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Học phí có được trả góp không?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden><p>Có, học phí chia 2 đợt trong khóa. Học viên đăng ký trong tuần học thử được giảm 10% và tặng 2 buổi tập phòng miễn phí.</p></div>
+          </div></div>
+      </div>
+    </section><section class="cta-section section" id="cta">
+      <div class="container">
+        <div class="cta-box reveal">
+          <h2 class="cta-title">SẴN SÀNG CHƠI BẢN NHẠC ĐẦU TIÊN?</h2>
+          <p class="cta-desc">Buổi học thử đầu tiên miễn phí — thử đàn, gặp giáo viên và cảm nhận không khí phòng tập trước khi quyết định.</p>
+          <div class="cta-actions">
+            <a href="#booking" class="btn btn-primary btn-lg">Đăng ký học thử miễn phí</a>
+            <a href="tel:0399xxxxxx" class="btn btn-outline btn-lg">Gọi 0399xxxxxx</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#hero" class="brand">
+            <span class="brand-mark" aria-hidden="true">♪</span>
+            <span class="brand-text">
+              <span class="brand-name">ÂM NHẠC TÀI NĂNG</span>
+              <span class="brand-tagline">Trung tâm dạy nhạc · Hà Nội</span>
+            </span>
+          </a>
+          <p class="footer-about">Âm Nhạc Tài Năng — Học piano, guitar, trống, violin và thanh nhạc cùng nghệ sĩ biểu diễn thực thụ. Lớp 1–1 và nhóm nhỏ, phòng tập chuẩn âm thanh, biểu diễn định kỳ trên sân khấu thật.. Lộ trình rõ ràng, lớp nhỏ kèm sát từng học viên và cam kết tiến bộ bằng văn bản.</p>
+          <div class="footer-social">
+            <button type="button" class="social-btn" data-social="Facebook">Facebook</button>
+            <button type="button" class="social-btn" data-social="Zalo">Zalo</button>
+            <button type="button" class="social-btn" data-social="TikTok">TikTok</button>
+            <button type="button" class="social-btn" data-social="YouTube">YouTube</button>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Liên kết nhanh</h3>
+          <ul class="footer-links">
+            <li><a href="#hero">Trang chủ</a></li>
+            <li><a href="#courses">Khóa học</a></li>
+            <li><a href="#features">Vì sao chọn Âm Nhạc Tài Năng</a></li>
+            <li><a href="#pricing">Học phí</a></li>
+            <li><a href="#booking">Học thử miễn phí</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Khóa học</h3>
+          <ul class="footer-links">
+            <li><a href="#courses">Piano cổ điển &amp; đệm hát</a></li><li><a href="#courses">Guitar acoustic &amp; điện</a></li><li><a href="#courses">Trống &amp; nhạc cụ gõ</a></li><li><a href="#courses">Thanh nhạc &amp; luyện giọng</a></li><li><a href="#courses">Violin &amp; nhạc cụ dây</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Liên hệ</h3>
+          <ul class="footer-links">
+            <li>12 Tràng Thi xxxxxx</li>
+            <li>48 Nguyễn Chí Thanh xxxxxx</li>
+            <li><a href="tel:0399xxxxxx">0399xxxxxx</a></li>
+            <li><a href="mailto:am@xxxxxx">am@xxxxxx</a></li>
+            <li>Mở cửa: 9:00 – 21:00 hằng ngày</li>
+            <li><button type="button" class="footer-link-btn" data-demo-action="privacy">Chính sách bảo mật</button></li>
+            <li><button type="button" class="footer-link-btn" data-demo-action="terms">Điều khoản dịch vụ</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 Âm Nhạc Tài Năng. All rights reserved. (Bản giao diện Frontend Demo)</p>
+        <p class="copyright">© 2026 XNAMETA · Bộ mẫu landing page miễn phí — <a href="https://github.com/xnameta/ladingpage" style="color:inherit;text-decoration:underline">github.com/xnameta/ladingpage</a></p>
+      </div>
+    </div>
+  </footer>
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Quay lại đầu trang">↑</button>
+  <div class="modal-overlay" id="demo-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Đóng hộp thoại">×</button>
+      <div class="modal-badge">THÔNG BÁO DEMO FRONTEND</div>
+      <h3 class="modal-title" id="modal-title">Chức năng đang ở chế độ Demo</h3>
+      <p class="modal-body" id="modal-body">Đây là phiên bản giao diện Landing Page DEMO (chỉ gồm HTML5, CSS3 và JavaScript thuần), chưa kết nối backend hay cơ sở dữ liệu thật.</p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="modal-confirm-btn">Đã hiểu</button>
+      </div>
+    </div>
+  </div>
+  
+</body>
+</html>
