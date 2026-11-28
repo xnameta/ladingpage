@@ -157,7 +157,7 @@
     if (nameVal.length < 2) { setErr(name, $("#err-name"), "Vui lòng nhập họ tên (ít nhất 2 ký tự)."); ok = false; }
     else setErr(name, $("#err-name"));
     var phoneVal = phone.value.replace(/[\s.]/g, "");
-    if (!/^(0|\+84)\d{9}$/.test(phoneVal)) { setErr(phone, $("#err-phone"), "Số điện thoại chưa đúng — nhập 10 số bắt đầu bằng 0 (VD: 0901234567)."); ok = false; }
+    if (!/^(0|\+84)\d{9}$/.test(phoneVal)) { setErr(phone, $("#err-phone"), "Số điện thoại chưa đúng — nhập 10 số bắt đầu bằng 0 (VD: 0399xxxxxx)."); ok = false; }
     else setErr(phone, $("#err-phone"));
     if (!service.value) { setErr(service, $("#err-service"), "Vui lòng chọn dịch vụ cần hỗ trợ."); ok = false; }
     else setErr(service, $("#err-service"));
